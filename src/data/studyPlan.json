@@ -1,0 +1,472 @@
+{
+  "meta": {
+    "examTitle": "IHK Abschlussprüfung Teil 2 — Kaufmann / Kauffrau im E-Commerce",
+    "examDateIso": "2027-04-28T08:00:00+02:00",
+    "examDateLabel": "Mittwoch, 28. April 2027",
+    "modelCompany": "Globetrader GmbH (Köln)",
+    "planStart": "2026-12-14",
+    "totalWeeks": 19
+  },
+  "examWeights": [
+    {
+      "id": "ap1",
+      "name": "Teil 1: Sortimentsbewirtschaftung & Vertragsanbahnung",
+      "weightPercent": 25,
+      "duration": "90 Min.",
+      "type": "Schriftlich (bereits absolviert)",
+      "part": "Teil 1"
+    },
+    {
+      "id": "gp",
+      "name": "Teil 2: Geschäftsprozesse im E-Commerce (GP)",
+      "weightPercent": 30,
+      "duration": "120 Min.",
+      "type": "67 % offen (4 Aufgaben) + 33 % MC/Rechnung (12 Aufgaben)",
+      "part": "Teil 2"
+    },
+    {
+      "id": "kuko",
+      "name": "Teil 2: Kundenkommunikation im E-Commerce (KuKo)",
+      "weightPercent": 15,
+      "duration": "60 Min.",
+      "type": "100 % offen (40 Pkt. Verträge + 60 Pkt. Kommunikation)",
+      "part": "Teil 2"
+    },
+    {
+      "id": "wiso",
+      "name": "Teil 2: Wirtschafts- und Sozialkunde (WiSo)",
+      "weightPercent": 10,
+      "duration": "60 Min.",
+      "type": "30 gebundene / Rechenaufgaben à 3,33 Pkt.",
+      "part": "Teil 2"
+    },
+    {
+      "id": "fg",
+      "name": "Teil 2: Fallbezogenes Fachgespräch",
+      "weightPercent": 20,
+      "duration": "max. 20 Min.",
+      "type": "Mündlich (zu betrieblicher Aufgabe + Report)",
+      "part": "Teil 2"
+    }
+  ],
+  "gradingScale": [
+    {
+      "grade": 1,
+      "label": "sehr gut",
+      "range": "100 – 92 Punkte",
+      "min": 92,
+      "max": 100
+    },
+    {
+      "grade": 2,
+      "label": "gut",
+      "range": "unter 92 – 81 Punkte",
+      "min": 81,
+      "max": 91.9
+    },
+    {
+      "grade": 3,
+      "label": "befriedigend",
+      "range": "unter 81 – 67 Punkte",
+      "min": 67,
+      "max": 80.9
+    },
+    {
+      "grade": 4,
+      "label": "ausreichend",
+      "range": "unter 67 – 50 Punkte",
+      "min": 50,
+      "max": 66.9
+    },
+    {
+      "grade": 5,
+      "label": "mangelhaft",
+      "range": "unter 50 – 30 Punkte",
+      "min": 30,
+      "max": 49.9
+    },
+    {
+      "grade": 6,
+      "label": "ungenügend",
+      "range": "unter 30 – 0 Punkte",
+      "min": 0,
+      "max": 29.9
+    }
+  ],
+  "passingRules": {
+    "summary": "Alle 4 Bedingungen aus Prüfungsstruktur (3).pptx müssen gleichzeitig erfüllt sein:",
+    "conditions": [
+      "Gesamtergebnis (25 % AP1 + 75 % AP2) mindestens 50 Punkte ('ausreichend').",
+      "Gesamtergebnis in Teil 2 (30 % GP + 15 % KuKo + 10 % WiSo + 20 % Fachgespräch) mindestens 50 Punkte.",
+      "In mindestens 3 der 4 Prüfungsbereiche von Teil 2 mindestens 50 Punkte ('ausreichend').",
+      "In KEINEM Prüfungsbereich von Teil 2 unter 30 Punkte ('ungenügend' = automatisches Durchfallen!)."
+    ],
+    "oralSupplement": {
+      "title": "Mündliche Ergänzungsprüfung (§ AO)",
+      "rules": [
+        "Auf Antrag des Prüflings in EINEM schriftlichen Bereich von Teil 2 (GP, KuKo oder WiSo), wenn dieser < 50 Punkte liegt.",
+        "Nur möglich, wenn die Ergänzungsprüfung rechnerisch für das Bestehen der Abschlussprüfung den Ausschlag geben kann.",
+        "Dauer: ca. 15 Minuten, spontan ohne Vorbereitungszeit.",
+        "Gewichtung für diesen Bereich: 2 : 1 (bisheriges schriftliches Ergebnis zählt doppelt, mündliche Ergänzungsprüfung einfach!)."
+      ]
+    }
+  },
+  "legalUpdates2027": [
+    {
+      "area": "Impressum & Plattformrecht",
+      "old2019": "§ 5 TMG (Telemediengesetz)",
+      "new2027": "§ 5 DDG (Digitale-Dienste-Gesetz, seit 14.05.2024)",
+      "impact": "In offenen GP-/KuKo-Lösungen immer '§ 5 DDG' nennen!"
+    },
+    {
+      "area": "Cookies & Tracking-Pixel",
+      "old2019": "§ 15 TMG / TTDSG",
+      "new2027": "§ 25 TDDDG + Art. 6 DSGVO",
+      "impact": "Einwilligung vor Setzen nicht-technisch-notwendiger Cookies/Pixel."
+    },
+    {
+      "area": "Online-Streitbeilegung",
+      "old2019": "Pflichtlink zur EU-OS-Plattform (ODR)",
+      "new2027": "EU-OS-Plattform zum 20.07.2025 endgültig eingestellt! Nur § 36 VSBG-Info bleibt.",
+      "impact": "Alte Klausurhinweise zur Verlinkung der OS-Plattform sind 2027 veraltet!"
+    },
+    {
+      "area": "Preisangaben & Rabatte",
+      "old2019": "PAngV alt (beliebiger Streichpreis)",
+      "new2027": "§ 11 PAngV: 30-Tage-Niedrigstpreis bei Preisermäßigungen; Grundpreis nur in 1 kg / 1 l / 1 m",
+      "impact": "Sehr beliebtes UWG-/PAngV-Prüfungsthema bei Rabattaktionen!"
+    },
+    {
+      "area": "Barrierefreiheit im Shop",
+      "old2019": "Nicht gesetzlich für private Shops",
+      "new2027": "BFSG (Barrierefreiheitsstärkungsgesetz, seit 28.06.2025 Pflicht für B2C-Shops)",
+      "impact": "UX-Anforderungen in GP 01/03: Kontrast, Alt-Texte, Tastaturbedienung, leichte Sprache."
+    },
+    {
+      "area": "Gewährleistung & Verträge",
+      "old2019": "6 Monate Beweislastumkehr, altes Kaufrecht",
+      "new2027": "12 Monate Beweislastumkehr (§ 477 BGB), Digitale Produkte (§§ 327 ff. BGB), Kündigungsbutton (§ 312k BGB)",
+      "impact": "Zentrale KuKo-01-Falle: Nicht mehr 6 Monate schreiben, sondern 12 Monate!"
+    }
+  ],
+  "weeklyPlan": [
+    {
+      "week": 1,
+      "kw": "KW 51 (14.–20.12.2026)",
+      "phase": "Fundament & Überblick",
+      "hours": 5,
+      "focus": "Prüfungsstruktur, AKA-Check & Globetrader GmbH",
+      "tasks": [
+        "AKA-Katalog Struktur durchgehen & persönliche Lücken markieren",
+        "Podcast Ep. 01 (Prüfungsstrategie) & Ep. 02 (GP 01) anhören",
+        "Grafik 'Prüfungsstruktur & Bestehensregeln' verinnerlichen",
+        "Ersten 30 Karteikarten (GP 01) im Spaced-Repetition-Modus starten"
+      ]
+    },
+    {
+      "week": 2,
+      "kw": "KW 52 (21.–27.12.2026)",
+      "phase": "Fundament & Überblick",
+      "hours": 4,
+      "focus": "GP 01: Vertriebskanäle, UX, Funnel & Schnittstellen",
+      "tasks": [
+        "GP 01 Lernmodul komplett durcharbeiten (ERP vs. PIM vs. LVS, Scrum)",
+        "Video 04 (Funnel & A/B-Testing) anschauen",
+        "30 WiSo/GP-Quizfragen trainieren",
+        "Weihnachtspause kompakt: täglich 10 Min. Karteikarten"
+      ]
+    },
+    {
+      "week": 3,
+      "kw": "KW 01 (28.12.2026–03.01.2027)",
+      "phase": "Recht & Basis-Rechnen",
+      "hours": 6,
+      "focus": "E-Commerce-Recht 2027 (DDG, TDDDG, PAngV, BFSG, DSGVO, UWG)",
+      "tasks": [
+        "Podcast Ep. 03 (E-Commerce-Recht 2027) aktiv mit Transkript hören",
+        "Rechts-Update-Tabelle 2027 als Merkblatt wiederholen",
+        "Flashcard-Stapel 'Recht 2027' auf 100 % bringen"
+      ]
+    },
+    {
+      "week": 4,
+      "kw": "KW 02 (04.–10.01.2027)",
+      "phase": "GP Kernbereich",
+      "hours": 7,
+      "focus": "GP 02: Sortiment, SWOT, Nutzwertanalyse & A/B-Tests",
+      "tasks": [
+        "Podcast Ep. 04 anhören & GP 02 Lernnotizen durcharbeiten",
+        "Offenen Fall 'Sommer 2026 GP Aufgabe 2 (SWOT)' schriftlich lösen",
+        "Formel-Trainer: Marktpotenzial, Marktvolumen & Marktanteil üben"
+      ]
+    },
+    {
+      "week": 5,
+      "kw": "KW 03 (11.–17.01.2027)",
+      "phase": "GP Kernbereich (Rechnen)",
+      "hours": 7,
+      "focus": "GP 02: Vorwärts-, Rückwärts-, Differenzkalkulation & Dynamic Pricing",
+      "tasks": [
+        "Video 02 (Handelskalkulation) + Podcast Ep. 05 durcharbeiten",
+        "Grafik 'Handelskalkulation' studieren & Im-Hundert-Rechnung üben",
+        "Offenen Fall 'Winter 2025/26 E-Bike-Kalkulation' im Formel-Rechner prüfen"
+      ]
+    },
+    {
+      "week": 6,
+      "kw": "KW 04 (18.–24.01.2027)",
+      "phase": "GP Kernbereich",
+      "hours": 7,
+      "focus": "GP 03: Online-Marketing, Push/Pull, Customer Journey & Attribution",
+      "tasks": [
+        "Podcast Ep. 06 anhören & Lernmodul GP 03 komplett lesen",
+        "Video 03 (Marketing KPIs: CPC, CPM, CPO, ROAS, KUR) anschauen",
+        "Alle Marketing-Rechenaufgaben aus dem Quiz-Trainer fehlerfrei lösen"
+      ]
+    },
+    {
+      "week": 7,
+      "kw": "KW 05 (25.–31.01.2027)",
+      "phase": "GP Kernbereich (Rechnen)",
+      "hours": 8,
+      "focus": "GP 04: Deckungsbeitrag, Break-Even-Point & Preisuntergrenzen",
+      "tasks": [
+        "Video 01 (Deckungsbeitrag & Break-Even) + Podcast Ep. 07",
+        "Grafik 'Break-Even & Kostenrechnung' einprägen",
+        "Altklausuren-Fälle zu DB & Break-Even (Sommer 2023 & Winter 2024/25) lösen"
+      ]
+    },
+    {
+      "week": 8,
+      "kw": "KW 06 (01.–07.02.2027)",
+      "phase": "GP Kernbereich",
+      "hours": 7,
+      "focus": "GP 04: Liquidität, Rentabilität, RFM, CLV & EPK-Prozesse",
+      "tasks": [
+        "Podcast Ep. 08 & Video 05 (EPK & Logistik-KPIs) bearbeiten",
+        "Grafik 'EPK-Notation & Fulfillment' lernen (AND/OR/XOR-Regeln!)",
+        "Zwischencheck: 60 Karteikarten GP 01–04 wiederholen"
+      ]
+    },
+    {
+      "week": 9,
+      "kw": "KW 07 (08.–14.02.2027)",
+      "phase": "KuKo Meisterschaft",
+      "hours": 7,
+      "focus": "KuKo 01: Vertragsschluss, Miet-/Kaufvertrag, Sachmängel & Nacherfüllung",
+      "tasks": [
+        "Podcast Ep. 09 & Video 06 (Leistungsstörungen) anschauen",
+        "Grafik 'Leistungsstörungen & Verjährung' durchgehen",
+        "Fälle 'Sommer 2026 KuKo Aufg. 1' & 'Winter 2025/26 Mängelrüge' lösen"
+      ]
+    },
+    {
+      "week": 10,
+      "kw": "KW 08 (15.–21.02.2027)",
+      "phase": "KuKo Meisterschaft",
+      "hours": 7,
+      "focus": "KuKo 01: Zahlungsverzug, Mahnstufen, Verzugszinsen, Verjährung & Widerruf",
+      "tasks": [
+        "Verzugszins-Rechner (B2C +5 % vs. B2B +9 %) & Verjährungsuhr üben",
+        "Retouren- & Nachhaltigkeits-Fälle aus Sommer 2025/2026 bearbeiten",
+        "Karteikarten-Deck 'KuKo 01' auf ≥ 85 % Beherrschung bringen"
+      ]
+    },
+    {
+      "week": 11,
+      "kw": "KW 09 (22.–28.02.2027)",
+      "phase": "KuKo Meisterschaft",
+      "hours": 7,
+      "focus": "KuKo 02: Kommunikationskanäle, 4-Ohren-Modell, Watzlawick, NPS/CSAT & Englisch",
+      "tasks": [
+        "Podcast Ep. 10 & Video 07 (Kommunikationsmodelle) durcharbeiten",
+        "Englisch-Trainer: alle 40 Fachbegriffe + 3 englische Beschwerde-Mails schreiben",
+        "Fälle 'Winter 2025/26 Push/Pull & Forum vs. Blog' lösen"
+      ]
+    },
+    {
+      "week": 12,
+      "kw": "KW 10 (01.–07.03.2027)",
+      "phase": "WiSo Power-Sprint",
+      "hours": 6,
+      "focus": "WiSo 0101–0102: Rechtsformen (KG, GmbH), Prokura, Organigramme & Markt",
+      "tasks": [
+        "Podcast Ep. 11 & Video 08 (WiSo-Klassiker) durcharbeiten",
+        "Grafik 'WiSo Rechtsformen & Leitungssysteme' einprägen",
+        "40 WiSo-Originalfragen aus dem Quiz-Trainer lösen"
+      ]
+    },
+    {
+      "week": 13,
+      "kw": "KW 11 (08.–14.03.2027)",
+      "phase": "WiSo Power-Sprint",
+      "hours": 6,
+      "focus": "WiSo 0103–0105: BBiG, Tarifrecht, Kündigungsfristen, BetrVG & Arbeitsschutz",
+      "tasks": [
+        "Podcast Ep. 12 anhören & WiSo 0103–0105 Notizen vertiefen",
+        "Kündigungsfristen & Probezeit-Regeln mit Karteikarten drillen",
+        "Vollständigen WiSo-60-Minuten-Test im Timer-Modus absolvieren"
+      ]
+    },
+    {
+      "week": 14,
+      "kw": "KW 12 (15.–21.03.2027)",
+      "phase": "Praxis- & Altklausurphase",
+      "hours": 8,
+      "focus": "Altklausur-Simulation 1: Prüfung Sommer 2026 komplett unter Zeitdruck",
+      "tasks": [
+        "120 Min. GP + 60 Min. KuKo + 60 Min. WiSo unter Prüfungsbedingungen",
+        "Selbstkorrektur anhand der offiziellen Musterlösung & Notenberechnung",
+        "Fehlerliste in gezielte Karteikarten-Wiederholung überführen"
+      ]
+    },
+    {
+      "week": 15,
+      "kw": "KW 13 (22.–28.03.2027)",
+      "phase": "Praxis- & Altklausurphase",
+      "hours": 8,
+      "focus": "Altklausur-Simulation 2: Prüfung Winter 2025/26 komplett",
+      "tasks": [
+        "Alle GP- & KuKo-Aufgaben von W25/26 zeitgestoppt bearbeiten",
+        "Fokus auf vollständige Rechenwege & präzise Fachbegriffe",
+        "Schwachstellen-Podcasts gezielt in 1,25×-Geschwindigkeit wiederholen"
+      ]
+    },
+    {
+      "week": 16,
+      "kw": "KW 14 (29.03.–04.04.2027)",
+      "phase": "Praxis- & Altklausurphase",
+      "hours": 8,
+      "focus": "Altklausur-Simulation 3: Sommer 2025 & Winter 2024/25 Schwerpunkte",
+      "tasks": [
+        "Komplexe Kalkulations-, Rentabilitäts- & Verjährungsaufgaben wiederholen",
+        "Englische Service-E-Mails auf Zeit (max. 12 Min. pro Mail) üben",
+        "Anki-Export oder App-Karten alle fälligen Karten auf 0 bringen"
+      ]
+    },
+    {
+      "week": 17,
+      "kw": "KW 15 (05.–11.04.2027)",
+      "phase": "Feinschliff & Fachgespräch-Basis",
+      "hours": 8,
+      "focus": "Altklausur-Simulation 4: Sommer 2024 & Winter 2023/24 + Report-Check",
+      "tasks": [
+        "Lücken im Quiz-Trainer gezielt nach AKA-Gebieten filtern & schließen",
+        "Fachgespräch-Guide & 12 Prüferfragen durchgehen (Report-Struktur festigen)",
+        "Alle 8 Infografiken als visuellen Rundgang durchgehen"
+      ]
+    },
+    {
+      "week": 18,
+      "kw": "KW 16 (12.–18.04.2027)",
+      "phase": "Generalprobe",
+      "hours": 8,
+      "focus": "Generalprobe & Speed-Rechnen unter Prüfungszeit",
+      "tasks": [
+        "Gemischte Prüfungssimulation (GP + KuKo + WiSo) mit ≥ 85 % Zielmarke",
+        "Alle 22 Formeln auswendig auf leeres Blatt notieren und prüfen",
+        "Schriftliche Rechts-Updates 2027 (DDG, TDDDG, PAngV, BFSG) final festigen"
+      ]
+    },
+    {
+      "week": 19,
+      "kw": "KW 17 (19.–28.04.2027)",
+      "phase": "Prüfungswoche (28.04.2027!)",
+      "hours": 5,
+      "focus": "Lockeres Festigen, Podcasts & ausgeruht in die Prüfung",
+      "tasks": [
+        "Keine neuen Panik-Themen! Nur tägliches 15-Min.-Karteikarten-Review",
+        "Lieblings-Podcasts (Ep. 03 Recht, Ep. 05 Kalkulation, Ep. 07 DB) wiederholen",
+        "27.04.2027 (gesetzl. freigestellt nach § 15 BBiG!): Taschenrechner, Ausweis & Kugelschreiber packen, früh schlafen!"
+      ]
+    }
+  ],
+  "fachgespraech": {
+    "weightPercent": 20,
+    "durationMinutes": 20,
+    "introMinutes": 5,
+    "note": "Bewertet wird ausschließlich die mündliche Leistung im Fachgespräch — Report (max. 3 Seiten) und Anlage (max. 5 Seiten) werden nicht benotet, dienen aber dem Prüfungsausschuss als Gesprächsgrundlage! PowerPoint/Beamer sind laut Prüfungsstruktur.pptx nicht vorgesehen — veranschauliche direkt an deinen Report-Anlagen.",
+    "allowedAreas": [
+      "1. Auswählen und Einsetzen eines Online-Vertriebskanals",
+      "2. Optimieren von Nutzungsprozessen im E-Commerce",
+      "3. Entwickeln und Umsetzen von Online-Marketing",
+      "4. Nutzen der kaufmännischen Steuerung und Kontrolle"
+    ],
+    "reportOutline": [
+      {
+        "section": "1. Aufgabenstellung & Ausgangssituation",
+        "tip": "Kurz Betrieb, Rolle, Problem/Anlass und Abgrenzung zum gewählten Fachgebiet benennen."
+      },
+      {
+        "section": "2. Zielsetzung (SMART)",
+        "tip": "Qualitative und messbare quantitative Ziele mit Zieltermin definieren."
+      },
+      {
+        "section": "3. Planung",
+        "tip": "Zeitplan, Stakeholder, Budget/Ressourcen, Alternativenvergleich (z. B. Nutzwertanalyse)."
+      },
+      {
+        "section": "4. Vorgehen / Umsetzung",
+        "tip": "Konkrete Arbeitsschritte, genutzte Tools/Systeme (ERP, PIM, Analytics, Shop), rechtliche Prüfungen."
+      },
+      {
+        "section": "5. Ergebnis & Soll-Ist-Vergleich",
+        "tip": "Zahlen, KPIs vor/nach der Maßnahme, Kosten-Nutzen/ROI."
+      },
+      {
+        "section": "6. Reflexion des Prozesses",
+        "tip": "Was lief gut, welche Hürden gab es, was würdest du beim nächsten Mal anders machen?"
+      }
+    ],
+    "sampleQuestions": [
+      {
+        "q": "Warum haben Sie sich genau für diese Lösung und nicht für Alternative B entschieden?",
+        "a": "Begründe mit deinen Entscheidungskriterien (z. B. gewichtete Nutzwertanalyse, Kosten-Nutzen/ROAS, bestehende ERP-/PIM-Schnittstellen und Umsetzungszeit)."
+      },
+      {
+        "q": "Welche rechtlichen Vorschriften mussten Sie bei Ihrem Projekt beachten?",
+        "a": "Nenne konkret § 5 DDG (Impressum), § 25 TDDDG + Art. 6 DSGVO (Einwilligung/Cookies), UWG (§ 7 Einwilligung/Irreführung), PAngV (30-Tage-Preis/Grundpreis), UrhG (Bildrechte) und ggf. BFSG (Barrierefreiheit)."
+      },
+      {
+        "q": "Wie messen Sie konkret den Erfolg Ihrer Maßnahme nach 3 Monaten?",
+        "a": "Greife auf dein SMART-Ziel zurück und nenne harte KPIs (Conversion Rate, ROAS/KUR, CPO, Retourenquote, NPS oder Deckungsbeitrag) inkl. Vergleichs-Benchmark (Vorjahr / A-B-Kontrollgruppe)."
+      },
+      {
+        "q": "Welche Schnittstellen zu anderen Abteilungen oder Systemen waren betroffen?",
+        "a": "Erkläre den Datenfluss zwischen Shop/Marktplatz, PIM (Produkttexte/Medien), ERP (Preise/Aufträge/Buchhaltung), LVS (Bestände/Fulfillment) und Kundenservice (Tickets/CRM)."
+      },
+      {
+        "q": "Wie berechnen Sie, ob sich Ihre Investition wirtschaftlich gelohnt hat?",
+        "a": "Nutze Deckungsbeitrag vs. Fix-/Projektkosten (Break-Even-Zeitpunkt) oder KUR vs. Rohertragsmarge — nicht nur Brutto-Umsatz!"
+      },
+      {
+        "q": "Was würden Sie im Rückblick anders machen (Reflexion)?",
+        "a": "Zeige echte Lernfähigkeit: z. B. früheres Einbinden von IT/Logistik, längere Testlaufzeit für statistische Signifikanz im A/B-Test oder feinere Kundensegmentierung."
+      },
+      {
+        "q": "Welche Zielkonflikte traten im Projekt auf (ökonomisch vs. ökologisch/sozial)?",
+        "a": "Beispiel: Höhere Retouren-Kulanz steigert Umsatz, erhöht aber Transport-Emissionen und Kosten; Lösung durch bessere Produktdaten/Größenberatung."
+      },
+      {
+        "q": "Wie haben Sie im Projekt nach dem Prinzip 'Planen – Durchführen – Kontrollieren' gearbeitet?",
+        "a": "Strukturiere deine Antwort exakt an den 3 Phasen entlang: Ziel/Analyse (P) → Umsetzung/Abstimmung (D) → KPI-Kontrolle/Soll-Ist-Abgleich & Nachsteuerung (K)."
+      },
+      {
+        "q": "Wie sind Sie bei Abweichungen vom ursprünglichen Zeit- oder Budgetplan umgegangen?",
+        "a": "Erkläre Ursachenanalyse, Priorisierung der Anforderungen (z. B. MVP zuerst), Kommunikation an Stakeholder und Gegenmaßnahmen."
+      },
+      {
+        "q": "Wie berücksichtigen Sie Datenschutz und Datensparsamkeit in Ihren Anlagen/Auswertungen?",
+        "a": "Keine echten Kundennamen/E-Mail-Adressen in Screenshots (anonymisieren!), nur aggregierte Kennzahlen und zweckgebundene Auswertung nach Art. 5 DSGVO."
+      },
+      {
+        "q": "Welche Rolle spielt Barrierefreiheit (BFSG) bei einem modernen Online-Auftritt?",
+        "a": "Seit 28.06.2025 verpflichtend für viele B2C-Shops: ausreichende Kontraste, Alt-Texte, skalierbare Schriften, Tastaturbedienbarkeit und verständliche Fehlermeldungen verbessern zudem die Conversion für alle Nutzer!"
+      },
+      {
+        "q": "Wie hängen die Ergebnisse Ihres Projekts mit dem Kundenservice zusammen?",
+        "a": "Weniger Rückfragen durch klare Produktinfos, geringere Retourenquote und Feedback-Schleife vom Service zurück in Sortiment & Shop-UX."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1487 @@
+{
+  "meta": {
+    "title": "AKA-Prüfungskatalog — Kaufmann / Kauffrau im E-Commerce",
+    "verordnung": "Ausbildungsverordnung vom 13. Dezember 2017 (gestreckte Abschlussprüfung)",
+    "catalogEdition": "AkA Best.-Nr. 6305 (1. Auflage 07/2019)",
+    "examDate": "2027-04-28",
+    "legalNotice2027": "Laut AKA-Katalog sind stets die zum Prüfungstermin (28.04.2027) gültigen Gesetzesfassungen anzuwenden: u. a. DDG statt TMG, TDDDG statt TTDSG, PAngV 30-Tage-Niedrigstpreis, Wegfall EU-OS-Plattform (20.07.2025), BFSG (28.06.2025) sowie BGB-Schuldrechtsreform (12 Monate Beweislastumkehr, §§ 327 ff. digitale Produkte, § 312k Kündigungsbutton)."
+  },
+  "teil2": [
+    {
+      "id": "gp",
+      "title": "Geschäftsprozesse im E-Commerce",
+      "shortTitle": "Geschäftsprozesse (GP)",
+      "durationMinutes": 120,
+      "totalPoints": 100,
+      "weightTotalPercent": 30,
+      "format": "4 ungebundene Aufgaben (ca. 67 Punkte) + 12 gebundene/Rechenaufgaben (33 Punkte à 2,75 Pkt.)",
+      "color": "#2563eb",
+      "gebiete": [
+        {
+          "id": "gp-01",
+          "code": "GP 01",
+          "title": "Online-Vertriebskanal auswählen und einsetzen",
+          "weightPercent": 25,
+          "examFrequency": "Sehr hoch (12/13 Jahrgänge)",
+          "seenInExams": [
+            "Sommer 2026 (Re-Commerce & Vermietung)",
+            "Winter 2025/26 (Messenger & TikTok)",
+            "Sommer 2025 (Marktplätze vs. Shop)",
+            "Winter 2024/25",
+            "Sommer 2024",
+            "Winter 2023/24"
+          ],
+          "relatedPodcastId": "ep02",
+          "relatedVideoId": "vid04",
+          "relatedGraphicId": "gfx04",
+          "flashcardCategory": "gp-01",
+          "legalUpdates2027": [
+            "Impressumspflicht jetzt nach § 5 DDG (Digitale-Dienste-Gesetz) statt § 5 TMG.",
+            "Cookies & Tracking-Pixel nach § 25 TDDDG (Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz) + Art. 6 DSGVO.",
+            "Seit 28.06.2025 verpflichtet das BFSG (Barrierefreiheitsstärkungsgesetz) Online-Shops (B2C, außer Kleinstunternehmen) zu barrierefreier UX nach WCAG 2.1 AA / EN 301 549.",
+            "Pflicht zur Verlinkung der EU-OS-Plattform (ODR-Verordnung) ist seit dem 20.07.2025 entfallen; § 36 VSBG-Hinweis bleibt bestehen."
+          ],
+          "handlungskomplexe": [
+            {
+              "code": "01",
+              "title": "Online-Vertriebskanäle nach Leistungsumfang, Leistungsfähigkeit, Einsatzbereichen und Wirtschaftlichkeit unterscheiden und auswählen",
+              "themenkreise": [
+                "01 Online-Vertriebskanäle (Marktplätze/Plattform, Online-Shop, App, Social Media, E-Mail, IP/TV)",
+                "02 Leistungsfähigkeit/Nutzerreichweite",
+                "03 Abrechnungsmodelle"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Online-Vertriebskanäle im Hinblick auf Nutzer/Kunden unterscheiden und bewerten",
+                "[D] Wesentliche Nutzungs-/Nutzer-Kennzahlen bezogen auf das eigene Sortiment ermitteln",
+                "[D] Wirtschaftliche Kennzahlen ermitteln und bewerten (Conversion Rate, Cost of Sale, CPC, ROI, ROAS)"
+              ]
+            },
+            {
+              "code": "02",
+              "title": "Nutzerverhalten auswerten und Verbesserungsvorschläge für den Online-Vertrieb ableiten",
+              "themenkreise": [
+                "01 Wichtige Kennzahlen (Warenkorb/Wert, Klickverhalten, Bounce Rate, Conversion Rate, Geo-Tracking, Wiederkaufquote, Widerrufsquote, Endgeräte, Browser, Verweildauer / Customer Journey)"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Aus ermittelten Daten Verbesserungsvorschläge ableiten",
+                "[D] Sortimentsnachfrage auf verschiedenen Kanälen inkl. Preispunkten & Lieferkosten vergleichen",
+                "[D] Klickpfade, Einsprung-/Absprungpunkte, zeitliche Schwerpunkte & Device-Unterschiede analysieren",
+                "[K] Reklamations-, Storno-, Retouren- bzw. Widerrufsverhalten je Kanal analysieren"
+              ]
+            },
+            {
+              "code": "03",
+              "title": "Prozessabläufe analysieren und Konzept für anwenderfreundliche Benutzeroberfläche weiterentwickeln",
+              "themenkreise": [
+                "01 Auswertung von Seitenbesuchen (Klickverhalten, Eye-Tracking)",
+                "02 Conversion Funnel",
+                "03 UX-Design (Customer Experience, Customer Usability)",
+                "04 Kundenbefragungen"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Anforderungen unterschiedlicher Zielgruppen an die UI identifizieren und umsetzen",
+                "[D] Conversion-Pfade im Analytics-System anlegen und Micro-Conversions analysieren"
+              ]
+            },
+            {
+              "code": "04",
+              "title": "Rechtliche Regelungen und betriebliche Vorgaben (Informationspflichten, Wettbewerbsrecht, Markenschutz, Urheberrecht, Datenschutz) einhalten",
+              "themenkreise": [
+                "01 Rechtliche Vorgaben (UWG, Kartellrecht, Markenschutz, Compliance, Urheberrecht/Bildrecht, Datenschutzrecht)",
+                "02 Informationspflichten (Impressum/DDG, Widerrufsbelehrung, Datenschutzerklärung, PAngV, automatisierte Datenerfassung)"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Informationspflichten nach BGB und DDG umsetzen",
+                "[D] Rechte an genutzten Medien (Bild/Ton/Film) klären",
+                "[K] Aktivitäten auf UWG-Unbedenklichkeit prüfen & Impressum kontrollieren"
+              ]
+            },
+            {
+              "code": "05",
+              "title": "Technische und organisatorische Voraussetzungen und Rahmenbedingungen für neue Online-Vertriebskanäle einschätzen und Maßnahmen ableiten",
+              "themenkreise": [
+                "01 Schnittstellenmanagement bei B2B, B2C",
+                "02 Kompatibilität neuer Vertriebswege",
+                "03 Logistische Anforderungen"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Kritische Erfolgsfaktoren unterscheiden (Repricing, Content-Vorgaben, Taxonomien, Servicelevel)",
+                "[D] Bestehende Datenorganisation unterscheiden (ERP/Stammdaten, PIM/Mediadaten, Shop/Preise, LVS/Bestände)",
+                "[D] Vordefinierte technische Schnittstellen (API, CSV, EDI) & Implementierungsaufwand ermitteln"
+              ]
+            },
+            {
+              "code": "06",
+              "title": "Bei der Weiterentwicklung und Optimierung der Systeme mit internen und externen Dienstleistern kooperieren, Leistungsumfang definieren und kontrollieren",
+              "themenkreise": [
+                "01 Outsourcing, interne/externe Dienstleister",
+                "02 Projektmanagement und Projektmethoden (Scrum, Agilität, Priorisierung)"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Projektteam & Projektzeitplan erstellen",
+                "[D] Projektziel messbar beschreiben (SMART), Lastenheft & Erfolgskennzahlen erstellen",
+                "[D] Make-or-Buy-Entscheidungen vorbereiten & begründen",
+                "[D] Projektumsetzung dokumentieren"
+              ]
+            }
+          ],
+          "deepStudyNotes": [
+            {
+              "title": "1. Online-Vertriebskanäle, Marktplätze & neue Geschäftsmodelle (Re-Commerce / Vermietung)",
+              "summary": "Eigener Online-Shop vs. Marktplatz/Plattform vs. Social Commerce / Messenger vs. Re-Commerce.",
+              "paragraphs": [
+                "Der eigene Online-Shop bietet volle Markenkontrolle, direkten Kundendatenzugang (First-Party-Daten) und keine Provisionen pro Verkauf, erfordert jedoch hohe Initial- und Marketingkosten für Traffic-Aufbau. Marktplätze (z. B. Amazon, Otto, Zalando) liefern sofortige Reichweite und hohes Kundenvertrauen, kosten aber Verkaufsprovisionen (oft 8–18 %), schränken den Kundenkontakt ein und erzeugen direkten Preiswettbewerb (Buy-Box / Repricing).",
+                "Aktueller Prüfungstrend (Sommer 2026): Re-Commerce ('preloved goods', aufbereitete Retouren/Gebrauchtware) und Vermiet-Plattformen. Besonderheiten: Jeder gebrauchte Artikel erfordert eine Einzelprüfung auf Echtheit/Funktion, individuelle Fotografie/Beschreibung sowie individuelle Preiskalkulation erst nach Wareneingang."
+              ],
+              "bullets": [
+                "B2C vs. B2B-Schnittstellen: B2B verlangt oft OCI/PunchOut-Kataloge, EDI, individuelle Kundenpreise, Zahlung auf Ziel & Freigabe-Workflows.",
+                "Multichannel = Kanäle parallel nebeneinander; Cross-Channel = Kanäle verknüpft (Click & Collect); Omnichannel = nahtloses, kanalübergreifendes Einkaufserlebnis mit synchronem CRM/Bestand."
+              ],
+              "globetraderExample": "Globetrader GmbH (Sommer 2026) prüft eine 'preloved goods'-Kategorie und eine Vermiet-Plattform für Expeditionszelte: Vorteil sind Kundenbindung, neue preisbewusste Zielgruppen und Glaubwürdigkeit der UN-Nachhaltigkeitsziele; Nachteil sind hoher Prüf-/Logistikaufwand und Mindestsortimentsgröße (Bekleidung mit 640 aus 32.000 Retouren besser geeignet als Ausrüstung).",
+              "examTip": "Bei Make-or-Buy oder Kanalwahl-Aufgaben immer mindestens 2–3 Kriterien aus Kostensicht, Reichweite, Datenhoheit und Markenführung abwägen!"
+            },
+            {
+              "title": "2. UX, Eye-Tracking, Conversion Funnel & Micro-Conversions",
+              "summary": "Nutzerverhalten messen, Reibungsverluste im Funnel aufdecken und mobil/barrierefrei optimieren.",
+              "paragraphs": [
+                "Der Conversion Funnel bildet den Weg vom ersten Kontakt bis zum Kaufabschluss ab: Session/Besuch → Produktansicht (Product View) → Warenkorb (Add-to-Cart) → Checkout-Start → Kaufabschluss (Macro-Conversion). Dazwischen liegen Micro-Conversions (z. B. Filter nutzen, Produkt anklicken, Newsletter anmelden, Größenberater öffnen).",
+                "Wichtige Analyse-Tools: Klickverhalten/Heatmaps (wo wird geklickt, wie weit gescrollt?), Eye-Tracking (F-Muster, Blickverlauf auf Call-to-Action & Störer) und Analytics-Auswertung nach Endgerät (Desktop vs. Smartphone: hoher Traffic mobil, aber oft niedrigere CR durch umständlichen Mobile Checkout)."
+              ],
+              "bullets": [
+                "Hohe Bounce Rate (Absprungrate) auf Produktseite → falscher Traffic/Keyword, langer Ladezeit, unklarer Preis oder fehlende Verfügbarkeit.",
+                "Hohe Warenkorb-Abbruchrate → unerwartete Versandkosten, fehlende Wunsch-Zahlungsart (PayPal/Rechnung), Pflicht-Registrierung ohne Gastzugang."
+              ],
+              "globetraderExample": "Im Outlet der Globetrader GmbH (Sommer 2026) gibt es weniger Product Views (45 % vs. 82 % im regulären Shop) und weniger Warenkörbe (17 % vs. 43 %), aber eine deutlich höhere Checkout-Abschlussquote (73 % vs. 28 %), weil Schnäppchenkäufer gezielt kaufen.",
+              "examTip": "In der Prüfung genau zwischen Macro-Conversion (Kaufabschluss/Lead) und Micro-Conversion (Zwischenschritt im Chat/Shop) unterscheiden!"
+            },
+            {
+              "title": "3. Systemlandschaft (ERP, PIM, Shop, LVS, CRM) & Projektmethoden (Scrum)",
+              "summary": "Welches System hält welche Daten — und wie arbeiten interne Teams mit Dienstleistern agil zusammen?",
+              "paragraphs": [
+                "Saubere Datentrennung ist Prüfungsstandard: Das ERP (Enterprise Resource Planning) steuert Stammdaten, Einkauf, Preise, Aufträge und Buchhaltung. Das PIM (Product Information Management) verwaltet und reichert Produkttexte, Attribute, Übersetzungen und Mediadaten (über DAM) kanalspezifisch an. Das LVS/WMS (Lagerverwaltungssystem) verwaltet exakte Lagerplätze, Chargen und Bestandsverfügbarkeiten in Echtzeit.",
+                "Bei Projekten mit Dienstleistern stehen sich Wasserfall (Lastenheft vom Auftraggeber = WAS wird benötigt; Pflichtenheft vom Auftragnehmer = WIE wird es umgesetzt) und agile Methoden (Scrum) gegenüber."
+              ],
+              "bullets": [
+                "Scrum-Rollen: Product Owner (verantwortet Product Backlog & Priorisierung nach Business Value), Scrum Master (Methodencoach, beseitigt Impediments), Entwicklerteam (selbstorganisierte Umsetzung in 1–4-Wochen-Sprints).",
+                "Scrum-Artefakte & Events: Product Backlog, Sprint Backlog, Increment; Sprint Planning, Daily Scrum (15 Min.), Sprint Review (Abnahme mit Stakeholdern), Sprint Retrospective (Prozessverbesserung)."
+              ],
+              "globetraderExample": "Winter 2025/26: Für den neuen WhatsApp-Messenger-Vertriebskanal formuliert die Globetrader GmbH das Ziel SMART ('Mindestens 10 % Umsatzsteigerung im Messenger-Kanal im 1. HJ 2026 bis 30.06.2026 gegenüber Vorjahr').",
+              "examTip": "Lastenheft vs. Pflichtenheft verwechselt fast jeder zweite Prüfling: Merke 'L wie Auftraggeber-Wunsch (Last), P wie Auftragnehmer-Plan (Pflicht)'!"
+            },
+            {
+              "title": "4. Rechtliche Pflichten beim Shop-Betrieb (Stand 2027)",
+              "summary": "DDG, TDDDG, PAngV, UWG, UrhG/MarkenG und BFSG sicher beherrschen.",
+              "paragraphs": [
+                "Ein deutscher B2C-Online-Shop benötigt zwingend: ein leicht erkennbares, unmittelbar erreichbares und ständig verfügbares Impressum (§ 5 DDG — nicht mehr TMG!), eine vollständige Datenschutzerklärung (Art. 13 DSGVO) samt aktivem Cookie-Consent (§ 25 TDDDG — keine vorangekreuzten Kästchen!), eine Widerrufsbelehrung mit Musterformular, korrekte Preisangaben inkl. Gesamtpreis/USt./Versandkosten & Grundpreis sowie bei Rabatten den niedrigsten Gesamtpreis der letzten 30 Tage (§ 11 PAngV).",
+                "Achtung bei Bildern und Marken: Produktbilder vom Hersteller oder aus Bilddatenbanken erfordern explizite Nutzungsrechte (zeitlich, räumlich, inhaltlich nach UrhG); fremde Markennamen dürfen im SEA/Text nicht markenverletzend oder irreführend genutzt werden."
+              ],
+              "bullets": [
+                "Button-Lösung (§ 312j BGB): Bestellbutton muss eindeutig beschriftet sein ('Zahlungspflichtig bestellen'), wesentliche Produktmerkmale & Gesamtpreis direkt darüber.",
+                "Kündigungsbutton (§ 312k BGB): Bei Dauerschuldverhältnissen (z. B. Abo/Mitgliedschaft) zweistufiger, leicht auffindbarer Online-Kündigungsbutton ohne Login-Zwang."
+              ],
+              "globetraderExample": "Bei Einführung der Abo- oder Mietmodelle muss die Globetrader GmbH sowohl die Informationspflichten nach BGB/PAngV als auch die Barrierefreiheit (BFSG: Screenreader-Tauglichkeit, Kontraste, Tastaturbedienung) umsetzen.",
+              "examTip": "In Musterlösungen ab 2025 unbedingt § 5 DDG (statt TMG) und § 25 TDDDG (statt TTDSG) schreiben — zeigt sofort aktuelles Wissen!"
+            }
+          ]
+        },
+        {
+          "id": "gp-02",
+          "code": "GP 02",
+          "title": "Waren- oder Dienstleistungssortiment mitgestalten und online bewirtschaften",
+          "weightPercent": 25,
+          "examFrequency": "Sehr hoch (12/13 Jahrgänge)",
+          "seenInExams": [
+            "Sommer 2026 (SWOT & Marktvolumen)",
+            "Winter 2025/26 (E-Bike Handelskalkulation)",
+            "Sommer 2025 (Renner-Penner/Sortiment)",
+            "Winter 2024/25",
+            "Sommer 2024",
+            "Sommer 2023"
+          ],
+          "relatedPodcastId": "ep04",
+          "relatedVideoId": "vid02",
+          "relatedGraphicId": "gfx02",
+          "flashcardCategory": "gp-02",
+          "legalUpdates2027": [
+            "PAngV § 11 (seit 2022): Bei Preisermäßigungen/Streichpreisen muss der niedrigste Gesamtpreis der letzten 30 Tage angegeben werden!",
+            "Grundpreisangabe einheitlich in 1 kg / 1 l / 1 m / 1 m² / 1 m³ (ohne alte 100g/100ml-Ausnahme)."
+          ],
+          "handlungskomplexe": [
+            {
+              "code": "01",
+              "title": "Potenziale anderer Vertriebskanäle beurteilen und Möglichkeiten der Nutzung prüfen",
+              "themenkreise": [
+                "01–06 Reichweite, Nutzerprofile, Nutzungssituation, Transaktionsprozess/-kosten, Wettbewerb",
+                "07 Vertriebskanäle (Online, Stationär, Außendienst, Print, Telefon, Social Media, E-Procurement)",
+                "08 Methoden (Nutzwertanalyse, SWOT-Analyse)"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Chancen und Risiken zusätzlicher Vertriebskanäle beurteilen",
+                "[D] Organisatorische Voraussetzungen prüfen",
+                "[K] Marktpotenzial, Marktvolumen, Marktanteil und Wettbewerbssituation analysieren"
+              ]
+            },
+            {
+              "code": "02",
+              "title": "Testmethoden zur laufenden Optimierung des Nutzungsprozesses einsetzen und Ergebnisse auswerten",
+              "themenkreise": [
+                "01 Testumgebung",
+                "02 Test-Größe",
+                "03 Testverfahren (A/B-Tests, Multivariate Tests)"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Test-Aufbau & Benchmarks entwickeln",
+                "[D] Hypothesen formulieren",
+                "[D] A/B-Test unter Berücksichtigung statistischer Signifikanz aufsetzen & auswerten",
+                "[D] Formen des Testens unterscheiden (Befragung, Labor-Test)"
+              ]
+            },
+            {
+              "code": "03",
+              "title": "Qualitätssichernde Maßnahmen anwenden",
+              "themenkreise": [
+                "01 Qualitätssicherung von Prozessen"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Qualitätskennzahlen definieren & kontrollieren (Null-Treffer, 404-Meldungen)",
+                "[D] Prozesse der Produktanlage & Angebotsgestaltung dokumentieren",
+                "[K] Einhaltung kontrollieren; bei Abweichungen Maßnahmen ergreifen"
+              ]
+            },
+            {
+              "code": "04",
+              "title": "Bei Preiskalkulationen mitwirken",
+              "themenkreise": [
+                "01 Qualitativer/quantitativer Angebotsvergleich",
+                "02 Kalkulationsmethoden (Vorwärts-, Rückwärts-, Differenzkalkulation)",
+                "03 Dynamic Pricing",
+                "04 Deckungsbeitragsrechnung"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Preisstellung im Wettbewerb vergleichen",
+                "[D] Deckungsbeitragsrechnung durchführen",
+                "[D] Verkaufspreise auf Basis Lieferanten, Wettbewerb und Gewinnerwartung kalkulieren",
+                "[D] Faktoren für dynamische Preisgestaltung ermitteln"
+              ]
+            },
+            {
+              "code": "05",
+              "title": "Vorschläge für die kunden- und ertragsorientierte Weiterentwicklung des Sortiments erarbeiten",
+              "themenkreise": [
+                "01 Sortimentsanalyse (Sortimentsbreite/-tiefe, Kern-/Randsortiment)",
+                "02 Sortimentserweiterung, -bereinigung, -diversifikation",
+                "03 Produktelimination"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Trends beobachten & Maßnahmen ableiten",
+                "[D] Bestehende Sortimente analysieren & Umsatzprognosen erstellen",
+                "[D] Operative Daten (Nachfrage, Retouren, Controlling) in Sortimentsentscheidungen überführen"
+              ]
+            }
+          ],
+          "deepStudyNotes": [
+            {
+              "title": "1. SWOT-Analyse, Nutzwertanalyse & Marktdaten",
+              "summary": "Strategische Entscheidungsverfahren aus nahezu jeder zweiten IHK-GP-Prüfung.",
+              "paragraphs": [
+                "Die SWOT-Analyse trennt strikt zwischen internen Faktoren des Unternehmens (Strengths = Stärken, Weaknesses = Schwächen — selbst beeinflussbar) und externen Umwelt-/Marktfaktoren (Opportunities = Chancen, Threats = Risiken — nicht direkt beeinflussbar). Daraus entstehen 4 Strategie-Kombinationen: SO (Offensiv/Ausbau), WO (Aufholen/Kooperation), ST (Diversifikation/Abwehr), WT (Verteidigung/Risikoreduktion).",
+                "Die Nutzwertanalyse (Scoring-Modell) bewertet Alternativen anhand gewichteter Kriterien (Summe der Gewichte = 100 % bzw. 1,0). Wichtig: Kriterien werden nach Punkteskala (z. B. 1–10) bewertet, jeweils mit dem Gewicht multipliziert und aufsummiert. Sie berücksichtigt auch qualitative Kriterien (Usability, Supportqualität) neben dem reinen Preis!"
+              ],
+              "bullets": [
+                "Marktpotenzial = maximal mögliche Aufnahmefähigkeit eines Marktes (alle potenziellen Käufer).",
+                "Marktvolumen = tatsächlich realisierter Gesamtumsatz/-absatz aller Anbieter im Markt.",
+                "Marktanteil (%) = (Eigener Umsatz / Marktvolumen) × 100."
+              ],
+              "globetraderExample": "Sommer 2026: Globetrader entwickelt SO-Strategien (Markenstärke fürs Vermietgeschäft nutzen), WO-Strategien (Partnerschaft mit Vermietplattformen wegen fehlender IT-Erfahrung), ST-Strategien (hohe Produktqualität als Differenzierung) und WT-Strategien (umfassender Versicherungsschutz gegen Beschädigungsrisiken).",
+              "examTip": "Bei SWOT-Strategien in der IHK-Lösung IMMER konkreten Betriebsbezug herstellen — keine bloßen Lehrbuchsätze ohne Produkt-/Firmenbezug!"
+            },
+            {
+              "title": "2. Handelskalkulation: Vorwärts, Rückwärts, Differenz & Dynamic Pricing",
+              "summary": "Sichere 10–15 Punkte in der Prüfung durch fehlerfreie Kalkulationsschemata.",
+              "paragraphs": [
+                "Das Grundschema besteht aus drei Blöcken: (1) Bezugskalkulation: Listeneinkaufspreis − Lieferrabatt = Zieleinkaufspreis − Lieferskonto = Bareinkaufspreis + Bezugskosten = Bezugspreis (Einstandspreis). (2) Selbstkosten- & Verkaufskalkulation: Bezugspreis + Handlungskostenzuschlag = Selbstkostenpreis + Gewinnzuschlag = Barverkaufspreis. (3) Vom Barverkaufspreis zum Bruttoverkaufspreis: ACHTUNG 'Im-Hundert-Rechnung' bei Kundenskonto und Kundenrabatt! Listenverkaufspreis (netto) + USt. (19 % oder 7 %) = Bruttoverkaufspreis.",
+                "Bei Rückwärtskalkulation startest du mit dem am Markt durchsetzbaren Bruttoverkaufspreis und rechnest rückwärts bis zum maximal möglichen Listeneinkaufspreis. Bei Differenzkalkulation rechnest du von oben bis Selbstkosten und von unten bis Barverkaufspreis — die Differenz ist der tatsächlich erzielbare Gewinn (€ und %)."
+              ],
+              "bullets": [
+                "Falle 1: Bezugskosten (z. B. Fracht/Versicherung) werden erst NACH Abzug von Rabatt und Skonto auf den Bareinkaufspreis addiert!",
+                "Falle 2: Kundenskonto & Kundenrabatt werden IM Hundert aufgeschlagen: Zielverkaufspreis = Barverkaufspreis / (1 − Skonto%), Listenverkaufspreis = Zielverkaufspreis / (1 − Rabatt%).",
+                "Dynamic Pricing passt Preise automatisiert nach Nachfrage, Tageszeit, Lagerbestand, Wetter/Saison, Wettbewerberpreisen (Repricing) und Zahlungsbereitschaft an (Grenze: Preisuntergrenze + § 11 PAngV)."
+              ],
+              "globetraderExample": "Winter 2025/26 E-Bike-Kalkulation: Listeneinkaufspreis 6.200 € − 10 % Lieferantenrabatt (620 €) = Zieleinkaufspreis 5.580 € − 2 % Lieferskonto (111,60 €) = Bareinkaufspreis 5.468,40 € + 26,60 € Bezugskosten = Bezugspreis 5.495,00 €.",
+              "examTip": "Immer erst klären: Handelt es sich beim vorgegebenen Endpreis um Netto oder Brutto (19 % USt. herausrechnen mit / 1,19)?"
+            },
+            {
+              "title": "3. Sortimentsgestaltung, Renner-Penner & A/B-Testing",
+              "summary": "Sortimentsbreite vs. -tiefe, Produktelimination, Null-Treffer und saubere Testmethodik.",
+              "paragraphs": [
+                "Sortimentsbreite = Anzahl verschiedener Produktkategorien/Warengruppen (z. B. Bekleidung, Zelte, Schuhe, Rucksäcke). Sortimentstiefe = Anzahl Varianten innerhalb einer Kategorie (Marken, Größen, Farben). Kernsortiment (Hauptumsatzträger), Randsortiment (ergänzend, Impuls/Saison), NOS-Ware (Never-Out-of-Stock, ganzjährig sofort lieferbare Standardartikel).",
+                "Sortimentsanpassungen erfolgen durch Erweiterung (Breite oder Tiefe), Bereinigung/Produktelimination (Entfernung unrentabler Penner-Artikel nach vorheriger Prüfung von Verbundeffekten/Cross-Selling!) oder Diversifikation (horizontal = verwandte Stufe, vertikal = vor-/nachgelagerte Wertschöpfung wie Eigenmarken-Produktion, lateral = völlig neuer Bereich)."
+              ],
+              "bullets": [
+                "A/B-Test: Vergleich von 2 Varianten (Original A vs. Variante B) bei zufälliger Besucheraufteilung unter identischen Rahmenbedingungen (ein Parameter geändert!). Auswertung erst nach Erreichen statistischer Signifikanz (ausreichende Stichprobengröße & Testdauer).",
+                "Multivariater Test (MVT): Testet mehrere Seitenelemente & Kombinationen gleichzeitig — braucht extrem viel Traffic.",
+                "Qualitätssicherung: Null-Treffer-Quote in der Onsite-Suche senken (Synonyme, Fehlertoleranz, Sortimentslücken erkennen) und 404-Fehler durch 301-Weiterleitungen abfangen."
+              ],
+              "globetraderExample": "Sommer 2025 GP Aufgabe 2: Kategorisierung in Renner (hoher Umsatz, niedriger Bestand/schneller Umschlag), Gewinner, Schläfer und Penner (niedriger Umsatz, hoher Bestand → Abverkauf/Rabatt oder Elimination).",
+              "examTip": "Bei Produktelimination NIE vorschnell nur nach niedrigem Einzel-Deckungsbeitrag streichen — immer prüfen, ob der Artikel als Frequenzbringer/Zubehör für Hauptprodukte dient (Verbundeffekt)!"
+            }
+          ]
+        },
+        {
+          "id": "gp-03",
+          "code": "GP 03",
+          "title": "Online-Marketing entwickeln und umsetzen",
+          "weightPercent": 25,
+          "examFrequency": "Sehr hoch (13/13 Jahrgänge)",
+          "seenInExams": [
+            "Sommer 2026",
+            "Winter 2025/26 (Gen Z/Y/X WhatsApp/TikTok)",
+            "Sommer 2025",
+            "Winter 2024/25",
+            "Sommer 2024",
+            "Winter 2023/24"
+          ],
+          "relatedPodcastId": "ep06",
+          "relatedVideoId": "vid03",
+          "relatedGraphicId": "gfx04",
+          "flashcardCategory": "gp-03",
+          "legalUpdates2027": [
+            "E-Mail-/Messenger-Werbung erfordert vorherige ausdrückliche Einwilligung (Opt-in, Double-Opt-in-Nachweis) nach § 7 UWG; Bestandskunden-Ausnahme nur unter strengen 4 Voraussetzungen des § 7 Abs. 3 UWG.",
+            "Tracking-Pixel & Marketing-Cookies benötigen aktives Consent-Banner nach § 25 TDDDG + DSGVO (keine Nudging-/Dark-Patterns!).",
+            "UWG-Kennzeichnungspflicht für Influencer/Native Ads ('Werbung'/'Anzeige'), Verbot von Fake-Bewertungen & Pflicht zur Angabe, ob Bewertungen auf Echtheit geprüft wurden (§ 5b Abs. 3 UWG)."
+          ],
+          "handlungskomplexe": [
+            {
+              "code": "01",
+              "title": "Zielgruppen- und produktgruppengerechte Online-Marketingmaßnahmen entwickeln (Neukundengewinnung, Bestandskundenbindung, Reaktivierung)",
+              "themenkreise": [
+                "01 Grundlagen (Push-/Pull-Marketing)",
+                "02 Marketingziele/Werbeziele",
+                "03 Maßnahmen (SEM/SEO/SEA, Social Media, Content-Marketing, Retargeting, E-Mail-Marketing, Gutscheine, Personalisierte Werbung, Performance-Marketing, Regionales Online-Marketing, Produktdatenmarketing)"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Kundengruppen im ERP/CRM unterscheiden",
+                "[D] Potenziale wesentlicher Werbekanäle nach Zielgruppe unterscheiden",
+                "[D] Zielgruppengerechte Angebote entwickeln"
+              ]
+            },
+            {
+              "code": "02",
+              "title": "Nutzungs- und Kundendaten zum Zweck zielgerichteter Werbeansprache erheben und verarbeiten",
+              "themenkreise": [
+                "01 Erhebung (Websiteaufrufe, Warenkörbe, Transaktionen)",
+                "02 Informationen über Kunden",
+                "03 Kundensegmentierung",
+                "04 Analyse des Nutzerverhaltens"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Cookies/Tracking-Pixel datenschutzkonform setzen",
+                "[D] Zustimmung zur aktiven Ansprache einholen",
+                "[D] Nutzungsdaten aggregiert auswerten, Anstoßketten definieren & Segmentierung für Push-Werbung aufbauen"
+              ]
+            },
+            {
+              "code": "03",
+              "title": "Inhalt für verschiedene Online-Werbekanäle und -formate auswählen, bereitstellen, testen und Platzierung prüfen",
+              "themenkreise": [
+                "01 Werbeplanung/Mediaplanung",
+                "02 Werbeformate",
+                "03 Werbeinhalte"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Positionen, Platzierungen & Werbemittel (Carousel, Skyscraper, Banner, Video) vorbereiten",
+                "[D] Technische Vorgaben & Bidding-Verfahren in Auktionen einsetzen",
+                "[D] Retargeting & Landingpages optimieren",
+                "[K] Ausspielung im sichtbaren Bereich (Viewability) prüfen"
+              ]
+            },
+            {
+              "code": "04",
+              "title": "Die Ausgestaltung der Kontaktstrecke (Customer Journey) planen und optimieren",
+              "themenkreise": [
+                "01 Customer Journey",
+                "02 Conversion Funnel",
+                "03 Micro Conversions",
+                "04 Landingpages"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Micro Conversions definieren & Customer Journeys mappen",
+                "[D] Attributionsmodelle anwenden & Werbebudget zuteilen",
+                "[D] Reaktanz beobachten & Maßnahmen ergreifen"
+              ]
+            },
+            {
+              "code": "05",
+              "title": "Den Werbeerfolg unter Kosten-Nutzen-Aspekten messen und Maßnahmen ableiten",
+              "themenkreise": [
+                "01 Abrechnungsmodelle (CPM/CPC/CPO)",
+                "02 Kennzahlen (Cost of Sale/ROAS)",
+                "03 Werbeerfolgskontrolle"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Kennzahlen unterscheiden & Werbeerfolgsrechnung durchführen",
+                "[D] Werbekosten-Umsatz-Relation (KUR) nach Kanal erstellen",
+                "[D] Customer Lifetime Value einbeziehen"
+              ]
+            },
+            {
+              "code": "06",
+              "title": "Rechtliche Regelungen des Online-Marketings einhalten",
+              "themenkreise": [
+                "01 Rechtliche Vorgaben (UWG, DDG, Urheberrecht/Bildrechte, Datenschutzrecht, Pflichtangaben)"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Rechtskonforme Datenschutzerklärung & Cookie-Info einsetzen",
+                "[D] Markenschutz beim Brand Bidding berücksichtigen",
+                "[D] Preisangaben rechtskonform umsetzen & auf Abmahngefährdung prüfen"
+              ]
+            },
+            {
+              "code": "07",
+              "title": "Marketingmaßnahmen von Wettbewerbern beobachten und auswerten (Benchmarking)",
+              "themenkreise": [
+                "01 Monitoring",
+                "02 Benchmarking"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Maßnahmen ableiten",
+                "[D] Testbestellungen bei Wettbewerbern & Anstoßketten dokumentieren",
+                "[K] Performance in Suchmaschinen beobachten"
+              ]
+            }
+          ],
+          "deepStudyNotes": [
+            {
+              "title": "1. Push vs. Pull, Zielgruppen & Maßnahmen-Mix (Neukunden / Bestandskunden / Reaktivierung)",
+              "summary": "Welcher Kanal für welches Marketingziel eingesetzt wird.",
+              "paragraphs": [
+                "Pull-Marketing holt aktiv suchende Nutzer ab (SEO, SEA-Suchanzeigen, Content-Marketing, Preisvergleichsportale / Produktdatenmarketing). Push-Marketing sendet Botschaften aktiv an Nutzer, die gerade nicht aktiv suchen (Display-Banner, Social Ads, E-Mail-Newsletter, Retargeting, Push-Notifications).",
+                "Je Lebenszyklus-Phase braucht es passende Instrumente: Neukundengewinnung → SEA, Social Ads, SEO, Neukunden-Gutschein; Bestandskundenbindung → personalisierte Newsletter, Treueprogramme, Cross-Selling-E-Mails; Reaktivierung abwanderungsgefährdeter Kunden → automatisierte Trigger-Mails ('Wir vermissen Sie' + zeitlich befristeter Gutschein)."
+              ],
+              "bullets": [
+                "Reaktanz: Psychologische Abwehrreaktion der Kunden bei zu aufdringlichem Retargeting / zu hoher Frequenz (Frequency Capping als Gegenmaßnahme!).",
+                "Brand Bidding: Schalten von SEA-Anzeigen auf fremde Markennamen — im reinen Keyword-Targeting meist zulässig, im sichtbaren Anzeigentext jedoch regelmäßig Markenrechtsverstoß (MarkenG) & Irreführung (UWG)!"
+              ],
+              "globetraderExample": "Winter 2025/26: Altersgruppen-Analyse für Messenger/Social Media — Gen Z nutzt zu 92 % WhatsApp und >50 % TikTok; Gen X (88 % WhatsApp) und Babyboomer (50 % WhatsApp) erreicht man kaum über TikTok, aber gut über WhatsApp.",
+              "examTip": "Bei Kampagnenzielen immer nach SMART formulieren und zwischen Neukunden-, Bestandskunden- und Reaktivierungsziel unterscheiden!"
+            },
+            {
+              "title": "2. Abrechnungsmodelle & Marketing-KPIs sicher berechnen",
+              "summary": "CPM/TKP, CPC, CPL, CPO, CTR, CR, ROAS und KUR — Pflichtstoff in fast jeder GP-Prüfung.",
+              "paragraphs": [
+                "Bei den Abrechnungsmodellen trägt das Risiko je nach Modell der Werbetreibende oder der Publisher: CPM/TKP (Cost per Mille = Preis pro 1.000 Sichtkontakte/Ad Impressions — Reichweiten-/Branding-Ziel, Risiko beim Werbetreibenden), CPC (Cost per Click — Traffic-Ziel), CPL (Cost per Lead — Interessenten-Gewinnung), CPO/CPA (Cost per Order — Umsatz-/Abschlussziel, niedrigstes Risiko für den Shop)."
+              ],
+              "bullets": [
+                "CTR (%) = (Klicks / Impressions) × 100",
+                "Conversion Rate CR (%) = (Käufe / Besuche bzw. Klicks) × 100",
+                "ROAS (Return on Ad Spend) = Umsatz aus Werbung / Werbekosten (Faktor oder %; z. B. ROAS 5 = 5 € Umsatz je 1 € Werbekosten)",
+                "KUR (Kosten-Umsatz-Relation %) = (Werbekosten / Umsatz) × 100 (= Kehrwert von ROAS!)"
+              ],
+              "globetraderExample": "Typische Rechnung: 2.000 € Werbekosten bei CPC 0,50 € = 4.000 Klicks. Bei 3 % CR = 120 Bestellungen. Bei 80 € Netto-Ø-Warenkorb = 9.600 € Umsatz → CPO = 16,67 €, ROAS = 4,8, KUR = 20,83 %.",
+              "examTip": "Immer prüfen, ob mit Netto- oder Bruttoumsatz gerechnet wird! Wirtschaftlich sinnvoll ist eine Kampagne nur, wenn die KUR unter der Deckungsbeitragsmarge (DB %) liegt — sonst zahlt man drauf!"
+            },
+            {
+              "title": "3. Customer Journey & Attributionsmodelle",
+              "summary": "Wie verteilt man den Werbeerfolg fair auf mehrere Touchpoints?",
+              "paragraphs": [
+                "Kaum ein Kunde kauft beim ersten Klick. Eine typische Customer Journey läuft über z. B. Instagram Ad (Awareness) → Google Suche / Blog (Consideration) → Retargeting-Banner → Newsletter-Gutschein → Kaufabschluss.",
+                "Attributionsmodelle regeln die Budgetzuordnung: Last-Click (100 % an letzten Touchpoint — unterschätzt Awareness-Kanäle!), First-Click (100 % an Erstkontakt), Linear (gleichmäßig auf alle), Zeitverlauf (Time Decay — jüngere Touchpoints stärker) oder Badewannen-/Positionsbasiert (z. B. 40 % First, 40 % Last, 20 % Mitte)."
+              ],
+              "bullets": [
+                "Cross-Device-Tracking & Cookie-Verlust (Third-Party-Cookie-Einschränkungen, Consent-Ablehnungen) erschweren saubere Attribution — Gegenmaßnahmen sind Server-Side-Tracking, First-Party-Daten und Gutscheincodes/UTM-Parameter."
+              ],
+              "globetraderExample": "Setzt Globetrader nur auf Last-Click, wird ein teurer YouTube-Inspire-Spot scheinbar 'unrentabel', obwohl er die spätere Markensuche bei Google erst ausgelöst hat.",
+              "examTip": "In offenen GP-Aufgaben bei Attributionsmodellen immer Vor- und Nachteile von Last-Click gegenüber linearen/positionsbasierten Modellen nennen!"
+            }
+          ]
+        },
+        {
+          "id": "gp-04",
+          "code": "GP 04",
+          "title": "Kaufmännische Steuerung und Kontrolle nutzen",
+          "weightPercent": 25,
+          "examFrequency": "Sehr hoch (11/13 Jahrgänge)",
+          "seenInExams": [
+            "Sommer 2026 (Return-Quote / Kennzahlen)",
+            "Winter 2025/26",
+            "Sommer 2025",
+            "Winter 2024/25 (EK-Rentabilität & Liquidität)",
+            "Sommer 2024",
+            "Sommer 2023 (DB & Preisuntergrenze)"
+          ],
+          "relatedPodcastId": "ep07",
+          "relatedVideoId": "vid01",
+          "relatedGraphicId": "gfx03",
+          "flashcardCategory": "gp-04",
+          "legalUpdates2027": [],
+          "handlungskomplexe": [
+            {
+              "code": "01",
+              "title": "Informationen des externen Rechnungswesens nutzen; Ergebnisse der Kosten- und Leistungsrechnung analysieren",
+              "themenkreise": [
+                "01 Werteströme",
+                "02 Periodenabschlüsse",
+                "03 Kennzahlen (Liquidität 1./2. Grades, Eigenkapitalrentabilität, Umsatzrentabilität)",
+                "04 Kostenrechnung (Deckungsbeitragsrechnung, Betriebsergebnis, Gewinnschwelle, Preisuntergrenze)",
+                "05 Vollkostenrechnung (Kostenarten, -stellen, -träger)",
+                "06 Reflexion (Planzahlen, Soll-/Ist-Vergleich, Abweichungsanalyse, Reporting, Branchenvergleich)"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Wirtschaftlichen Erfolg von Artikeln/Sortimentsbereichen ermitteln",
+                "[D] Periodische Abschlüsse auf Vollkostenbasis analysieren",
+                "[D] Liquiditäts- und Rentabilitätskennzahlen berechnen"
+              ]
+            },
+            {
+              "code": "02",
+              "title": "Betriebliche nutzungs- und sortimentsbezogene Kennzahlen ermitteln und Rückabwicklungen analysieren",
+              "themenkreise": [
+                "01 Produktbezogene Kennzahlen (Absatz, Umsatz, Brutto-Nachfrage, Null-Treffer)",
+                "02 Leistungsqualität (Reklamationsquote, Conversion Rate)",
+                "03 Analyse der Rückabwicklung (Retourenquote, Retourenwert, Retourenprozess, Stornoquote, Widerrufsquote)"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Retouren, Stornos und Widerrufe nach Kategorien oder Kundensegmenten analysieren",
+                "[D] Kennzahlen berechnen"
+              ]
+            },
+            {
+              "code": "03",
+              "title": "Statistiken erstellen und auswerten",
+              "themenkreise": [
+                "01 Daten-Import/-Export (auswertbare Dateien)",
+                "02 Datenaufbereitung",
+                "03 Datenanalyse",
+                "04 Visualisierung/Tabellen/Diagramme"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Tabellenkalkulation nutzen",
+                "[D] CSV-Datei in Tabellenformat umwandeln",
+                "[D] Unstrukturierte Daten tabellarisch aufbereiten"
+              ]
+            },
+            {
+              "code": "04",
+              "title": "Kundenwertanalysen durchführen und Schlussfolgerungen ableiten",
+              "themenkreise": [
+                "01 RFM (Recency, Frequency, Monetary Value)",
+                "02 Customer Lifetime Value (CLV)"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Kundendatenbank nach RFM segmentieren",
+                "[D] Kundensegmente nach Herkunft/Kaufverhalten auswerten",
+                "[D] CLV-Analyse pro Segment hochrechnen & Vertriebskanäle anhand Kundenstruktur bewerten"
+              ]
+            },
+            {
+              "code": "05",
+              "title": "Betriebliche Prozesse analysieren, optimieren und dokumentieren (EPK)",
+              "themenkreise": [
+                "01 Betriebliche Prozesse (Prozessaufnahme, -darstellung, -analyse, -optimierung)",
+                "02 Kundenservice-Vorfälle",
+                "03 Interne Auftragsbearbeitungszeiten",
+                "04 Leistungsqualität (Lieferzeit, Pickfehler, Überbuchung)"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Prozesse durch EPK darstellen & Optimierungspotenzial aufzeigen",
+                "[D] Durchschnittliche Durchlaufzeit, Zustellzeit & Vertragsabwicklungskosten (Picking, Packing, Shipping) ermitteln",
+                "[D] Alternativen der Bereitstellung analysieren"
+              ]
+            }
+          ],
+          "deepStudyNotes": [
+            {
+              "title": "1. Deckungsbeitrag, Gewinnschwelle (Break-Even) & Preisuntergrenzen",
+              "summary": "Das mit Abstand meistgeprüfte Rechenthema im Teil GP!",
+              "paragraphs": [
+                "Die Teilkostenrechnung trennt in fixe Kosten (Kf — unabhängig von der Stückzahl, z. B. Miete, Shop-Lizenz, Grundgehälter) und variable Kosten (kv je Stück — z. B. Wareneinsatz/Bezugspreis, Verpackung, Versand, Zahlungsgebühren). Der Stückdeckungsbeitrag (db = Nettoverkaufspreis p − kv) gibt an, wie viel Euro jedes verkaufte Stück zur Deckung der Fixkosten beiträgt.",
+                "Gesamtdeckungsbeitrag DB = db × Menge (x). Das Betriebsergebnis (Gewinn/Verlust) beträgt DB − Kf. Am Break-Even-Point (Gewinnschwelle) gilt DB = Kf, also Gewinnschwellenmenge x_BEP = Kf / db. Ergebnis bei Stückzahlen IMMER auf die nächste ganze Zahl aufrunden!"
+              ],
+              "bullets": [
+                "Kurzfristige Preisuntergrenze (PUG_kurz) = variable Stückkosten kv (db = 0; nur vorübergehend bei Unterbeschäftigung sinnvoll, da Fixkosten ungedeckt bleiben).",
+                "Langfristige Preisuntergrenze (PUG_lang) = volle Stückkosten (kv + Kf / x), also Selbstkostenpreis.",
+                "Achtung Netto! Bruttopreise immer erst durch 1,19 (oder 1,07) teilen und Retourenmengen bei der Absatzmenge abziehen!"
+              ],
+              "globetraderExample": "Sommer 2023 GP: (330 − 45 retournierte Hosen) × (99,00 € / 1,19) = 23.710,08 € Netto-Umsatz. Stückpreis netto 83,19 € − Bezugspreis 54,00 € − var. Handlungskosten 13,00 € = db 16,19 €; kurzfristige Preisuntergrenze = 54,00 + 13,00 = 67,00 €.",
+              "examTip": "In der Klausur IMMER prüfen, ob Retouren angegeben sind! Retournierte Ware bringt 0 € Erlös (oder verursacht sogar Rückabwicklungskosten) und senkt die abgesetzte Menge!"
+            },
+            {
+              "title": "2. Liquidität, Rentabilität & Soll-/Ist-Vergleich",
+              "summary": "Externe & interne Kennzahlen aus Bilanz und GuV sicher berechnen.",
+              "paragraphs": [
+                "Liquiditätskennzahlen messen die Zahlungsfähigkeit: Liquidität 1. Grades (Barliquidität) = (Flüssige Mittel / kurzfristige Verbindlichkeiten) × 100 (Richtwert oft 10–30 %). Liquidität 2. Grades (Einzugsliquidität) = ((Flüssige Mittel + kurzfristige Forderungen) / kurzfristige Verbindlichkeiten) × 100 (Richtwert ≥ 100 %!). Liquidität 3. Grades nimmt noch Vorräte dazu.",
+                "Rentabilitätskennzahlen setzen den Gewinn ins Verhältnis zum eingesetzten Kapital oder Umsatz: Eigenkapitalrentabilität (%) = (Gewinn / Eigenkapital) × 100. Umsatzrentabilität (%) = (Gewinn / Netto-Umsatz) × 100. ROI = Umsatzrentabilität × Kapitalumschlag."
+              ],
+              "bullets": [
+                "Soll-/Ist-Vergleich & Abweichungsanalyse: Absolute Abweichung = Ist − Soll; Relative Abweichung (%) = ((Ist − Soll) / Soll) × 100.",
+                "Vollkostenrechnung: Kostenartenrechnung ('Welche Kosten sind angefallen?') → Kostenstellenrechnung ('Wo sind sie angefallen?' / BAB) → Kostenträgerrechnung ('Wofür?' / Kalkulation)."
+              ],
+              "globetraderExample": "Winter 2024/25 GP: Berechnung der Eigenkapitalrentabilität (Gewinn / Eigenkapital × 100) bei Sinken des Betriebsgewinns von 15.600 € auf 5.000 €.",
+              "examTip": "Bei Liquidität 2. Grades NIEMALS das Anlagevermögen oder Vorräte mit in den Zähler nehmen — Vorräte gehören erst in Liquidität 3. Grades!"
+            },
+            {
+              "title": "3. Kundenwertanalyse (RFM & CLV) und EPK-Prozesse",
+              "summary": "Wertvolle Kundensegmente identifizieren und Abläufe als EPK fehlerfrei modellieren.",
+              "paragraphs": [
+                "Das RFM-Modell segmentiert Bestandskunden anhand von drei Messwerten aus der Kaufhistorie: Recency (R: Wie lange liegt der letzte Kauf zurück? — je kürzer, desto höher der Score), Frequency (F: Wie oft wurde gekauft?), Monetary Value (M: Wie hoch war der bisherige Umsatz/Ertrag?). Kunden mit Score 5-5-5 sind Top-VIPs, Kunden mit 1-4-4 waren früher treu und sollten dringend reaktiviert werden.",
+                "Der Customer Lifetime Value (CLV) rechnet den gesamten Deckungsbeitrag eines Kunden über seine gesamte Geschäftsbeziehung hoch (abzüglich Akquisitions- und Betreuungskosten). So rechtfertigt ein hoher CLV auch höhere CPOs bei der Neukundengewinnung."
+              ],
+              "bullets": [
+                "EPK (Ereignisgesteuerte Prozesskette): Immer strenger Wechsel zwischen Ereignis (Sechseck, passiv z. B. 'Bestellung eingegangen') und Funktion (abgerundetes Rechteck, aktiv z. B. 'Lagerbestand prüfen').",
+                "Konnektoren (Kreise): AND (alle Zweige parallel), OR (ein oder mehrere Zweige), XOR (entweder-oder, exklusiv!). WICHTIG: Nach einem Ereignis darf in einer sauberen EPK NIE ein XOR/OR-Split folgen — Entscheidungen trifft immer eine Funktion!"
+              ],
+              "globetraderExample": "Fulfillment-KPIs in der Prüfung: Durchlaufzeit = Summe aus Liege-, Transport-, Picking-, Packing- und Übergabezeit; Pickfehlerquote = (falsch kommissionierte Positionen / Gesamtpositionen) × 100; Retourenquote = (Retourenmenge / versendete Menge) × 100.",
+              "examTip": "Bei CSV-Datenaufbereitungs-Aufgaben in GP 04 immer an Trennzeichen (Semikolon vs. Komma), Zeichenkodierung (UTF-8 für Umlaute!), Datumsformate und Dezimaltrennzeichen (Punkt vs. Komma) denken!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kuko",
+      "title": "Kundenkommunikation im E-Commerce",
+      "shortTitle": "Kundenkommunikation (KuKo)",
+      "durationMinutes": 60,
+      "totalPoints": 100,
+      "weightTotalPercent": 15,
+      "format": "2 ungebundene Aufgaben: Aufgabe 1 Verträge abwickeln (ca. 40 Punkte / 25 Min.) + Aufgabe 2 Kundenkommunikation gestalten (ca. 60 Punkte / 35 Min.)",
+      "color": "#059669",
+      "gebiete": [
+        {
+          "id": "kuko-01",
+          "code": "KuKo 01",
+          "title": "Verträge aus dem Online-Vertrieb abwickeln",
+          "weightPercent": 40,
+          "examFrequency": "Sehr hoch (12/13 Jahrgänge)",
+          "seenInExams": [
+            "Sommer 2026 (Miet-/Kauf-/Leihvertrag, Gutschrift vs. Erstattung, Kaution)",
+            "Winter 2025/26 (Schlechtleistung, Nacherfüllung, 3 Mahnstufen, Verzugszinsen)",
+            "Sommer 2025 (Rücksendekosten & Retouren)",
+            "Winter 2024/25 (Verjährung 31.12.2027)",
+            "Winter 2022/23",
+            "Sommer 2021"
+          ],
+          "relatedPodcastId": "ep09",
+          "relatedVideoId": "vid06",
+          "relatedGraphicId": "gfx06",
+          "flashcardCategory": "kuko-01",
+          "legalUpdates2027": [
+            "Sachmängelhaftung (§§ 434, 477 BGB): Bei B2C-Verbrauchsgüterkauf gilt seit 2022 eine Beweislastumkehr von 12 Monaten (statt früher 6 Monaten)!",
+            "Digitale Produkte (§§ 327 ff. BGB): Update-Pflicht & Mängelrechte auch für Downloads, Streaming, Apps und smarte Waren mit digitalen Elementen.",
+            "Verjährungsbeginn regelmäßig mit Schluss des Jahres, in dem der Anspruch entstanden ist und der Gläubiger Kenntnis erlangt (§§ 195, 199 BGB — 3 Jahre!)."
+          ],
+          "handlungskomplexe": [
+            {
+              "code": "01",
+              "title": "Bei der Vertragserfüllung entstehende Störungen bearbeiten und rechtliche/betriebliche Vorgaben einhalten",
+              "themenkreise": [
+                "01 Vertrags- und Leistungsstörungen (Zahlungsverzug: kaufmännisches & gerichtliches Mahnverfahren, Verjährung; Lieferungsverzug; Mangelhafte Lieferung/Schlechtleistung; Annahmeverzug; Online-Streitbeilegung)",
+                "02 Fehlerhafte Rechnung",
+                "03 Kosten-Nutzen-Relation",
+                "04 Gewährleistung, Garantie, Kulanz"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Verjährungsfristen beachten",
+                "[D] Kunden mahnen & Verzugszinsen berechnen",
+                "[D] Inkassomaßnahmen durchführen & Rechte feststellen",
+                "[D] Handlungsalternativen bei Leistungsstörungen bewerten",
+                "[K] Leistungserfüllung, Termine & Zahlungseingänge überwachen"
+              ]
+            },
+            {
+              "code": "02",
+              "title": "Waren- oder dienstleistungsbezogene Rückabwicklungsprozesse organisieren",
+              "themenkreise": [
+                "01 Gründe für Rückabwicklung (Rückgabe/Widerruf, Stornierung, Reklamation/Mängelrüge)",
+                "02 Effizienter Retourenprozess (Widerrufserklärung, Retourendokumente, Portal/Filiale, Logistik, Kosten)",
+                "03 Maßnahmen (Umtausch, Umbuchung, Rücksendung, Erstattung/Teilerstattung, Ersatzleistung, Entsorgung/Wiedervereinnahmung)",
+                "04 Kundeninformation"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Rückabwicklungsprozess organisieren & Gründe erfassen",
+                "[D] Waren-/Dienstleistungsrückgang dokumentieren & Kundenkonto entlasten"
+              ]
+            }
+          ],
+          "deepStudyNotes": [
+            {
+              "title": "1. Vertragsschluss im Online-Shop & Vertragsarten",
+              "summary": "Warum die Bestelleingangsbestätigung noch KEIN Kaufvertrag ist!",
+              "paragraphs": [
+                "Die Darstellung von Produkten im Online-Shop ist rechtlich kein bindendes Angebot, sondern nur eine unverbindliche Aufforderung zur Abgabe eines Angebots (invitatio ad offerendum). Erst der Klick des Kunden auf 'Zahlungspflichtig bestellen' ist sein verbindliches Vertragsangebot (Willenserklärung).",
+                "Die automatische Bestelleingangsbestätigung bestätigt gesetzlich nur den Eingang (§ 312i BGB) — sie ist noch KEINE Annahme! Der Kaufvertrag (§ 433 BGB) kommt erst durch eine ausdrückliche Auftragsbestätigung oder konkludent durch den Versand der Ware zustande (schützt Händler bei Preisfehlern/Ausverkauf!)."
+              ],
+              "bullets": [
+                "Kaufvertrag (§ 433 BGB): Dauerhafte Übertragung des Eigentums & Besitzes gegen Kaufpreis.",
+                "Mietvertrag (§§ 535 ff. BGB): Zeitlich begrenzte Gebrauchsüberlassung einer Sache gegen Entgelt (Miete).",
+                "Leihvertrag (§§ 598 ff. BGB): Zeitlich begrenzte, UNENTGELTLICHE Gebrauchsüberlassung.",
+                "Werkvertrag (§ 631 BGB): Herstellung eines Erfolgs (z. B. maßgeschneiderter Shop / Gravur); Dienstvertrag (§ 611 BGB): reines Tätigwerden ohne Erfolgsgarantie."
+              ],
+              "globetraderExample": "Sommer 2026 KuKo Aufgabe 1: Vermiet-Plattform für Expeditionszubehör — Unterscheidung Kauf-, Miet- und Leihvertrag sowie Gutschrift (Guthaben aufs Kundenkonto → bindet Kunden ans Unternehmen!) vs. Rückerstattung (Geld zurück).",
+              "examTip": "In KuKo immer die 3 Schritte beim Online-Vertragsschluss sauber benennen: 1. Invitatio (Shop) → 2. Antrag (Kunde klickt Bestellen) → 3. Annahme (Auftragsbestätigung / Versand)."
+            },
+            {
+              "title": "2. Schlechtleistung, Gewährleistung vs. Garantie vs. Kulanz & B2B-Mängelrüge",
+              "summary": "Rechte bei mangelhafter Lieferung (B2C vs. B2B) und exakte Abgrenzung.",
+              "paragraphs": [
+                "Liegt ein Sachmangel vor (§ 434 BGB), hat der Käufer ZUERST ein Recht auf Nacherfüllung (§ 439 BGB): beim B2C-Kauf hat der Käufer das Wahlrecht zwischen Nachbesserung (Reparatur) und Nachlieferung (Neulieferung) — Verkäufer darf nur bei Unverhältnismäßigkeit verweigern. Erst wenn die Nacherfüllung scheitert (i. d. R. 2 erfolglose Versuche), verweigert wird oder eine gesetzte angemessene Frist abläuft, stehen die sekundären Rechte zu: Rücktritt, Kaufpreisminderung sowie ggf. Schadensersatz.",
+                "Bei B2B (beiderseitiges Handelsgeschäft) gilt § 377 HGB: Der Käufer muss die Ware unverzüglich untersuchen und offene Mängel unverzüglich rügen; verdeckte Mängel unverzüglich nach Entdeckung — sonst gilt die Ware als genehmigt!"
+              ],
+              "bullets": [
+                "Gewährleistung (Mängelhaftung): Gesetzlich zwingend (24 Monate bei Neuware, Beweislastumkehr 12 Monate bei B2C!), gegenüber dem Verkäufer.",
+                "Garantie: Freiwillige, vertragliche Zusicherung (meist des Herstellers) zu Bedingungen laut Garantieerklärung.",
+                "Kulanz: Freiwilliges Entgegenkommen aus Kundenbindungs- und Imagegründen ohne rechtliche Pflicht."
+              ],
+              "globetraderExample": "Winter 2025/26 KuKo: Globetrader darf nicht sofort zurücktreten, sondern muss der Sportsunited GmbH (B2B) unverzüglich nach § 377 HGB den Mangel rügen und zunächst Frist zur Nacherfüllung einräumen.",
+              "examTip": "Niemals in der Prüfung schreiben 'Der Kunde kann sofort vom Vertrag zurücktreten'! Immer zuerst: Vorrang der Nacherfüllung + angemessene Fristsetzung!"
+            },
+            {
+              "title": "3. Zahlungsverzug, Mahnverfahren, Verzugszinsen & Verjährung",
+              "summary": "Rechenformel für Verzugszinsen, 5 vs. 9 Prozentpunkte und regelmäßige 3-Jahres-Verjährung.",
+              "paragraphs": [
+                "Verzug tritt ein durch Fälligkeit + Nichtleistung + Mahnung (oder automatisch 30 Tage nach Fälligkeit & Rechnungszugang; bei Verbrauchern nur nach vorherigem Hinweis auf der Rechnung, § 286 Abs. 3 BGB) oder bei kalendermäßig bestimmter Zahlungsfrist. Auf das kaufmännische (meist 3-stufige: Zahlungserinnerung → ausdrückliche Mahnung → verschärfte Mahnung/Inkassoandrohung) folgt das gerichtliche Mahnverfahren (Antrag Mahnbescheid → ggf. Vollstreckungsbescheid — oder Klage).",
+                "Verzugszinssatz (§ 288 BGB): B2C = Basiszinssatz + 5 Prozentpunkte; B2B (kein Verbraucher beteiligt) = Basiszinssatz + 9 Prozentpunkte (zzgl. 40 € Verzugspauschale!). Taggenaue Berechnung: Zinsen = (Rechnungsbetrag × Zinssatz × Tage) / (100 × 365) [oder 360 je nach IHK-Vorgabe — in der Aufgabe immer auf Angabe '360' oder '365 Tage' achten!]."
+              ],
+              "bullets": [
+                "Regelmäßige Verjährung (§§ 195, 199 BGB): 3 Jahre, beginnend mit dem Schluss des Jahres (31.12. 24:00 Uhr), in dem der Anspruch entstand und bekannt war.",
+                "Beispiel: Rechnung fällig am 15.05.2024 → Beginn Verjährung: 31.12.2024 (bzw. 01.01.2025 00:00 Uhr) → Ablauf: 31.12.2027, 24:00 Uhr!",
+                "Hemmung der Verjährung (Uhr stoppt): z. B. Zustellung eines gerichtlichen Mahnbescheids, Klageerhebung oder ernsthafte Verhandlungen. Neubeginn: z. B. Teilzahlung oder Schuldanerkenntnis."
+              ],
+              "globetraderExample": "Winter 2024/25 KuKo: Verjährung einer Forderung aus 2024 endet am 31.12.2027. Winter 2025/26 KuKo: Berechnung von 35 Tagen Verzugszinsen und Beschreibung aller 3 Mahnstufen + Voraussetzungen für das gerichtliche Mahnverfahren.",
+              "examTip": "WICHTIG: Eine private/kaufmännische Mahnung hemmt die Verjährung NICHT! Erst ein gerichtlicher Mahnbescheid oder eine Klage hemmt sie!"
+            },
+            {
+              "title": "4. Fernabsatz-Widerruf & Retourenmanagement",
+              "summary": "14 Tage Widerrufsfrist, Rücksendekosten und ökonomische + ökologische Optimierung.",
+              "paragraphs": [
+                "Bei Fernabsatzverträgen (§ 312g, § 355 BGB) steht Verbrauchern (B2C — NICHT B2B!) ein 14-tägiges Widerrufsrecht ohne Angabe von Gründen zu. Die Frist beginnt bei Warenlieferung grundsätzlich mit Erhalt der Ware (bei ordnungsgemäßer Widerrufsbelehrung; fehlt sie, erlischt das Recht spätestens 12 Monate + 14 Tage nach regulärem Beginn). Der Kunde muss den Widerruf eindeutig erklären (bloßes kommentarloses Zurückschicken reicht rechtlich eigentlich nicht).",
+                "Rücksendekosten trägt gesetzlich der Verbraucher, WENN der Händler ihn vor Vertragsschluss korrekt darüber informiert hat (§ 357 Abs. 5 BGB). Der Händler darf die Rückzahlung zurückhalten, bis die Ware eingegangen oder der Versand nachgewiesen ist (innerhalb 14 Tage nach Widerrufserklärung)."
+              ],
+              "bullets": [
+                "Ausschlussgründe (§ 312g Abs. 2 BGB): Kundenspezifisch angefertigte Ware, schnell verderbliche Ware, versiegelte Hygieneartikel nach Entsiegelung, entsiegelte Software/Datenträger.",
+                "Retourenprävention: Bessere Produktfotos/-videos, präzise Größentabellen, Kundenbewertungen, sichere Verpackung, proaktive FAQ/Chatberatung."
+              ],
+              "globetraderExample": "Sommer 2025 KuKo: Globetrader prüft, ob Rücksendekosten belastet werden sollen (rechtlich möglich, senkt Retourenquote, kann aber Conversion mindern). Sommer 2026 KuKo: Nachhaltige Retourenprozesse durch digitale Retourenscheine statt Papier, Mehrweg-Versandtaschen und reduziertes Füllmaterial.",
+              "examTip": "Immer B2C vs. B2B prüfen: Geschäftskunden haben im Online-Shop KEIN gesetzliches Widerrufsrecht nach § 312g BGB!"
+            }
+          ]
+        },
+        {
+          "id": "kuko-02",
+          "code": "KuKo 02",
+          "title": "Kundenkommunikation gestalten",
+          "weightPercent": 60,
+          "examFrequency": "Sehr hoch (12/13 Jahrgänge)",
+          "seenInExams": [
+            "Sommer 2026 (E-Mail & Hotline-Anpassung, DSGVO Einwilligung & Löschung)",
+            "Winter 2025/26 (Push/Pull Servicekommunikation, NPS/CSAT, Forum vs. Blog)",
+            "Sommer 2025",
+            "Winter 2024/25",
+            "Sommer 2024",
+            "Winter 2023/24"
+          ],
+          "relatedPodcastId": "ep10",
+          "relatedVideoId": "vid07",
+          "relatedGraphicId": "gfx07",
+          "flashcardCategory": "kuko-02",
+          "legalUpdates2027": [
+            "DSGVO Art. 6, 7, 17: Aktive Einwilligung (keine vorangekreuzte Checkbox), Zweckbindung und dokumentiertes Löschkonzept nach Fristablauf (z. B. 30 Tage nach Mietende ohne gesetzliche Aufbewahrungspflicht).",
+            "Strafgesetzbuch (§§ 185 ff. StGB Beleidigung/Üble Nachrede), AGG (Antidiskriminierung) und Jugendmedienschutz bei Moderation von Kundenforen/Social Media."
+          ],
+          "handlungskomplexe": [
+            {
+              "code": "01",
+              "title": "Kommunikationskanäle auswählen, einsetzen und an Kundenverhalten anpassen; Schnittstellen berücksichtigen",
+              "themenkreise": [
+                "01 Kanäle offen/geschlossen (Geschäftsbrief, Telefon, E-Mail, Kundenforum/Kundencenter, Selfservice, App/Chat, Social Media, Videochat, POS, Voice Assistant, Pop-up)",
+                "02 Kommunikationsverhalten der Kunden",
+                "03 Cross-Channel-Situationen / Kanalwechsel"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Kommunikationskanäle auswählen",
+                "[D] Kanäle einsetzen & an verändertes Verhalten anpassen",
+                "[D] Hotline schalten, CIC nutzen, Kosten/Nutzen abwägen"
+              ]
+            },
+            {
+              "code": "02",
+              "title": "Kundenanliegen aufnehmen und bearbeiten",
+              "themenkreise": [
+                "01 Kundenanliegen (Reklamation, Beschwerde, Bestellung, Produktinfo, Anfrage, Lieferstatus)",
+                "02 Aufnahmeprozess",
+                "03 Tools (Ticketsystem, CRM, Chatbots)"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Aufnahmeprozess planen und gestalten",
+                "[D] Typische Kundenanliegen erfassen und aufbereiten"
+              ]
+            },
+            {
+              "code": "03",
+              "title": "Rechtliche Regelungen und ethische Grenzen bei Kundenkommunikation & Auswertung einhalten",
+              "themenkreise": [
+                "01 Recht (StGB, Wettbewerbsrecht, Datenschutz, Jugendmedienschutz, Antidiskriminierungsregeln)",
+                "02 Ethische Grenzen"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Rechtliche Vorschriften beachten",
+                "[K] Ehrverletzende Äußerungen auf offenen Kanälen erkennen und dagegen vorgehen (Netiquette/Moderation)"
+              ]
+            },
+            {
+              "code": "04",
+              "title": "Kommunikation zielgruppenorientiert, verkaufsfördernd und situationsgerecht gestalten und auswerten",
+              "themenkreise": [
+                "01 Kundentypen & Segmentierung (ABC-Kunden, Bestandskunden/Neukunden, Altersgruppen)",
+                "02 Kommunikationsmodelle (4-Ohren-Modell / Kommunikationsquadrat, Watzlawick)",
+                "03 Kommunikationsleitfaden (Pre-Sale, After-Sales, Beschwerde, Reklamation, Textbausteine, FAQs)",
+                "04 Kundenzufriedenheit (CRM)",
+                "05 Kennzahlen (Kontakte E-Mail/Social Media, Antwortzeit, Antwortrate, NPS, CSAT, FCR)"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Kommunikationsleitfaden erstellen",
+                "[D] Kunden verifizieren, lösungsorientiert kommunizieren, Beschwerden bearbeiten, Textbausteine/FAQs anlegen",
+                "[D] Handlungsbedarf für Sortiment aus KPIs feststellen",
+                "[K] Kennzahlen zu Kommunikation & Zufriedenheit auswerten"
+              ]
+            }
+          ],
+          "deepStudyNotes": [
+            {
+              "title": "1. Offene vs. geschlossene Kanäle, Forum vs. Blog & Servicekommunikation",
+              "summary": "Warum man Beschwerden aus offenen Kanälen schnell in geschlossene Kanäle holt!",
+              "paragraphs": [
+                "Offene Kanäle (Social-Media-Kommentare, öffentliche Kundenforen, Bewertungsportale, Blogs) sind für alle sichtbar: Sie bieten enorme Reichweite, Community-Austausch und Social Proof, bergen aber das Risiko von Shitstorms, öffentlicher Kritik und ehrverletzenden Äußerungen. Geschlossene Kanäle (E-Mail, Telefonhotline, Private Message/Live-Chat, Ticket-Kundencenter) schützen Datenschutz (keine Kundendaten/Auftragsnummern öffentlich!) und erlauben persönliche Kulanzlösungen.",
+                "Winter 2025/26 zeigte die klare Abgrenzung: Im Kundenforum diskutieren Kunden und Mitarbeiter interaktiv miteinander (Frage-Antwort-Community), während ein Blog vom Unternehmen verfasste redaktionelle Artikel/Ratgeber enthält (geringere Interaktivität über Kommentare). Proaktive Servicekommunikation (Push: Pflegehinweise per Mail, Software-Updates; Pull: SEO-Hilfeartikel, Video-Tutorials) entlastet den Support nachhaltig!"
+              ],
+              "bullets": [
+                "Bei kritischem Social-Media-Kommentar (z. B. wütender Post auf Instagram): Schnell, sachlich und freundlich öffentlich reagieren ('Es tut uns leid...') und direkt in einen geschlossenen Kanal (DM/E-Mail mit Ticket-ID) einladen — NIEMALS berechtigte Kritik einfach löschen (Streisand-Effekt!).",
+                "Bei ehrverletzenden/strafbaren Äußerungen (§ 185 StGB Beleidigung, Diskriminierung, Spam): Moderationsrecht/Hausrecht nutzen, verbergen/löschen und dokumentieren (Netiquette)."
+              ],
+              "globetraderExample": "Sommer 2026 KuKo Aufgabe 2: Anpassung von E-Mail (automatische Miet-/Rückgabebestätigungen, Templates, E-Mail-to-Livechat-Link) und Hotline (Rückrufservice statt Warteschleife, IVR-Vorauswahl, erweiterte Zeiten, mehrsprachiger Support).",
+              "examTip": "Unterscheide bei Kanalaufgaben klar zwischen Pre-Sale (Beratung vor Kauf) und After-Sales (Lieferstatus, Aufbauhilfe, Beschwerde/Retoure)!"
+            },
+            {
+              "title": "2. Kommunikationsmodelle: Schulz von Thun (4-Ohren) & Watzlawick",
+              "summary": "Die beiden Standard-Theorien der mündlichen & schriftlichen IHK-Prüfung.",
+              "paragraphs": [
+                "Nach Friedemann Schulz von Thun (Kommunikationsquadrat / 4-Seiten-Modell) enthält jede Nachricht — sowohl vom Sender als auch vom Empfänger — vier Ebenen: (1) Sachinhalt (reine Fakten/Daten), (2) Selbstkundgabe (was der Sender über sich/seine Gefühle verrät), (3) Beziehungshinweis (wie Sender zum Empfänger steht, Wertschätzung vs. Abwertung) und (4) Appell (wozu der Empfänger veranlasst werden soll). Konflikte entstehen meist, wenn Sender und Empfänger auf unterschiedlichen Ohren hören (z. B. sachliche Info wird auf dem Beziehungsohr als Vorwurf gehört).",
+                "Paul Watzlawick formuliert 5 Axiome der Kommunikation. Prüfungsrelevant sind besonders: (1) 'Man kann nicht nicht kommunizieren' (auch Schweigen, Nicht-Antworten auf eine Mail oder ein 404-Fehler senden eine Botschaft!), (2) 'Jede Kommunikation hat einen Inhalts- und einen Beziehungsaspekt' (wobei der Beziehungsaspekt den Inhaltsaspekt bestimmt), (4) 'Digitale vs. analoge Kommunikation' (Worte/Text = digital, Eindeutigkeit fehlt oft bei Ironie; Tonfall/Mimik/Emojis = analog), (5) 'Symmetrische vs. komplementäre Kommunikation'."
+              ],
+              "bullets": [
+                "Im Schriftverkehr (E-Mail/Chat) fehlen Mimik, Gestik und Tonfall (analoge Signale nach Watzlawick) — deshalb ist eindeutige, wertschätzende Formulierung ohne Ironie entscheidend!",
+                "Beschwerde-Formel (LEAPS / A-E-L-A): Aktiv zuhören/lesen → Empathie zeigen & bedanken ('Danke für den Hinweis') → sachlich klären/entschuldigen → konkrete Lösung/Alternative anbieten → positiv abschließen (Next Step)."
+              ],
+              "globetraderExample": "Ein Kunde schreibt wütend: 'Schon wieder ein kaputtes Zelt — Hauptsache billig verkauft!' Auf dem Beziehungsohr hört der Mitarbeiter den Vorwurf der Unzuverlässigkeit, reagiert aber professionell auf Sach- und Appellebene ('Wir möchten sofort ein einwandfreies Zelt liefern').",
+              "examTip": "Bei 4-Ohren-Aufgaben in KuKo IMMER alle 4 Seiten eindeutig benennen und jeweils einen konkreten Satz zur jeweiligen Aussage aus dem Fallbeispiel formulieren!"
+            },
+            {
+              "title": "3. Kundenservice-KPIs (NPS, CSAT, FCR, Antwortzeit) & Beschwerde vs. Reklamation",
+              "summary": "Kennzahlen berechnen, auswerten und Kundenbindung mit ABC-Segmentierung steuern.",
+              "paragraphs": [
+                "Wichtige Unterscheidung: Eine Reklamation bezieht sich auf einen konkreten, objektiv nachprüfbaren Sach- oder Rechtsmangel (Gewährleistungsfall mit Rechtsanspruch). Eine Beschwerde richtet sich gegen subjektiv empfundene Mängel (unfreundlicher Ton, lange Warteschleife, komplizierte Website) ohne zwingenden Rechtsanspruch — beide müssen professionell bearbeitet werden, da ungelöste Beschwerden zur Abwanderung (Churn) führen!",
+                "Top-Service-Kennzahlen (Winter 2025/26 KuKo): Net Promoter Score (NPS: Frage 'Wie wahrscheinlich empfehlen Sie uns weiter?' auf Skala 0–10; NPS = % Promotoren [9–10] minus % Kritiker [0–6]; Passive [7–8] bleiben neutral!), Customer Satisfaction Score (CSAT: Zufriedenheit auf 1–5-Skala nach Kontakt), First Contact Resolution (FCR / Erstlöser-Quote: Anteil der beim ersten Kontakt vollständig gelösten Anliegen), Average Response Time (durchschnittliche Antwortzeit) und Antwortrate."
+              ],
+              "bullets": [
+                "Verifizierung vor Auskunftserteilung: Vor Nennung von Bestell- oder Zahlungsdaten immer mind. 2–3 Identifikationsmerkmale prüfen (Name, Bestellnummer, Adresse/Geburtsdatum) — Datenschutz!",
+                "ABC-Kunden im Service: A-Kunden (Top-Umsatz) erhalten z. B. VIP-Hotline/Prioritäts-Support; C-Kunden werden effizient über Self-Service, KI-Chatbots, FAQs und Textbausteine bedient."
+              ],
+              "globetraderExample": "Winter 2025/26 KuKo: Bewertung der proaktiven Servicekommunikation über NPS, CSAT, Aufrufe von Service-Blogbeiträgen und reduzierte Service-Center-Kosten dank höherer Erstlöser-Quote.",
+              "examTip": "Beim NPS niemals die 7er und 8er (Passive) in die Subtraktion einrechnen, aber sie gehören natürlich zur Gesamtbasis (100 %) bei der Prozentberechnung von Promotoren und Kritikern!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wiso",
+      "title": "Wirtschafts- und Sozialkunde",
+      "shortTitle": "WiSo",
+      "durationMinutes": 60,
+      "totalPoints": 100,
+      "weightTotalPercent": 10,
+      "format": "30 gebundene / Rechenaufgaben (je 3,33333 Punkte; Eintragung in den Lösungsbogen)",
+      "color": "#d97706",
+      "gebiete": [
+        {
+          "id": "wiso-0101",
+          "code": "WiSo 0101",
+          "title": "Stellung, Rechtsform und Organisationsstruktur",
+          "weightPercent": 25,
+          "examFrequency": "Sehr hoch (13/13 Jahrgänge)",
+          "seenInExams": [
+            "Sommer 2026 (Stabliniensystem, Organigramm)",
+            "Winter 2025/26 (GmbH Haftung/Prokura, Organigramm, Sekundärer Sektor, Subvention)",
+            "Sommer 2025",
+            "Winter 2024/25",
+            "Sommer 2024"
+          ],
+          "relatedPodcastId": "ep11",
+          "relatedVideoId": "vid08",
+          "relatedGraphicId": "gfx08",
+          "flashcardCategory": "wiso",
+          "legalUpdates2027": [],
+          "handlungskomplexe": [
+            {
+              "code": "01",
+              "title": "Zielsetzung, Aufgaben und Stellung des Ausbildungsbetriebes beschreiben",
+              "themenkreise": [
+                "01 Ziele (ökonomisch, ökologisch, sachlich, sozial)",
+                "02 Zielkonflikte",
+                "03 Aufgabenfelder (Beschaffung, Lagerung, Produktion, Absatz, Verwaltung)",
+                "04 Produktionsfaktoren",
+                "05 Arbeitsteilung & erweiterter Wirtschaftskreislauf"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Prioritäten festlegen",
+                "[D] Ökonomisches Prinzip anwenden & Wirtschaftskreislauf erschließen",
+                "[K] Zielkonflikte feststellen"
+              ]
+            },
+            {
+              "code": "02",
+              "title": "Rechtsform des Ausbildungsbetriebes erläutern",
+              "themenkreise": [
+                "01 Übersicht privatrechtlicher Unternehmensformen (Einzelunternehmung, Personengesellschaften, Kapitalgesellschaften)",
+                "02 Vertretung, Geschäftsführung, Haftung & Gewinnverteilung bei Einzelunternehmung, KG, GmbH"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Haftungsregelung als Hauptmerkmal darstellen",
+                "[D] Gewinnverteilung vornehmen",
+                "[K] Vertretungsregelungen prüfen (Geschäftsführung, Prokura, Handlungsvollmacht)"
+              ]
+            },
+            {
+              "code": "03",
+              "title": "Organisatorischen Aufbau & Zusammenwirken der Funktionsbereiche erklären",
+              "themenkreise": [
+                "01 Aufgaben & Ziele betrieblicher Organisation",
+                "02 Arten von Stellen (Ausführende Stelle, Instanz, Stabstelle) & Leitungssysteme (Linien-, Stablinien-, Projekt-, Matrixorganisation)"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Organisation, Disposition & Improvisation einsetzen",
+                "[D] Stellenarten & Leitungssysteme unterscheiden",
+                "[D] Organigramme auswerten"
+              ]
+            },
+            {
+              "code": "04",
+              "title": "Zusammenarbeit mit Wirtschaftsorganisationen, Behörden, Verbänden & Gewerkschaften",
+              "themenkreise": [
+                "01 IHK, Finanzamt, Berufsgenossenschaft (BG), Sozialversicherungsträger, Arbeitgeberverband, Gewerkschaft, Agentur für Arbeit"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Unfallverhütung mit BG, Stellenmeldung an Agentur für Arbeit, Ausbildungsmessen mit IHK"
+              ]
+            }
+          ],
+          "deepStudyNotes": [
+            {
+              "title": "1. Rechtsformen (e. K., OHG, KG, GmbH, UG, AG) & Vollmachten",
+              "summary": "Haftung, Stammkapital, Vertretung & Gewinnverteilung als Dauerbrenner in WiSo!",
+              "paragraphs": [
+                "Personengesellschaften (GbR, OHG, KG): Mindestens ein persönlich und unbeschränkt mit dem Privatvermögen haftender Gesellschafter! Bei der OHG haften alle Gesellschafter unmittelbar, unbeschränkt und gesamtschuldnerisch. Bei der KG gibt es den Komplementär (Vollhafter — Geschäftsführung & Vertretung, gesetzl. 4 % Vorabverzinsung des Kapitalanteils, Rest angemessen nach Köpfen) und den Kommanditisten (Teilhafter nur bis zur eingetragenen Hafteinlage — grundsätzlich von Geschäftsführung & Vertretung ausgeschlossen!).",
+                "Kapitalgesellschaften (GmbH, UG, AG): Eigene juristische Person (Handelsregister Abt. B)! Die Gesellschafter haften NICHT mit ihrem Privatvermögen — nur die Gesellschaft haftet mit ihrem Gesellschaftsvermögen (GmbH Stammkapital mind. 25.000 €, UG ab 1 € mit 25 % Rücklagepflicht, AG Grundkapital mind. 50.000 €). Vertretung der GmbH durch die Geschäftsführer."
+              ],
+              "bullets": [
+                "Prokura (§§ 48 ff. HGB): Erteilung nur ausdrücklich durch Inhaber/Geschäftsführer + Eintragung ins Handelsregister. Ermächtigt zu allen gewöhnlichen UND außergewöhnlichen Geschäften (außer: Grundstücke veräußern/belasten ohne Sonderbefugnis, Bilanzen unterschreiben, Firma ändern/auflösen, weitere Prokura erteilen!).",
+                "Handlungsvollmacht (§ 54 HGB): Formlos durch Geschäftsführer oder Prokurist erteilbar (General-, Art- oder Spezialvollmacht), umfasst nur gewöhnliche Geschäfte des Handelsgewerbes."
+              ],
+              "globetraderExample": "Winter 2025/26 WiSo: Bei der Fehmarn Watersports GmbH haftet kein Gesellschafter mit dem Privatvermögen; Geschäftsführerin Nadine Drumm mit Einzelvertretungsbefugnis darf Geschäfte allein abschließen.",
+              "examTip": "Typische Prüfungsfalle: Kommanditisten haften nach voller Einzahlung ihrer Einlage gar nicht mehr persönlich — und dürfen auch keine Verträge für die KG abschließen (außer mit separater Prokura/Vollmacht)!"
+            },
+            {
+              "title": "2. Ökonomisches Prinzip, Zielkonflikte, Wirtschaftskreislauf & Organigramme",
+              "summary": "Maximal- vs. Minimalprinzip, Stabstellen vs. Instanzen und Leitungssysteme.",
+              "paragraphs": [
+                "Ökonomisches Prinzip: Maximalprinzip = mit gegebenen Mitteln den größtmöglichen Erfolg erzielen; Minimalprinzip = ein bestimmtes Ziel mit möglichst geringen Mitteln erreichen. Zielkonflikte entstehen z. B., wenn Kostensenkung zulasten von Umweltschutz (Luftfracht statt Bahn, Tropenholz) oder sozialen Zielen geht. Zielkomplementarität: zwei Ziele fördern sich gegenseitig (z. B. Energiesparen durch LED senkt Kosten UND schont die Umwelt!).",
+                "Organigramm-Stellen: Instanz (Leitungsstelle mit Entscheidungs- und Weisungsbefugnis), Ausführende Stelle (ohne Weisungsrecht), Stabstelle (beratende Expertenstelle wie Hausjurist, Datenschutzbeauftragter, Nachhaltigkeitsmanagement — KEINE Weisungsbefugnis nach unten!)."
+              ],
+              "bullets": [
+                "Einliniensystem: Jeder Mitarbeiter hat genau EINEN Vorgesetzten (klare Verantwortung, aber lange Dienstwege).",
+                "Stabliniensystem: Einliniensystem + beratende Stabstellen an der Leitung (Entlastung ohne Aufweichung der Einheit der Auftragserteilung).",
+                "Mehrliniensystem / Matrixorganisation: Zwei/mehr Vorgesetzte (z. B. Fachbereich × Region/Produkt) — kurze Wege & Spezialwissen, aber Gefahr von Kompetenzkonflikten."
+              ],
+              "globetraderExample": "Sommer 2026 WiSo & Winter 2025/26 WiSo: Beide prüften Organigramm-Lesen — der 'Hausjurist' oder 'Nachhaltigkeitsmanager' als Stabstelle berät nur die Geschäftsführung und darf Abteilungen NICHT anweisen!",
+              "examTip": "Im Organigramm sofort erkennen: Waagerechter Strich direkt unter/neben der Geschäftsführung ohne Untergebene = Stabstelle (darf NUR beraten, nicht anweisen!)."
+            }
+          ]
+        },
+        {
+          "id": "wiso-0102",
+          "code": "WiSo 0102",
+          "title": "Produkt- und Dienstleistungsangebot, Markt & Konjunktur",
+          "weightPercent": 15,
+          "examFrequency": "Hoch (10/13 Jahrgänge)",
+          "seenInExams": [
+            "Winter 2025/26 (Sekundärer Sektor)",
+            "Sommer 2025",
+            "Winter 2024/25",
+            "Sommer 2024"
+          ],
+          "relatedPodcastId": "ep11",
+          "relatedVideoId": "vid08",
+          "relatedGraphicId": "gfx08",
+          "flashcardCategory": "wiso",
+          "legalUpdates2027": [],
+          "handlungskomplexe": [
+            {
+              "code": "01",
+              "title": "Leistungsspektrum des Ausbildungsbetriebes beschreiben",
+              "themenkreise": [
+                "01 Leistungserstellung (Industrie/Sekundärer Sektor, Handwerk, Handel/Tertiärer Sektor, Sonstige Dienstleister)"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Leistungserstellung im Sach- und Dienstleistungsbetrieb unterscheiden"
+              ]
+            },
+            {
+              "code": "02",
+              "title": "Markt- und Wettbewerbssituation darstellen",
+              "themenkreise": [
+                "01 Markt (Käufermarkt vs. Verkäufermarkt)",
+                "02 Marktpreisbildung (Marktformen: Monopol, Oligopol, Polypol)",
+                "03 Konjunkturelle Entwicklung (Konjunkturzyklen, -phasen, Trend)"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Konjunkturgerechte Entscheidungen treffen",
+                "[D] Käufer- vs. Verkäufermarkt & Marktformen unterscheiden"
+              ]
+            }
+          ],
+          "deepStudyNotes": [
+            {
+              "title": "Wirtschaftssektoren, Marktformen & Konjunkturphasen",
+              "summary": "Primär/Sekundär/Tertiär, Käufermarkt vs. Verkäufermarkt, Monopol/Oligopol/Polypol & Konjunktur.",
+              "paragraphs": [
+                "Wirtschaftssektoren: Primärer Sektor (Urproduktion: Land-, Forstwirtschaft, Fischerei, Bergbau), Sekundärer Sektor (verarbeitendes Gewerbe, Industrie, Handwerk — z. B. Textil-Weberei!), Tertiärer Sektor (Handel, Logistik, Banken, IT, Dienstleistungen). E-Commerce-Händler gehören zum tertiären Sektor!",
+                "Marktpreisbildung: Im Gleichgewichtspreis treffen Angebot und Nachfrage aufeinander (Schnittpunkt von Angebots- und Nachfragekurve). Übersteigt das Angebot die Nachfrage (Normalfall im E-Commerce!) = Käufermarkt (Käufer hat Marktmacht, Preisdruck, hoher Service nötig). Übersteigt die Nachfrage das Angebot = Verkäufermarkt."
+              ],
+              "bullets": [
+                "Marktformen nach Anbieterzahl: Monopol (1 Anbieter), Oligopol (wenige große Anbieter, z. B. Paketdienste/Cloud), Polypol (viele kleine Anbieter/Nachfrager).",
+                "Konjunkturphasen: Aufschwung (Expansion) → Hochkonjunktur (Boom — Vollauslastung, steigende Preise/Löhne) → Abschwung (Rezession — sinkende Nachfrage, Kurzarbeit) → Tiefpunkt (Depression)."
+              ],
+              "globetraderExample": "Winter 2025/26 WiSo Aufgabe 2: Globetrader sucht Beteiligung im sekundären Sektor → Textil-Weberei Max Wilde KG (Spediteur, Import und Lagerhalter sind tertiär; Forstwirtschaft ist primär).",
+              "examTip": "Bei Angebots-/Nachfrage-Kurven Aufgaben: Liegt ein staatlicher Höchstpreis UNTER dem Gleichgewichtspreis, entsteht ein Nachfrageüberhang (Knappheit)!"
+            }
+          ]
+        },
+        {
+          "id": "wiso-0103",
+          "code": "WiSo 0103",
+          "title": "Berufsbildung",
+          "weightPercent": 20,
+          "examFrequency": "Sehr hoch (12/13 Jahrgänge)",
+          "seenInExams": [
+            "Sommer 2026 (Ausbildungsvertrag / Fristen)",
+            "Winter 2025/26",
+            "Sommer 2025",
+            "Winter 2024/25",
+            "Sommer 2024"
+          ],
+          "relatedPodcastId": "ep12",
+          "relatedVideoId": "vid08",
+          "relatedGraphicId": "gfx08",
+          "flashcardCategory": "wiso",
+          "legalUpdates2027": [
+            "BBiG-Novelle: Mindestausbildungsvergütung gilt gesetzlich (§ 17 BBiG, jährliche Anpassung), digitale Niederschrift des Ausbildungsvertrags (§ 11 BBiG) und Freistellung auch für erwachsene Azubis vor der schriftlichen Abschlussprüfung (§ 15 BBiG)."
+          ],
+          "handlungskomplexe": [
+            {
+              "code": "01",
+              "title": "Rechte und Pflichten aus dem Ausbildungsvertrag feststellen (BBiG)",
+              "themenkreise": [
+                "01 BBiG (Rechte & Pflichten)",
+                "02 Berufsausbildungsvertrag (Beginn/Dauer, Ausbildungszeit, Vergütung, Urlaub, Probezeit, Kündigung)"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Ausbildungsverträge vorbereiten",
+                "[D] Urlaubsanspruch ermitteln",
+                "[K] Kündigungsmöglichkeiten in und nach der Probezeit prüfen"
+              ]
+            },
+            {
+              "code": "02",
+              "title": "Aufgaben der Beteiligten im dualen System beschreiben",
+              "themenkreise": [
+                "01 Ausbildungsbetrieb",
+                "02 Berufsschule",
+                "03 Zuständige Stellen (IHK: Beratung, Schlichtungsstelle, Prüfungswesen)"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Zuständigkeiten klären (Verkürzung, Ausbildungsnachweis, betriebsfremde Aufgaben)"
+              ]
+            },
+            {
+              "code": "03",
+              "title": "Betrieblichen Ausbildungsplan mit Ausbildungsordnung vergleichen",
+              "themenkreise": [
+                "01 Ausbildungsordnung & Ausbildungsrahmenplan",
+                "02 Betrieblicher Ausbildungsplan"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Einsatz-/Lernorte planen",
+                "[D] Wahlqualifikationen & Gliederung abgleichen"
+              ]
+            },
+            {
+              "code": "04",
+              "title": "Lebensbegleitendes Lernen & berufliche Aufstiegsmöglichkeiten darstellen",
+              "themenkreise": [
+                "01 Personalförderung (Trainee, Coaching, Mentoring)",
+                "02 Fortbildungsmaßnahmen"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Fortbildung / Aufstieg (z. B. Fachwirt E-Commerce) vorschlagen"
+              ]
+            },
+            {
+              "code": "05",
+              "title": "Lern- und Arbeitstechniken sowie selbstgesteuertes Lernen anwenden",
+              "themenkreise": [
+                "01 Selbstgesteuertes Lernen",
+                "02 Blended Learning"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Zielführende Arbeitstechniken anwenden"
+              ]
+            }
+          ],
+          "deepStudyNotes": [
+            {
+              "title": "BBiG-Prüfungswissen: Probezeit, Kündigung, Pflichten & Duales System",
+              "summary": "Die klassischen Zahlen & Paragrafen aus WiSo (Probezeit 1–4 Monate, 4 Wochen Kündigungsfrist, Schlichtung).",
+              "paragraphs": [
+                "Probezeit (§ 20 BBiG): Mindestens 1 Monat, höchstens 4 Monate! Während der Probezeit können BEIDE Seiten jederzeit ohne Einhaltung einer Kündigungsfrist und ohne Angabe von Gründen schriftlich kündigen. Nach der Probezeit (§ 22 BBiG) darf der Ausbildende NUR noch aus wichtigem Grund fristlos kündigen (innerhalb 2 Wochen ab Kenntnis, schriftlich mit Angabe des Grundes!). Der Azubi kann nach der Probezeit zusätzlich ordentlich mit 4 Wochen Frist kündigen, wenn er die Berufsausbildung aufgeben oder sich für eine andere Berufstätigkeit ausbilden lassen will.",
+                "Bei Streitigkeiten aus dem Ausbildungsverhältnis muss VOR einer Klage beim Arbeitsgericht der Schlichtungsausschuss der IHK angerufen werden (§ 111 ArbGG), sofern eingerichtet!"
+              ],
+              "bullets": [
+                "Pflichten des Ausbildenden (§ 14 BBiG): Ausbildungsmittel kostenlos stellen, für Berufsschule & Prüfungen freistellen, nur ausbildungszweckdienliche Aufgaben übertragen (kein ständiges Kaffeekochen/Privatputzen!), angemessene Ausbildungsvergütung zahlen, qualifiziertes Zeugnis ausstellen.",
+                "Freistellung vor der schriftlichen AP2 (§ 15 BBiG): Anspruch auf Freistellung an dem Arbeitstag, der der schriftlichen Abschlussprüfung unmittelbar vorangeht — unter Fortzahlung der Vergütung!",
+                "Wahlqualifikationen bei Kaufmann im E-Commerce: Jede/r Azubi wählt 2 von 4 Wahlqualifikationen (z. B. Online-Vertriebskanal, Nutzungsprozesse optimieren, Online-Marketing, Kaufmännische Steuerung)."
+              ],
+              "globetraderExample": "Typische WiSo-Aufgabe: Wann endet das Ausbildungsverhältnis? Mit Bekanntgabe des Ergebnisses durch den Prüfungsausschuss bei Bestehen der Abschlussprüfung (nicht erst am Vertragsdatum!) — bei Nichtbestehen Verlängerung auf Verlangen bis zur nächsten Wiederholungsprüfung (höchstens 1 Jahr).",
+              "examTip": "Vertragsende bei bestandener Prüfung = Tag der Bekanntgabe des Bestehens durch den Prüfungsausschuss (§ 21 Abs. 2 BBiG)! Kommt fast jedes zweite Jahr in WiSo dran!"
+            }
+          ]
+        },
+        {
+          "id": "wiso-0104",
+          "code": "WiSo 0104",
+          "title": "Arbeitsrecht",
+          "weightPercent": 30,
+          "examFrequency": "Sehr hoch (12/13 Jahrgänge)",
+          "seenInExams": [
+            "Sommer 2026 (Fristen / Arbeitsrecht)",
+            "Winter 2025/26",
+            "Sommer 2025",
+            "Winter 2024/25",
+            "Sommer 2024"
+          ],
+          "relatedPodcastId": "ep12",
+          "relatedVideoId": "vid08",
+          "relatedGraphicId": "gfx08",
+          "flashcardCategory": "wiso",
+          "legalUpdates2027": [
+            "Nachweisgesetz (NachwG): Wesentliche Vertragsbedingungen müssen dokumentiert übergeben werden (seit Bürokratieentlastungsgesetz IV 2025 überwiegend in Textform möglich, Ausnahmen in bestimmten Branchen).",
+            "Mindestlohn & Minijob-Grenze dynamisch gekoppelt; elektronische Arbeitsunfähigkeitsbescheinigung (eAU) bei gesetzlich Versicherten (Anzeigepflicht des Arbeitnehmers bleibt ab Tag 1!)."
+          ],
+          "handlungskomplexe": [
+            {
+              "code": "01",
+              "title": "Individualarbeitsrecht und Kollektivarbeitsrecht unterscheiden",
+              "themenkreise": [
+                "01 Berufsausbildungsvertrag",
+                "02 Arbeitsvertrag",
+                "03 Betriebsvereinbarung"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Ausbildungsverträge vorbereiten"
+              ]
+            },
+            {
+              "code": "02",
+              "title": "Bedeutung und Inhalte von Tarifverträgen kennen",
+              "themenkreise": [
+                "01 Tarifpartner",
+                "02 Tarifautonomie",
+                "03 Bedeutung",
+                "04 Lohn-/Entgelttarifvertrag vs. Manteltarifvertrag"
+              ],
+              "betrieblicheHandlungen": [
+                "[K] Einhaltung von tarifvertraglichen Regelungen prüfen (Günstigkeitsprinzip)"
+              ]
+            },
+            {
+              "code": "03",
+              "title": "Arbeits-, sozial- und mitbestimmungsrechtliche Vorschriften beachten",
+              "themenkreise": [
+                "01 BetrVG, JArbSchG, MuSchG, Schwerbehindertenrecht (SGB IX), KSchG"
+              ],
+              "betrieblicheHandlungen": [
+                "[K] Zulässigkeit von Kündigungen & Kündigungsfristen prüfen",
+                "[K] Mitbestimmungs-/Mitwirkungsrechte des Betriebsrates prüfen"
+              ]
+            }
+          ],
+          "deepStudyNotes": [
+            {
+              "title": "1. Arbeitsrecht-Normenpyramide, Tarifvertrag & Betriebsrat (BetrVG)",
+              "summary": "Welche Regelung hat Vorrang, wie läuft ein Arbeitskampf und was darf der Betriebsrat?",
+              "paragraphs": [
+                "Normenpyramide (von oben nach unten): EU-Recht / Grundgesetz → Gesetze (z. B. BUrlG, ArbZG) → Tarifvertrag → Betriebsvereinbarung → Arbeitsvertrag → Weisungsrecht. Grundsätzlich gilt das Rangprinzip, aber zugunsten des Arbeitnehmers gilt das Günstigkeitsprinzip (ein Arbeitsvertrag darf z. B. MEHR Urlaub gewähren als der Tarifvertrag, niemals weniger!).",
+                "Tarifverträge werden von Arbeitgeberverbänden und Gewerkschaften in Tarifautonomie (ohne Staat!) abgeschlossen: Manteltarifvertrag (langfristig: Arbeitszeit, Urlaub, Kündigungsfristen), Entgelt-/Lohntarifvertrag (kurzfristig, meist 1–2 Jahre: Lohngruppen & Gehälter). Während der Laufzeit gilt Friedenspflicht."
+              ],
+              "bullets": [
+                "Streik-Ablauf: Scheitern der Verhandlungen → Schlichtung → Urabstimmung unter Gewerkschaftsmitgliedern (i. d. R. ≥ 75 % Zustimmung nötig!) → Streik (Gegenmittel der Arbeitgeber: Aussperrung).",
+                "Betriebsrat (§ 1 BetrVG): Ab 5 ständigen wahlberechtigten Arbeitnehmern (davon 3 wählbar) wählbar. Jugend- und Auszubildendenvertretung (JAV) ab 5 Azubis/jugendlichen Arbeitnehmern unter 25 (wenn BR existiert!).",
+                "Beteiligungsrechte des BR: Vor JEDER Kündigung ist der Betriebsrat anzuhören (§ 102 BetrVG) — sonst ist die Kündigung unwirksam! Bei sozialen Angelegenheiten (Beginn/Ende täglicher Arbeitszeit, Urlaubsgrundsätze, Überstunden, Video-/Zeiterfassung, § 87 BetrVG) hat der BR echtes Mitbestimmungsrecht!"
+              ],
+              "globetraderExample": "Die Globetrader GmbH (81 Beschäftigte, 5 Azubis) ist tarifgebunden und hat sowohl einen Betriebsrat als auch eine JAV!",
+              "examTip": "Merksatz zu Tarifverträgen: Gilt zwingend nur bei beiderseitiger Tarifbindung (Arbeitgeber im Verband + Arbeitnehmer in Gewerkschaft) ODER bei Allgemeinverbindlicherklärung durch das Arbeitsministerium!"
+            },
+            {
+              "title": "2. Kündigungsfristen (§ 622 BGB) & Besonderer Kündigungsschutz",
+              "summary": "Grundfrist 4 Wochen zum 15./Monatsende, Probezeit 2 Wochen, KSchG-Schutz & Fristenrechnen!",
+              "paragraphs": [
+                "Schriftform zwingend (§ 623 BGB — Kündigung per E-Mail, WhatsApp oder mündlich ist NICHTIG!). Gesetzliche Grundkündigungsfrist (§ 622 Abs. 1 BGB): 4 Wochen (28 Tage!) zum 15. oder zum Ende eines Kalendermonats. In einer vereinbarten Probezeit (max. 6 Monate bei Arbeitsverträgen): 2 Wochen zu jedem beliebigen Tag. Verlängerte Fristen gelten bei Kündigung DURCH DEN ARBEITGEBER nach Betriebszugehörigkeit (z. B. 2 Jahre = 1 Monat zum Monatsende, 5 Jahre = 2 Monate, 8 Jahre = 3 Monate, 10 Jahre = 4 Monate, 20 Jahre = 7 Monate zum Monatsende).",
+                "Allgemeiner Kündigungsschutz (KSchG): Greift in Betrieben mit mehr als 10 Vollzeit-Beschäftigten nach mehr als 6 Monaten Betriebszugehörigkeit — Kündigung muss sozial gerechtfertigt sein (personen-, verhaltens- oder betriebsbedingt). Klagefrist beim Arbeitsgericht: 3 Wochen ab Zugang der Kündigung!"
+              ],
+              "bullets": [
+                "Besonderer Kündigungsschutz: Schwangere & bis 4 Monate nach Entbindung (§ 17 MuSchG — Zustimmung der Behörde nötig!), Elternzeit (§ 18 BEEG), Schwerbehinderte ab GdB 50 bzw. Gleichgestellte (Zustimmung Integrationsamt!), Betriebsratsmitglieder & JAV (§ 15 KSchG — nur außerordentlich mit Zustimmung BR!), Azubis nach Probezeit.",
+                "Jugendarbeitsschutzgesetz (JArbSchG, unter 18 Jahre): max. 8 Std./Tag und 40 Std./Woche; mind. 30 Min. Pause bei >4,5–6 Std., 60 Min. bei >6 Std.; Beschäftigungsverbot grundsätzlich zwischen 20:00 und 06:00 Uhr; Urlaub gestaffelt (mind. 30/27/25 Werktage je nach Alter zu Jahresbeginn)."
+              ],
+              "globetraderExample": "Typische WiSo-Aufgabe: Ein Mitarbeiter erhält am 10. Mai die ordentliche Kündigung — da 4 Wochen = 28 Tage (10. Mai + 28 Tage = 7. Juni), greift als nächstmöglicher Termin der 15. Juni!",
+              "examTip": "Immer genau prüfen: 4 Wochen = exakt 28 Kalendertage (NICHT 1 Monat!), und auf die richtige Seite achten (verlängerte Fristen nach § 622 Abs. 2 BGB gelten gesetzlich für die Kündigung durch den Arbeitgeber!)."
+            }
+          ]
+        },
+        {
+          "id": "wiso-0105",
+          "code": "WiSo 0105",
+          "title": "Sicherheit und Gesundheitsschutz bei der Arbeit",
+          "weightPercent": 10,
+          "examFrequency": "Mittel-Hoch (10/13 Jahrgänge)",
+          "seenInExams": [
+            "Sommer 2026",
+            "Winter 2025/26",
+            "Sommer 2024",
+            "Winter 2023/24"
+          ],
+          "relatedPodcastId": "ep12",
+          "relatedVideoId": "vid08",
+          "relatedGraphicId": "gfx08",
+          "flashcardCategory": "wiso",
+          "legalUpdates2027": [],
+          "handlungskomplexe": [
+            {
+              "code": "01",
+              "title": "Gefährdung von Sicherheit & Gesundheit feststellen und Maßnahmen ergreifen",
+              "themenkreise": [
+                "01 Arbeitssicherheit",
+                "02 Gesundheitsförderung",
+                "03 Ergonomie am Arbeitsplatz"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Arbeitsplatz ergonomisch & gesetzlich einrichten",
+                "[D] Arbeitsschutzhinweise unterscheiden",
+                "[K] Einhaltung prüfen"
+              ]
+            },
+            {
+              "code": "02",
+              "title": "Berufsbezogene Arbeitsschutz- und Unfallverhütungsvorschriften anwenden",
+              "themenkreise": [
+                "01 Unfallverhütungsvorschriften (DGUV / BG)"
+              ],
+              "betrieblicheHandlungen": [
+                "[P] Unterweisung planen"
+              ]
+            },
+            {
+              "code": "03",
+              "title": "Verhaltensweisen bei Unfällen beschreiben und erste Maßnahmen einleiten",
+              "themenkreise": [
+                "01 Verhaltensweisen bei Unfällen (Wegeunfall, Verbandbuch, D-Arzt)"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Rettungswege freihalten",
+                "[K] Kennzeichnung prüfen"
+              ]
+            },
+            {
+              "code": "04",
+              "title": "Vorschriften des vorbeugenden Brandschutzes und Maßnahmen zur Brandbekämpfung anwenden",
+              "themenkreise": [
+                "01 Vorbeugender Brandschutz",
+                "02 Verhalten bei Bränden",
+                "03 Brandbekämpfung"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Bei Feueralarm richtig handeln",
+                "[K] Feuerlöscher prüfen"
+              ]
+            }
+          ],
+          "deepStudyNotes": [
+            {
+              "title": "Ergonomie (Bildschirmarbeitsplatz), Unfallversicherung & Brandschutz",
+              "summary": "Schnelle WiSo-Punkte zu Bildschirmabstand, Sicherheitsfarben, BG-Beiträgen und Verhalten im Brandfall.",
+              "paragraphs": [
+                "Bildschirmarbeitsplatz-Ergonomie (ArbStättV): Oberste Bildschirmzeile leicht unterhalb der waagerechten Blickachse (leicht geneigter Blick nach unten), Sehabstand ca. 50–70 cm, parallel zur Fensterfront aufstellen (Blendung vermeiden!), Oberschenkel und Unterarme waagerecht (~90° Winkel).",
+                "Träger der gesetzlichen Unfallversicherung sind die Berufsgenossenschaften (BG — für Handel z. B. BGHW). Die Beiträge zahlt zu 100 % der Arbeitgeber allein! Abgedeckt sind Arbeitsunfälle, Berufskrankheiten und Wegeunfälle (direkter Weg zwischen Wohnung und Arbeitsstätte — ohne private Umwege!)."
+              ],
+              "bullets": [
+                "Sicherheitskennzeichnung (ASR A1.3): Rot/Kreis = Verbot (Rauchen verboten), Rot/Viereck = Brandschutz (Feuerlöscher), Gelb/Dreieck = Warnung (Staplerverkehr), Blau/Kreis = Gebot (Schutzbrille tragen), Grün/Viereck = Rettungsweg / Erste Hilfe.",
+                "Unfallmeldung: Jeder kleine Unfall ins Verbandbuch (Datenschutz beachten!); bei Arbeitsunfähigkeit > 3 Tage Pflicht zur Unfallanzeige an die BG + Aufsuchung eines Durchgangsarztes (D-Arzt).",
+                "Brandschutz: Keine Aufzüge im Brandfall benutzen, Sammelplatz aufsuchen, Türen schließen (nicht abschließen)."
+              ],
+              "globetraderExample": "Bei einem Sturz auf dem direkten Heimweg vom Lager der Globetrader GmbH greift die Berufsgenossenschaft (Wegeunfall) — unterbricht der Azubi den Weg für einen privaten Supermarkt-Einkauf, ruht währenddessen der BG-Schutz.",
+              "examTip": "Wer zahlt die gesetzliche Unfallversicherung (BG)? IMMER 100 % der Arbeitgeber (alle anderen Sozialversicherungen wie Kranken-, Pflege-, Renten-, Arbeitslosenversicherung werden grundsätzlich zwischen AG und AN geteilt, mit Zusatzbeitrag/Sonderregeln)!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "integrativ",
+      "title": "Übergreifend & integrativ geprüfte Inhalte (Anhang)",
+      "shortTitle": "Integrativ & Englisch",
+      "durationMinutes": 0,
+      "totalPoints": 0,
+      "weightTotalPercent": 0,
+      "format": "Prüfungsbereichübergreifend in allen Teil-2-Bereichen (Umweltschutz, Struktur des E-Commerce, Kommunikation & Englisch)",
+      "color": "#7c3aed",
+      "gebiete": [
+        {
+          "id": "int-alle",
+          "code": "Integrativ",
+          "title": "Übergreifend & integrativ geprüfte Inhalte (Umweltschutz, Struktur & Englisch)",
+          "weightPercent": 100,
+          "examFrequency": "Sehr hoch (11/13 Jahrgänge)",
+          "seenInExams": [
+            "Sommer 2026 (Nachhaltigkeit, Mehrwegverpackung)",
+            "Winter 2025/26",
+            "Sommer 2025",
+            "Winter 2024/25",
+            "Sommer 2024 (Englisch)"
+          ],
+          "relatedPodcastId": "ep10",
+          "relatedVideoId": "vid06",
+          "relatedGraphicId": "gfx07",
+          "flashcardCategory": "recht-2027",
+          "legalUpdates2027": [
+            "Verpackungsgesetz (VerpackG): Registrierungspflicht bei LUCID, Systembeteiligungspflicht für B2C-Versandverpackungen (Duales System) sowie Einweg- vs. Mehrwegkonzepte.",
+            "ElektroG & Batterierecht: Rücknahmepflichten im Online-Handel und WEEE-Registrierung."
+          ],
+          "handlungskomplexe": [
+            {
+              "code": "B4",
+              "title": "Umweltschutz (Abschnitt B Lfd. Nr. 4)",
+              "themenkreise": [
+                "Mögliche Umweltbelastungen & Beitrag zum Umweltschutz",
+                "Geltende Regelungen (VerpackG, ElektroG)",
+                "Wirtschaftliche/umweltschonende Energie- und Materialverwendung",
+                "Abfallvermeidung & umweltschonende Entsorgung"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Versandverpackung optimieren (weniger Leerraum/Füllmaterial), Mehrwegsysteme, papierlose Rechnungen/Retourenscheine, gebündelter Versand statt Sendungsteilung"
+              ]
+            },
+            {
+              "code": "B5",
+              "title": "Bedeutung und Struktur des E-Commerce (Abschnitt B Lfd. Nr. 5)",
+              "themenkreise": [
+                "Funktion des E-Commerce für Gesamtwirtschaft & Gesellschaft",
+                "Einflüsse digitaler Infrastruktur, Geschäftsmodell, Vertriebswege, Preisgestaltung, Standort",
+                "Rechtliche & technische Entwicklungen (KI, Mobile, Re-Commerce)",
+                "Entwicklung neuer Geschäftsideen"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Auswirkungen technischer/rechtlicher Trends auf Online-Prozesse ableiten"
+              ]
+            },
+            {
+              "code": "B6",
+              "title": "Kommunikation und Kooperation inkl. Englisch (Abschnitt B Lfd. Nr. 6)",
+              "themenkreise": [
+                "Situationsgerechte Kommunikation & Dokumentation",
+                "Wertschätzung, Respekt, Vertrauen",
+                "Soziokulturelle Unterschiede",
+                "Konflikte lösen",
+                "Deutsche & englische Fachbegriffe, englischsprachige Informationen & Auskünfte"
+              ],
+              "betrieblicheHandlungen": [
+                "[D] Englische Kundenanfragen/Beschwerden beantworten & englische Fachtexte auswerten"
+              ]
+            }
+          ],
+          "deepStudyNotes": [
+            {
+              "title": "Nachhaltigkeit im E-Commerce & Englisch in KuKo/GP",
+              "summary": "Grüne Logistik, Verpackungsvermeidung & englische E-Commerce-Korrespondenz.",
+              "paragraphs": [
+                "Umweltschutz ist bei Globetrader GmbH fest im Leitbild (17 UN-Nachhaltigkeitsziele / SDGs) verankert und wird in GP, KuKo und WiSo regelmäßig abgefragt: Vermeidung von Teillieferungen (Sendungsteilung bündeln!), passgenaue Kartongrößen ohne übermäßiges Füllmaterial, Mehrweg-Versandtaschen für Vermietung/Retouren, digitale Retourenscheine/Rechnungen (Paperless), CO2-kompensierter Versand und lokale Lieferanten zur Transportweg-Verkürzung.",
+                "Im Englischen werden typischerweise Kunden-E-Mails (Lieferverzögerung, beschädigte Lieferung, Rückerstattung/Gutschrift, Produktempfehlung) oder kurze englischsprachige Fachgrafiken/-texte abgefragt."
+              ],
+              "bullets": [
+                "Englische Schlüsselbegriffe: invoice (Rechnung), refund (Rückerstattung), credit note / voucher (Gutschrift), cancellation / withdrawal (Widerruf/Storno), shipping delay (Lieferverzug), damaged item (beschädigter Artikel), replacement delivery (Ersatzlieferung), terms and conditions (AGB)."
+              ],
+              "globetraderExample": "Sommer 2026 KuKo 1.6: Globetrader spart Ressourcen beim Miet-Equipment durch digitale Retourenscheine, Mehrwegverpackungen für Hin- und Rückweg sowie passgenaue Kartons mit minimalem Leerraum.",
+              "examTip": "Bei englischen Kunden-E-Mails in KuKo IMMER alle geforderten Inhaltspunkte (Anrede, Entschuldigung, konkrete Lösung, nächster Schritt, Schlussformel) abhaken!"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "teil1_ref": {
+    "title": "Teil 1 der gestreckten Abschlussprüfung (Wiederholungs-Referenz)",
+    "area": "Sortimentsbewirtschaftung und Vertragsanbahnung",
+    "durationMinutes": 90,
+    "weightTotalPercent": 25,
+    "note": "Wurde bereits in der Mitte des 2. Ausbildungsjahres geprüft — relevante Grundlagen (Produktdaten/PIM, Zahlungsarten, Beschaffung, Checkout/AGB) fließen aber weiterhin indirekt in Teil 2 ein.",
+    "gebiete": [
+      {
+        "code": "01 (30 %)",
+        "title": "Waren- oder Dienstleistungssortiment mitgestalten & online bewirtschaften",
+        "topics": [
+          "Stamm-/Bewegungs-/Marketing-/Logistikdaten (ERP vs. PIM)",
+          "Kategorisierung & Ranking",
+          "UWG/Bildrechte/ElektroG/JuSchG",
+          "Cross-/Upselling",
+          "Bezahlverfahren (Vor-/Nachteile Rechnung, Lastschrift, Vorkasse, Kreditkarte, Wallets, Ratenkauf)"
+        ]
+      },
+      {
+        "code": "02 (25 %)",
+        "title": "Beschaffung unterstützen",
+        "topics": [
+          "Nachfrageermittlung & optimale Bestellmenge",
+          "Keyword-Analyse & Null-Treffer",
+          "Sortiments-/Bestellstruktur (Einpöster vs. Mehrpöster, Sendungsteilung)",
+          "Distributionsmix (ab Lager, Filiale, Hersteller/Dropshipping, Großhandel)",
+          "Brutto-/Netto-Umsatz, Storno-/Widerrufsquote"
+        ]
+      },
+      {
+        "code": "03 (35 %)",
+        "title": "Vertragsanbahnung im Online-Vertrieb gestalten",
+        "topics": [
+          "Warenkorb- & Checkout-UX (Datensparsamkeit, Gastzugang, Mobile, Fortschrittsbalken)",
+          "Bonitätsprüfung & Risikomanagement",
+          "Lieferwege & Abholung",
+          "Willenserklärung, Geschäfts-/Rechtsfähigkeit, Besitz/Eigentum, Eigentumsvorbehalt"
+        ]
+      },
+      {
+        "code": "04 (10 %)",
+        "title": "Verträge aus dem Online-Vertrieb abwickeln",
+        "topics": [
+          "Vertragsarten & Annahmeerklärung (E-Mail, App, Leistungserfüllung)",
+          "Störungen der Datenübermittlung & Schnittstellenprobleme"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,3738 @@
+{
+  "periods": [
+    {
+      "id": "s26",
+      "folderName": "Prüfung Sommer 2026",
+      "label": "Sommer 2026",
+      "date": "29.04.2026",
+      "modelCompany": "Globetrader GmbH (Köln)",
+      "gpThemes": [
+        "Re-Commerce & 'preloved goods'",
+        "Outlet-Conversion-Funnel (CR 2,75 %)",
+        "SWOT & Marktvolumen/-anteil",
+        "Markenrechts-Erschöpfung",
+        "Newsletter CTR & Bounce Rate",
+        "Max. CPC aus KUR 20 % (0,96 €)",
+        "Fixkostendegression & CLV"
+      ],
+      "kukoThemes": [
+        "Kauf-/Miet-/Leihvertrag (§§ 433, 535, 598 BGB)",
+        "Gutschrift vs. Rückerstattung & Kaution",
+        "Nachhaltige Retouren (Mehrweg/digital)",
+        "E-Mail & Hotline anpassen",
+        "DSGVO Einwilligung & Löschfristen"
+      ],
+      "wisoThemes": [
+        "Stabliniensystem & Organigramm",
+        "GmbH-Gesellschaftsvertrag & Subventionen",
+        "Ökologie vs. Ökonomie",
+        "Marktgleichgewicht & Oligopol",
+        "BBiG Ende/Probezeit/Zulassung",
+        "JArbSchG, JAV-Wahl & Tarifrecht/Streik",
+        "Arbeitssicherheit & VerpackG"
+      ],
+      "highlights": [
+        "Neueste Originalprüfung! Stark auf Re-Commerce, Vermietung, Nachhaltigkeit und DSGVO-Löschprozesse fokussiert."
+      ],
+      "keyFormulas": [
+        "CR = Abschlüsse / Visitors",
+        "Max. CPC = KUR × AOV × CR",
+        "Handelsspanne %",
+        "Fixkosten-Deckung % = DB / Kf"
+      ],
+      "availableDocs": [
+        {
+          "name": "1_Geschäftsprozesse.pdf",
+          "role": "gp_exam",
+          "sizeBytes": 7402196
+        },
+        {
+          "name": "2_KuKo.pdf",
+          "role": "kuko_exam",
+          "sizeBytes": 4069093
+        },
+        {
+          "name": "3_WiSo.pdf",
+          "role": "wiso_exam",
+          "sizeBytes": 6202812
+        },
+        {
+          "name": "Lösung Geschäftsprozesse.pdf",
+          "role": "gp_solution",
+          "sizeBytes": 3959312
+        },
+        {
+          "name": "Lösung KuKo.pdf",
+          "role": "kuko_solution",
+          "sizeBytes": 5124754
+        },
+        {
+          "name": "Lösung MC.pdf",
+          "role": "mc_solution",
+          "sizeBytes": 486721
+        }
+      ]
+    },
+    {
+      "id": "w25_26",
+      "folderName": "Prüfung Winter 2025-2026",
+      "label": "Winter 2025/26",
+      "date": "26.11.2025",
+      "modelCompany": "Globetrader GmbH (Köln)",
+      "gpThemes": [
+        "Social/Messenger-Kanäle nach Generationen (Z/Y/X)",
+        "Micro-Conversions & SMART-Ziele",
+        "E-Bike-Marktforschung & Hypothesen",
+        "Sortimentsbreite & Bezugskalkulation (5.495 €)"
+      ],
+      "kukoThemes": [
+        "Schlechtleistung & B2B-Mängelrüge (§ 377 HGB)",
+        "Nacherfüllung vor Rücktritt",
+        "Verzugszinsen (35 Tage, B2B +9 %)",
+        "3-stufiges & gerichtliches Mahnverfahren",
+        "Push/Pull Servicekommunikation, NPS/CSAT/FCR, Forum vs. Blog"
+      ],
+      "wisoThemes": [
+        "Zielkonflikt Kosten vs. Nachhaltigkeit",
+        "Sekundärer Sektor & Subventionen",
+        "GmbH-Haftung & Einzelprokura",
+        "Angebots-/Nachfragetabelle & Maximalumsatz",
+        "Konjunktur-Frühindikatoren & BBiG"
+      ],
+      "highlights": [
+        "Sehr rechen- und kommunikationsstark: E-Bike-Kalkulation, Verzugszinsen und ausführliche Service-KPIs (NPS, CSAT, Erstlöser-Quote)."
+      ],
+      "keyFormulas": [
+        "Bezugspreis = LEP − Rabatt − Skonto + Bezugskosten",
+        "Verzugszinsen = (B × p × t)/(100 × 365)",
+        "Umsatz = min(Angebot, Nachfrage) × Preis"
+      ],
+      "availableDocs": [
+        {
+          "name": "1_Geschäftsprozesse.pdf",
+          "role": "gp_exam",
+          "sizeBytes": 7363378
+        },
+        {
+          "name": "2_KuKo.pdf",
+          "role": "kuko_exam",
+          "sizeBytes": 4331117
+        },
+        {
+          "name": "3_WiSo.pdf",
+          "role": "wiso_exam",
+          "sizeBytes": 5950619
+        },
+        {
+          "name": "Lösung KuKo.pdf",
+          "role": "kuko_solution",
+          "sizeBytes": 1889438
+        },
+        {
+          "name": "Lösung MC.pdf",
+          "role": "mc_solution",
+          "sizeBytes": 60289
+        },
+        {
+          "name": "Lösung_Geschäftsprozesse.pdf",
+          "role": "gp_solution",
+          "sizeBytes": 369493
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "folderName": "Prüfung Sommer 2025",
+      "label": "Sommer 2025",
+      "date": "30.04.2025",
+      "modelCompany": "Globetrader GmbH (Köln)",
+      "gpThemes": [
+        "Spezialisierte Mode-/Sport-Marktplätze vs. großer Marktplatz",
+        "Nutzwertanalyse (Gewichtung & Scoring)",
+        "Sortimentsanalyse: Renner, Gewinner, Schläfer, Penner"
+      ],
+      "kukoThemes": [
+        "Retourenquote bei Kauf auf Rechnung",
+        "Rücksendekosten-Belastung im B2C",
+        "ABC-Kundenanalyse (65 % Umsatzanteil)",
+        "Beschwerdemanagement & Bindung"
+      ],
+      "wisoThemes": [
+        "GmbH Handelsregistereintragung",
+        "Nachfragekurve 'ECO-WAVE' Surfboard",
+        "Angebotsüberhang & Angebotsoligopol",
+        "Rezession (reales BIP sinkt)",
+        "JArbSchG anteiliger Urlaub (10 Werktage)"
+      ],
+      "highlights": [
+        "Klassiker zu Sortimentsportfolio (Renner/Penner), Nutzwertanalyse und ABC-Kundenumsatzberechnung in KuKo."
+      ],
+      "keyFormulas": [
+        "Nutzwert = Σ(Gewicht × Punktzahl)",
+        "ABC-Umsatzanteil %",
+        "Anteiliger Urlaub = (Jahresurlaub / 12) × Monate"
+      ],
+      "availableDocs": [
+        {
+          "name": "1_Geschäftsprozesse.pdf",
+          "role": "gp_exam",
+          "sizeBytes": 5461075
+        },
+        {
+          "name": "2_Kundenkommunikation.pdf",
+          "role": "kuko_exam",
+          "sizeBytes": 3904277
+        },
+        {
+          "name": "3_WiSo.pdf",
+          "role": "wiso_exam",
+          "sizeBytes": 5224868
+        },
+        {
+          "name": "Lösungen Geschäftsprozesse.pdf",
+          "role": "gp_solution",
+          "sizeBytes": 1716517
+        },
+        {
+          "name": "Lösungen Kundenkommunikation.pdf",
+          "role": "kuko_solution",
+          "sizeBytes": 1259717
+        },
+        {
+          "name": "Lösungen MC.pdf",
+          "role": "mc_solution",
+          "sizeBytes": 722418
+        }
+      ]
+    },
+    {
+      "id": "w24_25",
+      "folderName": "Prüfung Winter 2024-2025",
+      "label": "Winter 2024/25",
+      "date": "27.11.2024",
+      "modelCompany": "Globetrader GmbH (Köln)",
+      "gpThemes": [
+        "Selbst zum Online-Marktplatz werden (Chancen/Risiken)",
+        "Pull- vs. Push-Marketing",
+        "Deckungsbeitrag Outdoor-Uhr Typ B & Preissenkungspotenzial",
+        "Eigenkapitalrentabilität"
+      ],
+      "kukoThemes": [
+        "Debitorenmanagement & offene Forderungen",
+        "Regelmäßige Verjährung (3 Jahre bis 31.12.2027)",
+        "Kaufmännisches Mahnverfahren aufbauen"
+      ],
+      "wisoThemes": [
+        "Unternehmensformen & Aufbauorganisation",
+        "Marktpreisbildung & Wirtschaftskreislauf",
+        "BBiG, Tarifautonomie & Kündigungsschutz"
+      ],
+      "highlights": [
+        "Tiefe Controlling-Aufgabe zur Auswirkung einer Betriebsgewinnsenkung auf den Verkaufspreis sowie EK-Rentabilität."
+      ],
+      "keyFormulas": [
+        "EK-Rentabilität = (Gewinn / EK) × 100",
+        "Max. Preissenkung = ΔGewinn / Absatzmenge",
+        "Verjährung = 31.12. + 3 Jahre"
+      ],
+      "availableDocs": [
+        {
+          "name": "1_Geschäftsprozesse.pdf",
+          "role": "gp_exam",
+          "sizeBytes": 5694594
+        },
+        {
+          "name": "2_Kundenkommunikation.pdf",
+          "role": "kuko_exam",
+          "sizeBytes": 3738096
+        },
+        {
+          "name": "3_WiSo.pdf",
+          "role": "wiso_exam",
+          "sizeBytes": 4696232
+        },
+        {
+          "name": "Lösung Geschäftsprozesse.pdf",
+          "role": "gp_solution",
+          "sizeBytes": 1067228
+        },
+        {
+          "name": "Lösung Kundenkommunikation.pdf",
+          "role": "kuko_solution",
+          "sizeBytes": 3386672
+        },
+        {
+          "name": "Lösungen MC.pdf",
+          "role": "mc_solution",
+          "sizeBytes": 247948
+        }
+      ]
+    },
+    {
+      "id": "s24",
+      "folderName": "Prüfung Sommer 2024",
+      "label": "Sommer 2024",
+      "date": "24.04.2024",
+      "modelCompany": "Globetrader GmbH (Köln)",
+      "gpThemes": [
+        "Customer Journey ROPO (Wanderschuh 'Daniel') bis Social Media",
+        "ROAS (6,00 € Umsatz pro 1 € Ad Spend)",
+        "Komplettes Handelskalkulationsschema"
+      ],
+      "kukoThemes": [
+        "Retouren-Prozesse Wandern/Hiking optimieren",
+        "Fehlerursachen Kommissionierung (Pickfehler vs. Branche)",
+        "Englische Kundenkommunikation"
+      ],
+      "wisoThemes": [
+        "Rechtsformen (KG vs. GmbH)",
+        "Kündigungsfristen § 622 BGB",
+        "Betriebsrat & JAV",
+        "Arbeitsschutz & Ergonomie"
+      ],
+      "highlights": [
+        "Schwerpunkt auf ROPO-Customer-Journey, ROAS-Berechnung und Reduzierung von Kommissionierungsfehlern."
+      ],
+      "keyFormulas": [
+        "ROAS = Werbeumsatz / Werbekosten",
+        "Vorwärts-/Rückwärtskalkulation"
+      ],
+      "availableDocs": [
+        {
+          "name": "1_Geschäftsprozesse.pdf",
+          "role": "gp_exam",
+          "sizeBytes": 5345207
+        },
+        {
+          "name": "2_Kundenkommunikation.pdf",
+          "role": "kuko_exam",
+          "sizeBytes": 3953888
+        },
+        {
+          "name": "3_WiSo.pdf",
+          "role": "wiso_exam",
+          "sizeBytes": 4874105
+        },
+        {
+          "name": "Lösung_Geschäftsprozesse.pdf",
+          "role": "gp_solution",
+          "sizeBytes": 4215410
+        },
+        {
+          "name": "Lösung_Kundenkommunikation.pdf",
+          "role": "kuko_solution",
+          "sizeBytes": 4681322
+        },
+        {
+          "name": "Lösungen MC.pdf",
+          "role": "mc_solution",
+          "sizeBytes": 234440
+        }
+      ]
+    },
+    {
+      "id": "w23_24",
+      "folderName": "Prüfung Winter 2023-2024",
+      "label": "Winter 2023/24",
+      "date": "22.11.2023",
+      "modelCompany": "Globetrader GmbH (Köln)",
+      "gpThemes": [
+        "Camping-Tourismus-Marktpotenzial",
+        "Landingpage Micro-Conversions (0,8 % CR Diagnose)",
+        "Zielgruppen-Segmentierung (Alter, Region, Einkommen)"
+      ],
+      "kukoThemes": [
+        "Lieferanten-Störmeldungen bei Rohstoffverknappung",
+        "App-Churn-Rate (Neukunden 19,9 % vs. Bestandskunden <5 %)",
+        "Voice Assistant vs. Telefonhotline"
+      ],
+      "wisoThemes": [
+        "Leitungssysteme & Prokura",
+        "Käufermarkt vs. Verkäufermarkt",
+        "Tarifvertrag & Streikrecht",
+        "Unfallversicherung (BG)"
+      ],
+      "highlights": [
+        "Sehr gute Fallstudie zur Churn-Rate-Berechnung und Landingpage-Funnel-Analyse über Micro-Conversions."
+      ],
+      "keyFormulas": [
+        "Churn-Rate = Abgänge / Ø Kundenbestand × 100",
+        "Micro-Conversion-Rate je Funnel-Stufe"
+      ],
+      "availableDocs": [
+        {
+          "name": "1_Geschäftsprozesse.pdf",
+          "role": "gp_exam",
+          "sizeBytes": 3457540
+        },
+        {
+          "name": "2_Kundenkommunikation.pdf",
+          "role": "kuko_exam",
+          "sizeBytes": 2730192
+        },
+        {
+          "name": "3_WiSo.pdf",
+          "role": "wiso_exam",
+          "sizeBytes": 3315406
+        },
+        {
+          "name": "Lösung_Geschäftsprozess_offen.pdf",
+          "role": "gp_solution",
+          "sizeBytes": 884639
+        },
+        {
+          "name": "Lösung_KuKo.pdf",
+          "role": "kuko_solution",
+          "sizeBytes": 865561
+        },
+        {
+          "name": "Lösungen MC.pdf",
+          "role": "mc_solution",
+          "sizeBytes": 254813
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "folderName": "Prüfung Sommer 2023",
+      "label": "Sommer 2023",
+      "date": "26.04.2023",
+      "modelCompany": "Globetrader GmbH (Köln)",
+      "gpThemes": [
+        "Mobile-Shop vs. eigene Shopping-App",
+        "Netto-Umsatz Outdoor-Hosen nach Retouren (23.710,08 €)",
+        "Stückdeckungsbeitrag (16,19 €) & kurzfristige PUG (67,00 €)"
+      ],
+      "kukoThemes": [
+        "Digitale Kurse 'Fit für Mountain' (Vertragsrecht)",
+        "Zugesagte Geschenke vs. ausstehende Teillieferung",
+        "Synchron vs. asynchron in Kundenkanälen"
+      ],
+      "wisoThemes": [
+        "Unternehmensziele & Zielkonflikte",
+        "BBiG Rechte/Pflichten",
+        "Mutterschutz & KSchG",
+        "Brandschutz"
+      ],
+      "highlights": [
+        "Musteraufgabe für DB-Rechnung inkl. Retouren-Abzug und Nettoberechnung (19 % USt. herausrechnen!)."
+      ],
+      "keyFormulas": [
+        "Netto-Umsatz = (Menge − Retouren) × Brutto / 1,19",
+        "PUG_kurz = Wareneinsatz + var. HK",
+        "db = Netto-VK − PUG_kurz"
+      ],
+      "availableDocs": [
+        {
+          "name": "1_Geschäftsprozesse.pdf",
+          "role": "gp_exam",
+          "sizeBytes": 5592788
+        },
+        {
+          "name": "2_Kundenkommunikation.pdf",
+          "role": "kuko_exam",
+          "sizeBytes": 3660513
+        },
+        {
+          "name": "3_WiSo.pdf",
+          "role": "wiso_exam",
+          "sizeBytes": 5699317
+        },
+        {
+          "name": "Lösung GP.pdf",
+          "role": "gp_solution",
+          "sizeBytes": 1074691
+        },
+        {
+          "name": "Lösung KK.pdf",
+          "role": "kuko_solution",
+          "sizeBytes": 2348674
+        },
+        {
+          "name": "Lösungen MC.pdf",
+          "role": "mc_solution",
+          "sizeBytes": 176055
+        }
+      ]
+    },
+    {
+      "id": "w22_23",
+      "folderName": "Prüfung Winter 2022-2023",
+      "label": "Winter 2022/23",
+      "date": "23.11.2022",
+      "modelCompany": "Globetrader GmbH (Köln)",
+      "gpThemes": [
+        "Influencer-Marketing & Unternehmensethik",
+        "Testverfahren & Wirtschaftlichkeitskontrolle",
+        "Handelskalkulation"
+      ],
+      "kukoThemes": [
+        "Schlechtleistung & Widerrufsrecht-Prüfung",
+        "Käuferrechte bei Mängeln",
+        "Formgerechte Kunden-E-Mail (4 Pkt. Form + 6 Pkt. Inhalt)"
+      ],
+      "wisoThemes": [
+        "Rechtsformen & Organigramm",
+        "Konjunkturzyklen",
+        "Individual- vs. Kollektivarbeitsrecht"
+      ],
+      "highlights": [
+        "Fokus auf Influencer-Compliance/Ethik und saubere Abgrenzung von Widerruf vs. Mängelgewährleistung."
+      ],
+      "keyFormulas": [
+        "Vorwärtskalkulation",
+        "Gewährleistung vs. Widerruf"
+      ],
+      "availableDocs": [
+        {
+          "name": "1_Geschäftsprozesse.pdf",
+          "role": "gp_exam",
+          "sizeBytes": 3315599
+        },
+        {
+          "name": "2_Kommunikation.pdf",
+          "role": "kuko_exam",
+          "sizeBytes": 2495019
+        },
+        {
+          "name": "3_WiSo.pdf",
+          "role": "wiso_exam",
+          "sizeBytes": 3083545
+        },
+        {
+          "name": "Lösung GP.pdf",
+          "role": "gp_solution",
+          "sizeBytes": 902575
+        },
+        {
+          "name": "Lösung KuKo.pdf",
+          "role": "kuko_solution",
+          "sizeBytes": 843249
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "folderName": "Prüfung Sommer 2022",
+      "label": "Sommer 2022",
+      "date": "27.04.2022",
+      "modelCompany": "Globetrader GmbH (Köln)",
+      "gpThemes": [
+        "Kanalumsatz-Entwicklung (+24 % Shop bei −2 % Warenkörben)",
+        "App-Weiterentwicklung",
+        "B2B-Gartenbaubetriebe SWOT-Analyse"
+      ],
+      "kukoThemes": [
+        "Gewährleistungsfrist-Prüfung",
+        "Transportkosten bei Rücksendung (Mangel vs. Widerruf)",
+        "Kundenorientierte Kommunikation"
+      ],
+      "wisoThemes": [
+        "Ökonomisches Prinzip & Sektoren",
+        "GmbH vs. KG",
+        "Arbeitszeitgesetz & Urlaub"
+      ],
+      "highlights": [
+        "Klassiker zur Warenkorbwert-Steigerung trotz sinkender Warenkorbanzahl und Rücksendekosten-Zuordnung."
+      ],
+      "keyFormulas": [
+        "AOV = Umsatz / Bestellungen",
+        "Wachstumsraten %"
+      ],
+      "availableDocs": [
+        {
+          "name": "1_Geschäftsprozesse.pdf",
+          "role": "gp_exam",
+          "sizeBytes": 3513613
+        },
+        {
+          "name": "2_Kundenkommunikation.pdf",
+          "role": "kuko_exam",
+          "sizeBytes": 2705322
+        },
+        {
+          "name": "3_WiSo.pdf",
+          "role": "wiso_exam",
+          "sizeBytes": 3761361
+        },
+        {
+          "name": "Lösung_Geschäftsprozesse.pdf",
+          "role": "gp_solution",
+          "sizeBytes": 819801
+        },
+        {
+          "name": "Lösungen MC.pdf",
+          "role": "mc_solution",
+          "sizeBytes": 154727
+        },
+        {
+          "name": "Lösungen_Kundenkommunikation.pdf",
+          "role": "kuko_solution",
+          "sizeBytes": 678175
+        }
+      ]
+    },
+    {
+      "id": "w21_22",
+      "folderName": "Prüfung Winter 2021-2022",
+      "label": "Winter 2021/22",
+      "date": "24.11.2021",
+      "modelCompany": "Globetrader GmbH (Köln)",
+      "gpThemes": [
+        "Desktop vs. Mobile Conversion Funnel",
+        "Themenkatalog 'Wandern' & Sortiment",
+        "KPI-Monitoring & Budget/DB (8.000 €)"
+      ],
+      "kukoThemes": [
+        "Verjährungsberechnung (inkl. offiziellem Korrekturhinweis!)",
+        "Formvorgaben Geschäftskorrespondenz",
+        "Reklamationsbearbeitung"
+      ],
+      "wisoThemes": [
+        "Aufbauorganisation & Vollmachten",
+        "Marktformen",
+        "Tarifvertrag & Betriebsrat"
+      ],
+      "highlights": [
+        "Besonderheit: enthält offiziellen AkA-Korrekturhinweis zu KuKo-Verjährungsfrist und Desktop/Mobile-Funnel."
+      ],
+      "keyFormulas": [
+        "Desktop-CR vs. Mobile-CR",
+        "Verjährungsfrist mit Hemmung/Ende"
+      ],
+      "availableDocs": [
+        {
+          "name": "1_Geschäftsprozesse.pdf",
+          "role": "gp_exam",
+          "sizeBytes": 3529773
+        },
+        {
+          "name": "2_Kundenkommunikation.pdf",
+          "role": "kuko_exam",
+          "sizeBytes": 2869186
+        },
+        {
+          "name": "3_Wirtschafts- und Sozialkunde.pdf",
+          "role": "wiso_exam",
+          "sizeBytes": 3599001
+        },
+        {
+          "name": "Korrekturhinweis_AP_Winter_2021_Kaufleute_im_E-Commerce_Teil_2_KK.pdf",
+          "role": "correction_note",
+          "sizeBytes": 94974
+        },
+        {
+          "name": "Lösung Geschäftsprozesse.pdf",
+          "role": "gp_solution",
+          "sizeBytes": 988013
+        },
+        {
+          "name": "Lösung Kundenkommunikation.pdf",
+          "role": "kuko_solution",
+          "sizeBytes": 2875092
+        },
+        {
+          "name": "Lösungen multiple Choice.pdf",
+          "role": "mc_solution",
+          "sizeBytes": 359334
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "folderName": "Prüfung Sommer 2021",
+      "label": "Sommer 2021",
+      "date": "28.04.2021",
+      "modelCompany": "Globetrader GmbH (Köln)",
+      "gpThemes": [
+        "Servicezeiten & Header/Footer-Pflichtangaben",
+        "Verfehlung der Kosten-Umsatz-Relation (KUR)",
+        "Stornoquote berechnen & auswerten"
+      ],
+      "kukoThemes": [
+        "Bestelleingangsbestätigung vs. Auftragsbestätigung (kein Vertrag!)",
+        "Kunden-Vorschläge & Reklamation",
+        "Beschwerdemanagement"
+      ],
+      "wisoThemes": [
+        "Rechtsformen & Haftung",
+        "BBiG Probezeit & Kündigung",
+        "Arbeitssicherheit"
+      ],
+      "highlights": [
+        "Wichtiger Präzedenzfall in KuKo 1.1: Bestelleingangsbestätigung begründet noch keinen Lieferanspruch bei Preisfehler!"
+      ],
+      "keyFormulas": [
+        "Stornoquote = Stornos / Bestelleingänge × 100",
+        "KUR = Werbekosten / Umsatz × 100"
+      ],
+      "availableDocs": [
+        {
+          "name": "1 Geschäftsprozesse.pdf",
+          "role": "gp_exam",
+          "sizeBytes": 3159283
+        },
+        {
+          "name": "2 Kundenkommunikation.pdf",
+          "role": "kuko_exam",
+          "sizeBytes": 2604816
+        },
+        {
+          "name": "3 WiSo.pdf",
+          "role": "wiso_exam",
+          "sizeBytes": 3431424
+        },
+        {
+          "name": "Lösungen MC.pdf",
+          "role": "mc_solution",
+          "sizeBytes": 254916
+        },
+        {
+          "name": "Lösungen_Geschäftsprozesse.pdf",
+          "role": "gp_solution",
+          "sizeBytes": 793956
+        },
+        {
+          "name": "Lösungen_KK.pdf",
+          "role": "kuko_solution",
+          "sizeBytes": 1225794
+        }
+      ]
+    },
+    {
+      "id": "w20_21",
+      "folderName": "Prüfung Winter 2020-2021",
+      "label": "Winter 2020/21",
+      "date": "25.11.2020",
+      "modelCompany": "Globetrader GmbH (Köln)",
+      "gpThemes": [
+        "Rennersortiment & günstige Einstiegsartikel",
+        "Preiskalkulation & Vertriebskanal-Analyse"
+      ],
+      "kukoThemes": [
+        "Vorteile Live-Chat (schneller Kontakt, direktes Feedback)",
+        "Vertragsstörungen & Mahnwesen"
+      ],
+      "wisoThemes": [
+        "Betriebliche Organisation",
+        "Konjunktur & Markt",
+        "Arbeitsrecht & Jugendschutz"
+      ],
+      "highlights": [
+        "Fokus auf Live-Chat-Einführung im Kundenservice und Sortimentsoptimierung mit Rennerartikeln."
+      ],
+      "keyFormulas": [
+        "Handelskalkulation",
+        "Deckungsbeitrag"
+      ],
+      "availableDocs": [
+        {
+          "name": "1_Geschäftsprozesse.pdf",
+          "role": "gp_exam",
+          "sizeBytes": 6897921
+        },
+        {
+          "name": "2_Kundenkommunikation.pdf",
+          "role": "kuko_exam",
+          "sizeBytes": 5571439
+        },
+        {
+          "name": "3_WiSo.pdf",
+          "role": "wiso_exam",
+          "sizeBytes": 7440315
+        },
+        {
+          "name": "Lösung_GP.pdf",
+          "role": "gp_solution",
+          "sizeBytes": 1035331
+        },
+        {
+          "name": "Lösung_KK.pdf",
+          "role": "kuko_solution",
+          "sizeBytes": 1120604
+        },
+        {
+          "name": "Lösungen MC.pdf",
+          "role": "mc_solution",
+          "sizeBytes": 262448
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "folderName": "Prüfung Sommer 2020",
+      "label": "Sommer 2020",
+      "date": "17.06.2020",
+      "modelCompany": "Globetrader GmbH (Köln)",
+      "gpThemes": [
+        "Sortimentsbreite & -tiefe",
+        "Marktplatz vs. eigener Online-Shop",
+        "Zielgruppensegmentierung (32,00 %)"
+      ],
+      "kukoThemes": [
+        "Retourenmanagement zur Kostensenkung (Gutscheine, Verpackung)",
+        "Zahlungsfrist & Skontoverfall-Datum berechnen"
+      ],
+      "wisoThemes": [
+        "Unternehmensformen & Wirtschaftskreislauf",
+        "BBiG & Tarifrecht",
+        "Unfallverhütung"
+      ],
+      "highlights": [
+        "Erste bundesweite AP2 im Ausbildungsberuf! Skontoberechnung und Retouren-Anreize sind bis heute relevant."
+      ],
+      "keyFormulas": [
+        "Skontofrist (Zugangs- & Fristberechnung)",
+        "Segmentanteil %"
+      ],
+      "availableDocs": [
+        {
+          "name": "1_Geschäftsprozesse.pdf",
+          "role": "gp_exam",
+          "sizeBytes": 3675321
+        },
+        {
+          "name": "2_Kundenkommunikation.pdf",
+          "role": "kuko_exam",
+          "sizeBytes": 2651840
+        },
+        {
+          "name": "3_WiSo.pdf",
+          "role": "wiso_exam",
+          "sizeBytes": 3599064
+        },
+        {
+          "name": "Lösungen multiple Choice.pdf",
+          "role": "mc_solution",
+          "sizeBytes": 167593
+        },
+        {
+          "name": "Lösungen_Teil 1.pdf",
+          "role": "gp_solution",
+          "sizeBytes": 762705
+        },
+        {
+          "name": "Lösungen_Teil 2.pdf",
+          "role": "kuko_solution",
+          "sizeBytes": 911612
+        }
+      ]
+    }
+  ],
+  "mcQuestions": [
+    {
+      "id": "mc-gp-01",
+      "examRef": "Sommer 2026 • GP 1.5",
+      "area": "gp",
+      "akaCode": "GP 01",
+      "type": "single",
+      "points": 2.75,
+      "question": "Die Globetrader GmbH möchte im Re-Commerce gebrauchte Marken-Outdoorartikel verkaufen, besitzt aber keine offizielle Vertriebslizenz des Markeninhabers. Wie ist die Rechtslage (Erschöpfungsgrundsatz nach § 24 MarkenG)?",
+      "options": [
+        "Die Globetrader GmbH muss den Markeninhaber vorher schriftlich informieren.",
+        "Der Markeninhaber kann zwar nicht verbieten, verlangt aber zwingend Lizenzgebühren.",
+        "Die Globetrader GmbH darf gebrauchte Originalware auch ohne Vertriebslizenz verkaufen (sofern rechtmäßig im EWR in Verkehr gebracht).",
+        "Ohne Markenlizenz ist der Weiterverkauf von Gebrauchtwaren grundsätzlich verboten.",
+        "Die Ware darf verkauft werden, aber der Markenname darf in der Suche nicht genannt werden."
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Nach dem markenrechtlichen Erschöpfungsgrundsatz (§ 24 MarkenG) erschöpft sich das Markenrecht, sobald Originalware mit Zustimmung des Inhabers im EWR in den Verkehr gebracht wurde. Weiterverkauf als Gebrauchtware ist daher zulässig."
+    },
+    {
+      "id": "mc-gp-02",
+      "examRef": "Sommer 2026 • GP 1.7.1",
+      "area": "gp",
+      "akaCode": "GP 01",
+      "type": "numeric",
+      "points": 2.75,
+      "question": "Im Outlet-Shop (outlet.globetrader.de) wurden 63.574 Visitors, 4.863 Warenkörbe, 2.383 Checkouts und 1.748 Kaufabschlüsse gemessen. Berechnen Sie die Gesamt-Conversion-Rate in % (kaufmännisch auf 2 Nachkommastellen gerundet)!",
+      "correctNumber": 2.75,
+      "unit": "%",
+      "tolerance": 0.01,
+      "explanation": "CR = (1.748 Abschlüsse / 63.574 Visitors) × 100 = 2,74955 % ≈ 2,75 %."
+    },
+    {
+      "id": "mc-gp-03",
+      "examRef": "Sommer 2026 • GP 2.5",
+      "area": "gp",
+      "akaCode": "GP 02",
+      "type": "single",
+      "points": 2.75,
+      "question": "Welches Merkmal trifft am besten auf eine klassische Gebrauchtwaren-Plattform im C2C/Re-Commerce-Bereich zu?",
+      "options": [
+        "Sie verkauft ausschließlich fabrikneue Saisonware.",
+        "Sie überlässt Produkte nur zeitlich befristet gegen Mietzins.",
+        "Sie vermittelt gebrauchte Artikel zwischen Verkäufern und Käufern.",
+        "Sie verkauft ausschließlich digitale Dienstleistungen.",
+        "Sie bedient ausschließlich den B2B-Großhandel."
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Gebrauchtwaren-Plattformen bringen Verkäufer und Käufer gebrauchter Artikel zusammen (Vermittlung bzw. Ankauf & Weiterverkauf)."
+    },
+    {
+      "id": "mc-gp-04",
+      "examRef": "Sommer 2026 • GP 2.6",
+      "area": "gp",
+      "akaCode": "GP 01",
+      "type": "single",
+      "points": 2.75,
+      "question": "Welche Aussage beschreibt das Vertriebsmodell 'Multi-Channel' korrekt?",
+      "options": [
+        "Der Verkauf von Produkten über genau einen spezialisierten Vertriebskanal.",
+        "Die Nutzung mehrerer, technisch und organisatorisch eher unabhängiger Vertriebskanäle nebeneinander zur Steigerung der Reichweite.",
+        "Der Verkauf ausschließlich in stationären Filialen.",
+        "Die Nutzung von Social Media ausschließlich für Markenwerbung ohne Bestellfunktion.",
+        "Die ausschließliche Nutzung eines einzelnen Online-Shops."
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Multi-Channel nutzt mehrere Vertriebskanäle parallel (z. B. Shop, Marktplatz, Filiale) zur Reichweitensteigerung — noch ohne vollständige nahtlose Verzahnung wie beim Omnichannel."
+    },
+    {
+      "id": "mc-gp-05",
+      "examRef": "Sommer 2026 • GP 2.7",
+      "area": "gp",
+      "akaCode": "GP 02",
+      "type": "single",
+      "points": 2.75,
+      "question": "Welche spezifische Herausforderung ergibt sich typischerweise für Gebrauchtwaren-/Re-Commerce-Plattformen?",
+      "options": [
+        "Schwierigkeiten bei der Skalierung, da gebrauchte Waren individuelle Zustände/Qualitätsmerkmale aufweisen und einzeln geprüft werden müssen.",
+        "Hohe Lagerhaltungskosten durch riesige Paletten-Neuwarenabnahmen beim Hersteller.",
+        "Direkte Konkurrenz durch die eigene Forschungs- und Entwicklungsabteilung.",
+        "Hohe Kosten für die Neuentwicklung patentierter Produkte.",
+        "Gesetzliches Verbot des Online-Versands gebrauchter Artikel."
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Im Re-Commerce ist jeder Artikel ein Unikat: Zustand, Echtheit, Vollständigkeit, Fotos und Einzelpreis müssen individuell geprüft und gepflegt werden."
+    },
+    {
+      "id": "mc-gp-06",
+      "examRef": "Sommer 2026 • GP 3.5",
+      "area": "gp",
+      "akaCode": "GP 03",
+      "type": "single",
+      "points": 2.75,
+      "question": "Welche rechtliche Vorgabe gilt für das Impressum in Marketing-E-Mails / Newslettern der Globetrader GmbH (§ 5 DDG / § 6 DDG)?",
+      "options": [
+        "Nur erforderlich, wenn ausschließlich eigene Produkte beworben werden.",
+        "Nur in der allerersten Begrüßungs-E-Mail notwendig.",
+        "Erst ab einer Verteilergröße von über 100 Empfängern Pflicht.",
+        "Entfällt bei vorherigem Double-Opt-In.",
+        "In allen geschäftsmäßigen Marketing-E-Mails muss ein vollständiges Impressum (bzw. ein klarer Direktlink darauf) enthalten sein."
+      ],
+      "correctIndices": [
+        4
+      ],
+      "explanation": "Geschäftsmäßige E-Mails/Newsletter unterliegen unabhängig von der Verteilergröße oder einem Double-Opt-In stets der Anbieterkennzeichnungspflicht (§ 5 DDG)."
+    },
+    {
+      "id": "mc-gp-07",
+      "examRef": "Sommer 2026 • GP 3.7",
+      "area": "gp",
+      "akaCode": "GP 03",
+      "type": "numeric",
+      "points": 2.75,
+      "question": "Für Neukunden gilt eine maximale Kosten-Umsatz-Relation (KUR) von 20 %. Der durchschnittliche Bestellwert (AOV) liegt bei 120,00 €, die Shop-Conversion-Rate bei 4 %. Welchen maximalen CPC in € kann die Globetrader GmbH akzeptieren?",
+      "correctNumber": 0.96,
+      "unit": "€",
+      "tolerance": 0.01,
+      "explanation": "Max. Werbekosten pro Bestellung (CPO) = 20 % × 120,00 € = 24,00 €. Da 4 % der Klicks bestellen: Max. CPC = 24,00 € × 0,04 = 0,96 €."
+    },
+    {
+      "id": "mc-gp-08",
+      "examRef": "Sommer 2026 • GP 4.2",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "type": "single",
+      "points": 2.75,
+      "question": "Bei einem Kleintransporter sinken die Gesamtkosten pro km von 1,56 € (bei 30.000 km) auf 1,42 € (bei 45.000 km), obwohl die Fixkosten von 9.600,00 € und die variablen Kosten je km konstant bleiben. Worauf beruht das?",
+      "options": [
+        "Auf steigenden variablen Gesamtkosten",
+        "Auf einem gleichbleibenden Fixkostenanteil je km",
+        "Auf einem steigenden Fixkostenanteil je km",
+        "Auf einem fallenden Fixkostenanteil je km (Fixkostendegression)",
+        "Auf konstant bleibenden variablen Gesamtkosten"
+      ],
+      "correctIndices": [
+        3
+      ],
+      "explanation": "Fixkostendegression: 9.600 € / 30.000 km = 0,32 €/km; bei 45.000 km nur noch 9.600 € / 45.000 km ≈ 0,21 €/km."
+    },
+    {
+      "id": "mc-gp-09",
+      "examRef": "Sommer 2026 • GP 4.6",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "type": "single",
+      "points": 2.75,
+      "question": "Im GuV-Konto stehen auf der Habenseite Umsatzerlöse (5.600.000 €) und auf der Sollseite neben Aufwendungen für Waren, Energie und Bürobedarf als Ausgleichssaldo 'Eigenkapital'. Was zeigt dieser Saldo unmittelbar?",
+      "options": [
+        "Die kurzfristige Liquiditätslage 1. Grades.",
+        "Dass Eigenkapital stets als Rohgewinn bezeichnet wird.",
+        "Dass in diesem GuV-Konto ein Jahresverlust vorliegt.",
+        "Den erzielten Reingewinn (Jahresüberschuss) des Unternehmens.",
+        "Die Break-Even-Menge der einzelnen Artikel."
+      ],
+      "correctIndices": [
+        3
+      ],
+      "explanation": "Sind die Erträge (Haben) größer als die Aufwendungen (Soll), steht der Saldo im Soll und erhöht als Reingewinn das Eigenkapital."
+    },
+    {
+      "id": "mc-gp-10",
+      "examRef": "Sommer 2026 • GP 3.3",
+      "area": "gp",
+      "akaCode": "GP 03",
+      "type": "numeric",
+      "points": 2.0,
+      "question": "Ein Newsletter wird an 5.000 Abonnenten versendet: 4.500 werden zugestellt, 1.200 geöffnet und 180 Empfänger klicken auf den Shop-Link. Berechnen Sie die Klickrate (CTR) bezogen auf alle zugestellten E-Mails in %!",
+      "correctNumber": 4.0,
+      "unit": "%",
+      "tolerance": 0.05,
+      "explanation": "CTR (bezogen auf zugestellte E-Mails) = (180 / 4.500) × 100 = 4,0 %."
+    },
+    {
+      "id": "mc-gp-11",
+      "examRef": "Sommer 2026 • GP 4.5",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "type": "numeric",
+      "points": 6.0,
+      "question": "Für die Vermiet-Plattform liegen folgende Werte vor: Mieterlöse = 60.000 €, variable Kosten = 30.000 €, Fixkosten = 75.000 €. Wie viel Prozent der Fixkosten werden durch den Gesamtdeckungsbeitrag gedeckt?",
+      "correctNumber": 40.0,
+      "unit": "%",
+      "tolerance": 0.1,
+      "explanation": "DB = 60.000 € − 30.000 € = 30.000 €. Fixkostendeckungsgrad = (30.000 € / 75.000 €) × 100 = 40,0 %."
+    },
+    {
+      "id": "mc-gp-12",
+      "examRef": "Winter 2025/26 • GP 2.4",
+      "area": "gp",
+      "akaCode": "GP 02",
+      "type": "numeric",
+      "points": 4.0,
+      "question": "Bezugskalkulation E-Bikes: Listeneinkaufspreis 6.200,00 €, Lieferantenrabatt 10 %, Lieferantenskonto 2 %, Bezugskosten 26,60 €. Berechnen Sie den Bezugspreis in €!",
+      "correctNumber": 5495.0,
+      "unit": "€",
+      "tolerance": 0.05,
+      "explanation": "6.200 − 620 = 5.580 € (ZEP); 5.580 − 2 % (111,60 €) = 5.468,40 € (BEP); + 26,60 € = 5.495,00 € Bezugspreis."
+    },
+    {
+      "id": "mc-gp-13",
+      "examRef": "Sommer 2024 • GP",
+      "area": "gp",
+      "akaCode": "GP 03",
+      "type": "numeric",
+      "points": 2.75,
+      "question": "Eine Online-Kampagne verursacht 3.500,00 € Werbekosten und erzielt einen ROAS von 6,0. Wie hoch ist die Kosten-Umsatz-Relation (KUR) in % (auf 2 Nachkommastellen)?",
+      "correctNumber": 16.67,
+      "unit": "%",
+      "tolerance": 0.05,
+      "explanation": "Umsatz = 3.500 × 6 = 21.000 €. KUR = (3.500 / 21.000) × 100 = 1 / 6 × 100 = 16,67 %."
+    },
+    {
+      "id": "mc-gp-14",
+      "examRef": "Sommer 2023 • GP 4.4",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "type": "numeric",
+      "points": 3.0,
+      "question": "Von 330 bestellten Outdoor-Hosen (Bruttopreis 99,00 €, 19 % USt.) werden 45 retourniert. Der Bezugspreis je Hose beträgt 54,00 €, variable Handlungskosten liegen bei 13,00 €. Wie hoch ist der Stückdeckungsbeitrag (db) in € (auf 2 Nachkommastellen)?",
+      "correctNumber": 16.19,
+      "unit": "€",
+      "tolerance": 0.02,
+      "explanation": "Netto-VK = 99,00 / 1,19 = 83,19 €. db = 83,19 − 54,00 − 13,00 = 16,19 €."
+    },
+    {
+      "id": "mc-gp-15",
+      "examRef": "Sommer 2023 • GP",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "type": "numeric",
+      "points": 2.75,
+      "question": "Aus denselben Werten (Bezugspreis 54,00 €, variable Handlungskosten 13,00 €, Fixkostenanteil 10,00 €/Stück): Wie hoch ist die kurzfristige Preisuntergrenze je Hose in €?",
+      "correctNumber": 67.0,
+      "unit": "€",
+      "tolerance": 0.01,
+      "explanation": "Kurzfristige Preisuntergrenze = variable Stückkosten = 54,00 € + 13,00 € = 67,00 €."
+    },
+    {
+      "id": "mc-gp-16",
+      "examRef": "Winter 2024/25 • GP",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "type": "numeric",
+      "points": 2.75,
+      "question": "Der Gewinn einer Periode beträgt 48.000,00 €, das durchschnittliche Eigenkapital liegt bei 600.000,00 €. Berechnen Sie die Eigenkapitalrentabilität in %!",
+      "correctNumber": 8.0,
+      "unit": "%",
+      "tolerance": 0.05,
+      "explanation": "EK-Rentabilität = (48.000 / 600.000) × 100 = 8,0 %."
+    },
+    {
+      "id": "mc-gp-17",
+      "examRef": "GP 01 • Klassiker",
+      "area": "gp",
+      "akaCode": "GP 01",
+      "type": "single",
+      "points": 2.75,
+      "question": "Welches betriebliche IT-System verwaltet in einem E-Commerce-Unternehmen primär detaillierte Produktbeschreibungen, Attribute, Größentabellen und Mediadaten für verschiedene Vertriebskanäle?",
+      "options": [
+        "LVS (Lagerverwaltungssystem)",
+        "PIM (Product Information Management)",
+        "Buchhaltungs-Hauptbuch",
+        "Ticket-Helpdesk-System",
+        "Payment-Service-Provider (PSP)"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Das PIM-System bündelt, bereichert und verteilt Marketing- und Produktstammdaten kanalspezifisch an Shop, Marktplätze und Print."
+    },
+    {
+      "id": "mc-gp-18",
+      "examRef": "GP 01 • Scrum",
+      "area": "gp",
+      "akaCode": "GP 01",
+      "type": "single",
+      "points": 2.75,
+      "question": "Wer trägt in einem agilen Scrum-Projektteam die Verantwortung für das Product Backlog, die Priorisierung der Anforderungen nach Geschäftswert und die Definition des Produktziels?",
+      "options": [
+        "Scrum Master",
+        "Product Owner",
+        "Backend-Entwickler",
+        "UX-Tester",
+        "Datenschutzbeauftragter"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Der Product Owner maximiert den Produktwert und pflegt/priorisiert das Product Backlog; der Scrum Master coacht den Scrum-Prozess."
+    },
+    {
+      "id": "mc-gp-19",
+      "examRef": "GP 02 • Kalkulation",
+      "area": "gp",
+      "akaCode": "GP 02",
+      "type": "numeric",
+      "points": 2.75,
+      "question": "Ein Artikel hat einen Barverkaufspreis von 147,00 €. Der Kunde erhält 2 % Skonto. Berechnen Sie den Zielverkaufspreis (netto) in € (Im-Hundert-Rechnung, 2 Nachkommastellen)!",
+      "correctNumber": 150.0,
+      "unit": "€",
+      "tolerance": 0.02,
+      "explanation": "Kundenskonto wird im Hundert berechnet: ZVP = 147,00 € / (1 − 0,02) = 147,00 / 0,98 = 150,00 €."
+    },
+    {
+      "id": "mc-gp-20",
+      "examRef": "GP 02 • A/B-Testing",
+      "area": "gp",
+      "akaCode": "GP 02",
+      "type": "single",
+      "points": 2.75,
+      "question": "Worauf muss beim Aufsetzen eines aussagekräftigen A/B-Tests auf einer Produktdetailseite besonders geachtet werden?",
+      "options": [
+        "Variante A und B werden nacheinander in unterschiedlichen Monaten getestet.",
+        "In Variante B werden gleichzeitig 6 verschiedene Elemente (Preis, Farbe, Text, Bild, Layout, Versandkosten) verändert.",
+        "Besucher werden zufällig und zeitgleich auf A und B verteilt; es wird nur ein Parameter geändert und bis zur statistischen Signifikanz gemessen.",
+        "Es werden ausschließlich Mitarbeiter im internen Labor befragt.",
+        "Der Test wird sofort beendet, sobald nach 15 Besuchen Variante B vorne liegt."
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Zeitgleiche Zufallsverteilung, isolierte Änderung einer Variable (Ceteris-paribus) und Abwarten der statistischen Signifikanz sichern valide Ergebnisse."
+    },
+    {
+      "id": "mc-gp-21",
+      "examRef": "GP 03 • Marketing",
+      "area": "gp",
+      "akaCode": "GP 03",
+      "type": "single",
+      "points": 2.75,
+      "question": "Welches Attributionsmodell ordnet dem allerersten Werbekontakt der Customer Journey 40 %, dem letzten Kontakt vor dem Kauf 40 % und allen dazwischenliegenden Kontakten zusammen 20 % des Umsatzwertes zu?",
+      "options": [
+        "Last-Click-Attribution",
+        "First-Click-Attribution",
+        "Lineare Attribution",
+        "Positionsbasierte Attribution (Badewannen-Modell)",
+        "Time-Decay-Attribution (Zeitverlauf)"
+      ],
+      "correctIndices": [
+        3
+      ],
+      "explanation": "Das positionsbasierte / Badewannen-Modell gewichtet Einstieg (40 %) und Abschluss (40 %) am stärksten und verteilt 20 % auf die Assist-Kontakte."
+    },
+    {
+      "id": "mc-gp-22",
+      "examRef": "GP 03 • Kennzahlen",
+      "area": "gp",
+      "akaCode": "GP 03",
+      "type": "numeric",
+      "points": 2.75,
+      "question": "Für eine Display-Kampagne wurden 1.800,00 € investiert. Es wurden 150.000 Ad Impressions erzielt. Wie hoch ist der Tausenderkontaktpreis (CPM / TKP) in €?",
+      "correctNumber": 12.0,
+      "unit": "€",
+      "tolerance": 0.01,
+      "explanation": "CPM = (1.800,00 € / 150.000) × 1.000 = 12,00 €."
+    },
+    {
+      "id": "mc-gp-23",
+      "examRef": "GP 04 • Break-Even",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "type": "numeric",
+      "points": 2.75,
+      "question": "Ein neues Zelt verursacht 18.500,00 € Fixkosten. Nettoverkaufspreis = 195,00 €, variable Stückkosten = 115,00 €. Ab wie vielen verkauften Zelten (ganze Stück!) erreicht die Globetrader GmbH die Gewinnzone (Break-Even-Point)?",
+      "correctNumber": 232.0,
+      "unit": "Stück",
+      "tolerance": 0.0,
+      "explanation": "db = 195 − 115 = 80 €. BEP = 18.500 / 80 = 231,25 → aufgerundet auf ganze Stück: 232 Zelte!"
+    },
+    {
+      "id": "mc-gp-24",
+      "examRef": "GP 04 • RFM-Analyse",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "type": "single",
+      "points": 2.75,
+      "question": "Wofür stehen die drei Dimensionen der RFM-Kundenwertanalyse?",
+      "options": [
+        "Return, Funnel, Margin",
+        "Recency (Aktualität des letzten Kaufs), Frequency (Kaufhäufigkeit), Monetary Value (Umsatzhöhe)",
+        "Reach, Feedback, Marketingkosten",
+        "Risk, Fulfillment, Maintenance",
+        "Revenue, Forecast, Marketshare"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "RFM bewertet Kunden nach Recency (wann zuletzt?), Frequency (wie oft?) und Monetary Value (wie viel ausgegeben?)."
+    },
+    {
+      "id": "mc-gp-25",
+      "examRef": "GP 04 • Liquidität",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "type": "numeric",
+      "points": 2.75,
+      "question": "Flüssige Mittel: 35.000 €, kurzfristige Forderungen: 55.000 €, Vorräte: 110.000 €, kurzfristige Verbindlichkeiten: 75.000 €. Berechnen Sie die Liquidität 2. Grades in %!",
+      "correctNumber": 120.0,
+      "unit": "%",
+      "tolerance": 0.1,
+      "explanation": "Liq. 2. Grades = ((35.000 + 55.000) / 75.000) × 100 = 90.000 / 75.000 × 100 = 120,0 % (Vorräte bleiben außen vor!)."
+    },
+    {
+      "id": "mc-gp-26",
+      "examRef": "GP 04 • EPK-Regeln",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "type": "single",
+      "points": 2.75,
+      "question": "Welche Regel muss beim Zeichnen einer Ereignisgesteuerten Prozesskette (EPK) zwingend eingehalten werden?",
+      "options": [
+        "Nach einem Ereignis darf direkt ein XOR-Split folgen, um eine Entscheidung zu treffen.",
+        "Ereignisse und Funktionen wechseln sich grundsätzlich ab; nur nach einer Funktion (nicht nach einem Ereignis) darf ein entscheidender OR-/XOR-Split stehen.",
+        "Ein Prozess beginnt und endet immer mit einer Funktion.",
+        "Konnektoren dürfen beliebig zwei Ereignisse direkt ohne Funktion verbinden.",
+        "Funktionen werden als Sechsecke dargestellt."
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Ereignisse (Sechsecke) sind passiv und können keine Entscheidung treffen — daher darf ein verzweigender XOR-/OR-Split nie direkt nach einem Ereignis stehen."
+    },
+    {
+      "id": "mc-kk-01",
+      "examRef": "Recht-Update 2027 • Impressum",
+      "area": "kuko",
+      "akaCode": "GP 01 / Recht",
+      "type": "single",
+      "points": 3.0,
+      "question": "In welchem Gesetz ist die allgemeine Impressumspflicht (Anbieterkennzeichnung) für geschäftsmäßige deutsche Online-Shops seit Mai 2024 aktuell geregelt?",
+      "options": [
+        "§ 5 TMG (Telemediengesetz)",
+        "§ 5 DDG (Digitale-Dienste-Gesetz)",
+        "§ 25 TDDDG",
+        "§ 19 BBiG",
+        "§ 377 HGB"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Das alte TMG wurde im Mai 2024 durch das Digitale-Dienste-Gesetz (DDG) ersetzt — die Impressumspflicht steht jetzt in § 5 DDG!"
+    },
+    {
+      "id": "mc-kk-02",
+      "examRef": "Recht-Update 2027 • Cookies",
+      "area": "kuko",
+      "akaCode": "GP 03 / Recht",
+      "type": "single",
+      "points": 3.0,
+      "question": "Welches Gesetz regelt neben der DSGVO die Pflicht zur vorherigen Einwilligung beim Speichern nicht technisch notwendiger Marketing-Cookies auf dem Endgerät des Nutzers?",
+      "options": [
+        "§ 25 TDDDG (Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz)",
+        "§ 11 PAngV",
+        "§ 433 BGB",
+        "§ 622 BGB",
+        "§ 15 UrhG"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Das frühere TTDSG wurde 2024 in TDDDG umbenannt; § 25 TDDDG schützt die Endeinrichtung des Nutzers vor nicht notwendigen Cookies/Trackern."
+    },
+    {
+      "id": "mc-kk-03",
+      "examRef": "Recht-Update 2027 • OS-Plattform",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "type": "single",
+      "points": 3.0,
+      "question": "Wie ist der aktuelle Rechtsstand 2027 zur europäischen Online-Streitbeilegungsplattform (OS-Plattform / ODR-Link im Impressum)?",
+      "options": [
+        "Der Link zur OS-Plattform ist weiterhin bei Strafe einer Abmahnung zwingend anzugeben.",
+        "Die EU-OS-Plattform wurde zum 20.07.2025 endgültig eingestellt; die Pflicht zur Verlinkung ist entfallen (nur nationale Hinweise nach § 36 VSBG bleiben).",
+        "Die OS-Plattform gilt nur noch für B2B-Shops.",
+        "Die OS-Plattform ersetzt das gesetzliche Widerrufsrecht.",
+        "Die OS-Plattform wird von der IHK betrieben."
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Achtung bei Altklausuren vor 2025! Die EU-OS-Plattform wurde am 20.07.2025 abgeschaltet. Der Link muss entfernt werden; § 36 VSBG (Information über Teilnahme an Verbraucherschlichtungsstellen) gilt weiterhin."
+    },
+    {
+      "id": "mc-kk-04",
+      "examRef": "Recht-Update 2027 • PAngV",
+      "area": "kuko",
+      "akaCode": "GP 02 / Recht",
+      "type": "single",
+      "points": 3.0,
+      "question": "Die Globetrader GmbH bewirbt eine Outdoor-Jacke im Rabatt-Banner mit 'Jetzt nur 119 € statt vorher 169 €!'. Welcher Referenzpreis muss nach § 11 PAngV mindestens als Vergleichspreis angegeben werden?",
+      "options": [
+        "Der höchste Listenpreis seit Produkteinführung",
+        "Der unverbindliche Preisvorschlag eines beliebigen Wettbewerbers",
+        "Der niedrigste Gesamtpreis, den Globetrader innerhalb der letzten 30 Tage vor der Preisermäßigung verlangt hat",
+        "Der Einkaufspreis zuzüglich 19 % USt.",
+        "Der Durchschnittspreis des vergangenen Geschäftsjahres"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Nach § 11 PAngV muss bei jeder Bekanntgabe einer Preisermäßigung der niedrigste Gesamtpreis der letzten 30 Tage vor der Ermäßigung angegeben werden (Schutz vor Mondpreisen!)."
+    },
+    {
+      "id": "mc-kk-05",
+      "examRef": "Recht-Update 2027 • BFSG",
+      "area": "kuko",
+      "akaCode": "GP 01 / Recht",
+      "type": "single",
+      "points": 3.0,
+      "question": "Was schreibt das Barrierefreiheitsstärkungsgesetz (BFSG, Pflicht ab 28.06.2025) für B2C-Online-Shops wie die Globetrader GmbH (81 Mitarbeiter) vor?",
+      "options": [
+        "Kostenlosen Expressversand für alle Kunden.",
+        "Wahrnehmbare, bedienbare, verständliche und robuste digitale Angebote (z. B. Kontraste, Alt-Texte, Tastaturnavigation, Barrierefreiheitserklärung).",
+        "Pflicht zur Einrichtung einer eigenen Paketstation in jeder Filiale.",
+        "Verbot von dynamischer Preisgestaltung.",
+        "Verdoppelung der Widerrufsfrist auf 28 Tage."
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Seit 28.06.2025 müssen B2C-E-Commerce-Dienste (Ausnahme nur Kleinstunternehmen <10 Mitarbeiter & ≤2 Mio. € Umsatz/Bilanz) barrierefrei nach EN 301 549 / WCAG 2.1 AA gestaltet sein."
+    },
+    {
+      "id": "mc-kk-06",
+      "examRef": "KuKo 01 • Gewährleistung",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "type": "single",
+      "points": 3.0,
+      "question": "Ein Verbraucher reklamiert 9 Monate nach dem Kauf im Online-Shop eine defekte Zeltstange (Neuware). Wer trägt gemäß § 477 BGB grundsätzlich die Beweislast dafür, ob der Mangel bereits bei Übergabe vorlag?",
+      "options": [
+        "Der Verbraucher, da die alten 6 Monate bereits abgelaufen sind.",
+        "Der Paketdienstleister automatisch.",
+        "Die Globetrader GmbH als Verkäufer (12 Monate Beweislastumkehr beim Verbrauchsgüterkauf!).",
+        "Der Hersteller im Rahmen der gesetzlichen Garantie.",
+        "Niemand; nach 6 Monaten besteht kein Gewährleistungsanspruch mehr."
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Seit 2022 beträgt die Beweislastumkehr beim B2C-Verbrauchsgüterkauf (§ 477 BGB) 12 Monate (nicht mehr 6 Monate!). Es wird vermutet, dass der Mangel schon bei Gefahrübergang vorlag."
+    },
+    {
+      "id": "mc-kk-07",
+      "examRef": "Winter 2025/26 • KuKo 1.2",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "type": "single",
+      "points": 3.0,
+      "question": "Die Globetrader GmbH erhält von einem B2B-Lieferanten beschädigte Fahrräder. Welche Pflicht muss sie nach § 377 HGB einhalten, um ihre Mängelrechte nicht zu verlieren?",
+      "options": [
+        "14 Tage abwarten und dann widerrufen.",
+        "Ware unverzüglich untersuchen und entdeckte Mängel unverzüglich rügen (Mängelrüge).",
+        "Sofort ohne Fristsetzung vom Vertrag zurücktreten.",
+        "Die Ware einfach kommentarlos auf eigene Kosten vernichten.",
+        "Zuerst das gerichtliche Mahnverfahren einleiten."
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Beim beiderseitigen Handelskauf (§ 377 HGB) muss der Käufer unverzüglich prüfen und rügen — sonst gilt die Ware rechtlich als genehmigt!"
+    },
+    {
+      "id": "mc-kk-08",
+      "examRef": "Sommer 2021 • KuKo 1.1",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "type": "single",
+      "points": 3.0,
+      "question": "Durch einen Tippfehler im Online-Shop kostet ein Zelt 19,90 € statt 199,00 €. Ein Kunde klickt 'Zahlungspflichtig bestellen' und erhält eine automatische Bestelleingangsbestätigung per E-Mail. Besteht ein Lieferanspruch?",
+      "options": [
+        "Ja, weil die Produktdarstellung im Shop ein verbindlicher Antrag ist.",
+        "Ja, weil die automatische Bestelleingangsbestätigung als Annahme zählt.",
+        "Nein, sofern in der Eingangsbestätigung noch keine Annahme erklärt wurde — der Shop ist nur eine invitatio ad offerendum.",
+        "Ja, weil im B2C Irrtümer niemals angefochten werden dürfen.",
+        "Nein, weil Online-Käufe unter 50 € nicht bindend sind."
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Die Produktseite ist nur invitatio ad offerendum; das Bestellen des Kunden ist das Angebot; die gesetzliche Eingangsbestätigung (§ 312i BGB) ist noch keine Vertragsannahme!"
+    },
+    {
+      "id": "mc-kk-09",
+      "examRef": "Winter 2024/25 • KuKo 1.1",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "type": "single",
+      "points": 3.0,
+      "question": "Eine unbezahlte, unstreitige Warenforderung aus dem Jahr 2024 wurde am 18.08.2024 fällig und in Rechnung gestellt. Wann verjährt dieser Anspruch regelmäßig (ohne Hemmung oder Neubeginn)?",
+      "options": [
+        "Am 18.08.2026",
+        "Am 18.08.2027",
+        "Am 31.12.2026 (24:00 Uhr)",
+        "Am 31.12.2027 (24:00 Uhr)",
+        "Am 31.12.2028 (24:00 Uhr)"
+      ],
+      "correctIndices": [
+        3
+      ],
+      "explanation": "Regelmäßige Verjährungsfrist = 3 Jahre (§ 195 BGB), Beginn mit Schluss des Entstehungsjahres 31.12.2024 (§ 199 BGB) → Ablauf am 31.12.2027, 24:00 Uhr."
+    },
+    {
+      "id": "mc-kk-10",
+      "examRef": "Winter 2025/26 • KuKo 1.4",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "type": "numeric",
+      "points": 4.0,
+      "question": "Der B2B-Kunde Michael Kruse e. K. ist mit einer Rechnung über 2.500,00 € seit genau 35 Tagen in Verzug. Der Basiszinssatz beträgt 1,27 % (somit B2B-Verzugszinssatz = 10,27 %, Jahr = 365 Tage). Berechnen Sie die Verzugszinsen in € (auf 2 Nachkommastellen)!",
+      "correctNumber": 24.62,
+      "unit": "€",
+      "tolerance": 0.03,
+      "explanation": "B2B-Verzugszins (§ 288 Abs. 2 BGB) = 1,27 % + 9 Prozentpunkte = 10,27 %. Zinsen = (2.500 × 10,27 × 35) / (100 × 365) = 24,62 €."
+    },
+    {
+      "id": "mc-kk-11",
+      "examRef": "KuKo 01 • Verjährung",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "type": "single",
+      "points": 3.0,
+      "question": "Welche Maßnahme führt rechtlich zur Hemmung der Verjährung einer offenen Kundenforderung (§ 204 BGB)?",
+      "options": [
+        "Versand einer zweiten kaufmännischen Mahnung per Einschreiben",
+        "Telefonische Zahlungserinnerung mit Gesprächsnotiz",
+        "Zustellung eines gerichtlichen Mahnbescheids",
+        "Einstellung in die betriebliche Mahnliste",
+        "Abbuchungsversuch per Lastschrift"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Kaufmännische Mahnungen hemmen die Verjährung NICHT! Erst gerichtliche Schritte wie die Zustellung eines Mahnbescheids oder Klageerhebung hemmen sie."
+    },
+    {
+      "id": "mc-kk-12",
+      "examRef": "KuKo 01 • Widerruf",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "type": "single",
+      "points": 3.0,
+      "question": "Bei welchem Online-Kauf eines Verbrauchers ist das gesetzliche 14-tägige Widerrufsrecht gemäß § 312g Abs. 2 BGB ausgeschlossen?",
+      "options": [
+        "Kauf eines regulären Marken-Schlafsacks in Standardgröße",
+        "Kauf eines Zeltes aus der Sale-Kategorie (reduzierte Ware)",
+        "Kauf eines individuell nach Kundenvorgaben mit eigenem Vereinslogo bedruckten Zeltes (Sonderanfertigung)",
+        "Kauf auf Rechnung statt Vorkasse",
+        "Kauf über die Smartphone-App statt über den Desktop-Shop"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Für reduzierte/Sale-Ware gilt das Widerrufsrecht ganz normal; ausgeschlossen ist es u. a. bei eindeutig auf persönliche Bedürfnisse zugeschnittenen Sonderanfertigungen (§ 312g Abs. 2 Nr. 1 BGB)."
+    },
+    {
+      "id": "mc-kk-13",
+      "examRef": "Winter 2025/26 • KuKo 2.3",
+      "area": "kuko",
+      "akaCode": "KuKo 02",
+      "type": "numeric",
+      "points": 3.0,
+      "question": "In einer NPS-Umfrage unter 200 Kunden bewerten 110 Kunden mit 9 oder 10 (Promotoren), 50 Kunden mit 7 oder 8 (Passive) und 40 Kunden mit 0 bis 6 (Kritiker). Wie hoch ist der Net Promoter Score (NPS) in Punkten?",
+      "correctNumber": 35.0,
+      "unit": "Punkte",
+      "tolerance": 0.1,
+      "explanation": "Promotoren = 110/200 = 55 %; Kritiker = 40/200 = 20 %; Passive bleiben neutral. NPS = 55 − 20 = +35."
+    },
+    {
+      "id": "mc-kk-14",
+      "examRef": "KuKo 02 • 4-Ohren-Modell",
+      "area": "kuko",
+      "akaCode": "KuKo 02",
+      "type": "single",
+      "points": 3.0,
+      "question": "Ein Kunde schreibt im Live-Chat: 'Meine Bestellung ist nach 6 Tagen immer noch nicht da — ich brauche die Wanderschuhe morgen für meinen Urlaub!' Auf welcher Seite des 4-Ohren-Modells liegt der Schwerpunkt 'Bitte sorgen Sie heute noch für eine Lösung / Expressversand'?",
+      "options": [
+        "Sachinhalt",
+        "Selbstkundgabe",
+        "Beziehungshinweis",
+        "Appell",
+        "Metakommunikation"
+      ],
+      "correctIndices": [
+        3
+      ],
+      "explanation": "Der Appell beschreibt die Handlungsaufforderung an den Empfänger ('Handeln Sie sofort!')."
+    },
+    {
+      "id": "mc-kk-15",
+      "examRef": "KuKo 02 • Watzlawick",
+      "area": "kuko",
+      "akaCode": "KuKo 02",
+      "type": "single",
+      "points": 3.0,
+      "question": "Welche Konsequenz ergibt sich aus Paul Watzlawicks 1. Axiom ('Man kann nicht nicht kommunizieren') für den E-Mail-Kundenservice?",
+      "options": [
+        "E-Mails sollten immer möglichst kurz ohne Anrede sein.",
+        "Auch eine verzögerte oder ausbleibende Antwort sendet an den Kunden eine (negative) Botschaft von Desinteresse.",
+        "Nur mündliche Telefonate gelten als Kommunikation.",
+        "Beziehungsebene ist im B2B unwichtig.",
+        "Ironie wird in Text-Chats immer korrekt verstanden."
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Selbst Nicht-Reagieren oder eine unpersönliche Fehlermeldung kommuniziert Desinteresse — daher sind schnelle Eingangsbestätigungen & klare Infos wichtig."
+    },
+    {
+      "id": "mc-kk-16",
+      "examRef": "Winter 2025/26 • KuKo 2.2",
+      "area": "kuko",
+      "akaCode": "KuKo 02",
+      "type": "single",
+      "points": 3.0,
+      "question": "Welche Maßnahme zählt zur proaktiven Pull-Servicekommunikation (Initiative geht vom Kunden aus)?",
+      "options": [
+        "Automatische Push-Benachrichtigung zu einem Software-Update",
+        "Pflegehinweis-E-Mail 7 Tage nach Kauf von Wanderschuhen",
+        "SEO-optimierte FAQ- und Hilfeartikel / Video-Tutorials im Helpcenter",
+        "Telefonischer Rückruf nach Abbruch",
+        "SMS-Lieferankündigung durch den Paketdienst"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Bei der Pull-Servicekommunikation sucht der Kunde aktiv nach Hilfe und findet gut auffindbare FAQ-/Blog-/Video-Anleitungen."
+    },
+    {
+      "id": "mc-kk-17",
+      "examRef": "Winter 2023/24 • KuKo 2.2",
+      "area": "kuko",
+      "akaCode": "KuKo 02",
+      "type": "numeric",
+      "points": 3.0,
+      "question": "Zu Quartalsbeginn nutzen 1.347 Neukunden die Shopping-App, zu Quartalsende 1.103 (244 Abgänge; Ø Bestand = (1.347 + 1.103)/2 = 1.225). Berechnen Sie die Churn-Rate (Abwanderungsrate) in % (1 Nachkommastelle)!",
+      "correctNumber": 19.9,
+      "unit": "%",
+      "tolerance": 0.1,
+      "explanation": "Churn-Rate = 244 / 1.225 × 100 = 19,92 % ≈ 19,9 %."
+    },
+    {
+      "id": "mc-kk-18",
+      "examRef": "Sommer 2025 • KuKo 2",
+      "area": "kuko",
+      "akaCode": "KuKo 02",
+      "type": "numeric",
+      "points": 3.0,
+      "question": "Die 4 A-Kunden erzielen folgende Jahresumsätze: 68.750 € + 57.800 € + 42.500 € + 39.606,50 € = 208.656,50 € bei einem Gesamtkundenumsatz von 321.010,00 €. Wie viel % des Gesamtumsatzes entfallen auf diese 4 A-Kunden (auf 2 Nachkommastellen)?",
+      "correctNumber": 65.0,
+      "unit": "%",
+      "tolerance": 0.05,
+      "explanation": "(208.656,50 / 321.010,00) × 100 = 65,00 %."
+    },
+    {
+      "id": "mc-ws-01",
+      "examRef": "Sommer 2026 • WiSo 1",
+      "area": "wiso",
+      "akaCode": "WiSo 0101",
+      "type": "single",
+      "points": 3.33,
+      "question": "Im Organigramm der Globetrader GmbH hängen unter der Geschäftsführung direkt drei Abteilungen (Sales, Kommunikation, Organisation/IT), während 'Nachhaltigkeitsmanagement' und 'Hausjurist' seitlich ohne Weisungsrecht an die Geschäftsführung angedockt sind. Welches Leitungssystem liegt vor?",
+      "options": [
+        "Einliniensystem",
+        "Matrixorganisation",
+        "Tensororganisation",
+        "Stabliniensystem",
+        "Projektorganisation"
+      ],
+      "correctIndices": [
+        3
+      ],
+      "explanation": "Einliniensystem plus beratende Stabstellen an der Leitung = Stabliniensystem."
+    },
+    {
+      "id": "mc-ws-02",
+      "examRef": "Sommer 2026 • WiSo 2",
+      "area": "wiso",
+      "akaCode": "WiSo 0101",
+      "type": "multi",
+      "points": 3.33,
+      "question": "Im gleichen Stabliniensystem sind Herr Thiel (Nachhaltigkeitsmanagement, Stabstelle), Herr Brandl (Hausjurist, Stabstelle), Herr Diaz (Geschäftsführung), Frau Rühl (Abteilung Kommunikation) und Herr Sharma (Organisation/IT) tätig. Welche 2 Aussagen sind zulässig?",
+      "options": [
+        "Herr Thiel kann Frau Rühl anweisen, Ergebnisse umzusetzen.",
+        "Frau Wheaton kann Frau Rühl vorschreiben, wie sie mit Kunden kommuniziert.",
+        "Herr Diaz (GF) kann Frau Rühl vorschreiben, in welchen Ländern priorisiert verkauft wird.",
+        "Herr Brandl kann Herrn Sharma verbindliche Software-Vorgaben anweisen.",
+        "Herr Thiel kann Frau Wenger (GF) zu Nachhaltigkeitskonsequenzen beraten.",
+        "Frau Rühl kann Herrn Brandl direkt anweisen, Eintrittsbarrieren zu prüfen."
+      ],
+      "correctIndices": [
+        2,
+        4
+      ],
+      "explanation": "Geschäftsführer Diaz (Instanz) ist Abteilungsleiterin Rühl gegenüber weisungsbefugt; Stabstelle Thiel darf die Geschäftsführung beraten, aber keine Abteilungen anweisen!"
+    },
+    {
+      "id": "mc-ws-03",
+      "examRef": "Sommer 2026 • WiSo 3",
+      "area": "wiso",
+      "akaCode": "WiSo 0101",
+      "type": "single",
+      "points": 3.33,
+      "question": "Welche Erläuterung zu Arbeitsanweisungen innerhalb des betrieblichen Organisationsprozesses trifft zu?",
+      "options": [
+        "Arbeitsanweisungen gelten ausschließlich für Stabstellen.",
+        "Arbeitsanweisungen kommen nur im Ausbildungsvertrag vor.",
+        "Arbeitsanweisungen werden von der Berufsgenossenschaft erlassen.",
+        "Arbeitsanweisungen sind ein Instrument der Ablauforganisation zur Sicherstellung reibungsloser Arbeitsprozesse.",
+        "Arbeitsanweisungen sind ein reines Instrument der Aufbauorganisation zur Abteilungsgliederung."
+      ],
+      "correctIndices": [
+        3
+      ],
+      "explanation": "Arbeitsanweisungen regeln das 'Wie' und 'In welcher Reihenfolge' von Vorgängen → Ablauforganisation."
+    },
+    {
+      "id": "mc-ws-04",
+      "examRef": "Sommer 2026 • WiSo 4",
+      "area": "wiso",
+      "akaCode": "WiSo 0101",
+      "type": "single",
+      "points": 3.33,
+      "question": "Welche Aussage trifft auf die Rechtsform der GmbH zu?",
+      "options": [
+        "In der GmbH werden Rahmenbedingungen durch einen Gesellschaftsvertrag (Satzung) geregelt.",
+        "Alle Gesellschafter haften stets unbeschränkt mit ihrem Privatvermögen.",
+        "Geschäftsführer müssen quartalsweise die Bilanz veröffentlichen.",
+        "Alle Gesellschafter haben unabhängig vom Geschäftsanteil immer die gleichen Stimmrechte.",
+        "Der Gewinn wird gesetzlich zwingend immer nach Köpfen gleich verteilt."
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Grundlage der GmbH ist der notariell beurkundete Gesellschaftsvertrag. Die Haftung ist auf das Gesellschaftsvermögen beschränkt."
+    },
+    {
+      "id": "mc-ws-05",
+      "examRef": "Sommer 2026 • WiSo 5",
+      "area": "wiso",
+      "akaCode": "WiSo 0101",
+      "type": "single",
+      "points": 3.33,
+      "question": "Welche Nachhaltigkeitsmaßnahme führt am ehesten zu einem Zielkonflikt zwischen Ökologie und Ökonomie (hohe Mehrkosten ohne direkten Kostenvorteil)?",
+      "options": [
+        "Bei kostenlosem Versand für alle Produkte ausschließlich hochpreisige, biologisch abbaubare Spezialverpackungen verwenden.",
+        "Hinweise zur Mülltrennung an den Abfallbehältern anbringen.",
+        "Büroprozesse digitalisieren, um Papier einzusparen.",
+        "Bewegungsmelder in den Gängen zur Stromersparnis installieren.",
+        "Wiederauffüllbare Druckerpatronen verwenden."
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Stromsparen, weniger Papier und Refill-Patronen sparen zugleich Geld (Zielkomplementarität); hochpreisige Spezialverpackung bei kostenlosem Versand senkt direkt die Marge (Zielkonflikt)."
+    },
+    {
+      "id": "mc-ws-06",
+      "examRef": "Sommer 2026 • WiSo 6",
+      "area": "wiso",
+      "akaCode": "WiSo 0101",
+      "type": "single",
+      "points": 3.33,
+      "question": "Welcher Sachverhalt trifft auf staatliche Subventionen zu?",
+      "options": [
+        "Subventionen fließen von Unternehmen an den Staat.",
+        "Subventionen sind private Geldleistungen zwischen Haushalten.",
+        "Subventionen können sowohl direkte Geldzahlungen (Zuschüsse) als auch indirekte Vorteile (z. B. Steuerermäßigungen) an Unternehmen umfassen.",
+        "Subventionen werden ausschließlich als verzinsliche Bankkredite vergeben.",
+        "Subventionen verbieten grundsätzlich jede Gewinnerzielungsabsicht."
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Subventionen sind staatliche Finanzhilfen oder Steuervergünstigungen an Unternehmen ohne unmittelbare marktliche Gegenleistung."
+    },
+    {
+      "id": "mc-ws-07",
+      "examRef": "Sommer 2026 • WiSo 8",
+      "area": "wiso",
+      "akaCode": "WiSo 0102",
+      "type": "single",
+      "points": 3.33,
+      "question": "Bei einem Preis von 500,00 € liegt die Angebotsmenge deutlich über der Nachfragemenge. Wie ist diese Marktsituation zu interpretieren?",
+      "options": [
+        "Käufermarkt durch Nachfrageüberhang",
+        "Verkäufermarkt durch Angebotsüberhang",
+        "Käufermarkt durch Angebotsüberhang",
+        "Verkäufermarkt durch Nachfrageüberhang",
+        "Marktgleichgewicht"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Ist das Angebot größer als die Nachfrage (= Angebotsüberhang), sitzen die Käufer am längeren Hebel → Käufermarkt!"
+    },
+    {
+      "id": "mc-ws-08",
+      "examRef": "Sommer 2026 • WiSo 9",
+      "area": "wiso",
+      "akaCode": "WiSo 0102",
+      "type": "single",
+      "points": 3.33,
+      "question": "Für smarte Campingstühle gibt es neben Globetrader nur 4 weitere Anbieter, aber sehr viele interessierte Kunden. Welche Marktform liegt vor?",
+      "options": [
+        "Angebotsmonopol",
+        "Angebotsoligopol",
+        "Angebotspolypol",
+        "Nachfragemonopol",
+        "Nachfrageoligopol"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Wenige Anbieter (5) stehen vielen Nachfragern gegenüber → Angebotsoligopol."
+    },
+    {
+      "id": "mc-ws-09",
+      "examRef": "Sommer 2026 • WiSo 10",
+      "area": "wiso",
+      "akaCode": "WiSo 0102",
+      "type": "single",
+      "points": 3.33,
+      "question": "Welche betriebliche Maßnahme ist bei einer Rezession (Nachfragerückgang bei hochpreisigen Artikeln) sinnvoll?",
+      "options": [
+        "Leiharbeitsverträge sofort in unbefristete Vollzeitverträge umwandeln.",
+        "Lagerhalle für deutlich höhere Lagerbestände erweitern.",
+        "Alle Verkaufspreise pauschal erhöhen.",
+        "Zusätzliches Vertriebspersonal wegen erwarteter Boom-Nachfrage einstellen.",
+        "Verwaltungs- und Prozesskosten senken, um Preissenkungen / Aktionen zu ermöglichen."
+      ],
+      "correctIndices": [
+        4
+      ],
+      "explanation": "In der Rezession sinkt die Kaufbereitschaft — Kostensenkung und flexible Preisgestaltung sichern den Absatz."
+    },
+    {
+      "id": "mc-ws-10",
+      "examRef": "Sommer 2026 • WiSo 11",
+      "area": "wiso",
+      "akaCode": "WiSo 0103",
+      "type": "single",
+      "points": 3.33,
+      "question": "Ausbildungsvertrag Martin Reims: Vertragsende laut Vertrag 31.01.2028; schriftliche AP2 am 24.11.2027; mündliche Prüfung & Bekanntgabe des Bestehens durch den Prüfungsausschuss am 20.01.2028; Berufsschulfeier am 31.01.2028. Wann endet das Ausbildungsverhältnis gemäß § 21 Abs. 2 BBiG?",
+      "options": [
+        "24.11.2027",
+        "31.12.2027",
+        "20.01.2028",
+        "31.01.2028",
+        "01.02.2028"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Besteht der Azubi die Abschlussprüfung, endet das Berufsausbildungsverhältnis mit Bekanntgabe des Ergebnisses durch den Prüfungsausschuss (20.01.2028)!"
+    },
+    {
+      "id": "mc-ws-11",
+      "examRef": "Sommer 2026 • WiSo 12",
+      "area": "wiso",
+      "akaCode": "WiSo 0103",
+      "type": "single",
+      "points": 3.33,
+      "question": "Martin Reims beginnt seine Ausbildung am 01.08.2026. Wann endet seine Probezeit bei Vereinbarung der gesetzlich höchstzulässigen Probezeit (§ 20 BBiG)?",
+      "options": [
+        "31.08.2026",
+        "31.10.2026",
+        "30.11.2026",
+        "31.12.2026",
+        "31.01.2027"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Die gesetzliche Probezeit beträgt mind. 1 Monat und höchstens 4 Monate (§ 20 BBiG). Vom 01.08.2026 + 4 Monate = Ablauf 30.11.2026."
+    },
+    {
+      "id": "mc-ws-12",
+      "examRef": "Sommer 2026 • WiSo 13",
+      "area": "wiso",
+      "akaCode": "WiSo 0103",
+      "type": "single",
+      "points": 3.33,
+      "question": "Nach 3 Wochen (noch in der Probezeit) will Herr Reims seine Ausbildung beenden, um ein Handwerk zu erlernen. Wie ist die Kündigung rechtlich möglich?",
+      "options": [
+        "Nur mit 2-wöchiger Frist.",
+        "Nur mit schriftlicher Zustimmung des Ausbilders.",
+        "Jederzeit schriftlich ohne Einhalten einer Kündigungsfrist und ohne Angabe von Gründen.",
+        "Nur bei Vorlage eines unterschriebenen neuen Ausbildungsvertrags.",
+        "Auch nach Probezeit jederzeit ohne Gründe mit 6 Wochen Frist."
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Während der Probezeit kann das Ausbildungsverhältnis von beiden Seiten jederzeit ohne Einhaltung einer Frist schriftlich gekündigt werden (§ 22 Abs. 1 BBiG)."
+    },
+    {
+      "id": "mc-ws-13",
+      "examRef": "Sommer 2026 • WiSo 14",
+      "area": "wiso",
+      "akaCode": "WiSo 0103",
+      "type": "single",
+      "points": 3.33,
+      "question": "Was ist gemäß § 11 BBiG zwingend Bestandteil des Berufsausbildungsvertrages (bzw. dessen Anlage)?",
+      "options": [
+        "Der Rahmenlehrplan der Berufsschule",
+        "Der Stoffplan des Klassenlehrers",
+        "Der gemeinsame Stundenplan der Berufsschule",
+        "Die sachliche und zeitliche Gliederung der Ausbildung (betrieblicher Ausbildungsplan)",
+        "Die genaue Lage der gesetzlichen Mittagspausen"
+      ],
+      "correctIndices": [
+        3
+      ],
+      "explanation": "Dem Ausbildungsvertrag ist der betriebliche Ausbildungsplan (sachliche und zeitliche Gliederung) beizufügen."
+    },
+    {
+      "id": "mc-ws-14",
+      "examRef": "Sommer 2026 • WiSo 15",
+      "area": "wiso",
+      "akaCode": "WiSo 0103",
+      "type": "single",
+      "points": 3.33,
+      "question": "Welche Aussage zum Ausbildungsverhältnis verstößt gegen gesetzliche Vorschriften?",
+      "options": [
+        "Der Auszubildende hat das Recht, seinen Erholungsurlaub frei auch während der Berufsschulzeit zu nehmen.",
+        "Bei Beendigung ist ein schriftliches Zeugnis auszustellen.",
+        "Während der Probezeit ist eine fristlose Kündigung ohne Grund möglich.",
+        "Bei >6 Stunden Arbeitszeit stehen Jugendlichen mindestens 60 Minuten Ruhepause zu.",
+        "Bei Weiterbeschäftigung im Anschluss ohne ausdrückliche Abrede entsteht ein unbefristetes Arbeitsverhältnis."
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Urlaub soll in der berufsschulfreien Zeit (Schulferien) gewährt werden; Berufsschulpflicht geht vor!"
+    },
+    {
+      "id": "mc-ws-15",
+      "examRef": "Sommer 2026 • WiSo 16",
+      "area": "wiso",
+      "akaCode": "WiSo 0103",
+      "type": "single",
+      "points": 3.33,
+      "question": "Welche Stelle entscheidet laut BBiG über die vorzeitige Zulassung eines Auszubildenden zur Abschlussprüfung?",
+      "options": [
+        "Die Schulleitung der Berufsschule",
+        "Die zuständige Stelle (Industrie- und Handelskammer — IHK)",
+        "Der Klassenlehrer",
+        "Die Geschäftsführung des Betriebs",
+        "Der betriebliche Ausbilder"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Über die Zulassung zur Abschlussprüfung entscheidet die zuständige Stelle (IHK) nach Anhörung von Betrieb und Berufsschule (§ 45 BBiG)."
+    },
+    {
+      "id": "mc-ws-16",
+      "examRef": "Sommer 2026 • WiSo 17–18",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "type": "single",
+      "points": 3.33,
+      "question": "Wann darf ein minderjähriger Jugendlicher (unter 18) nach dem JArbSchG eine Beschäftigung im Betrieb aufnehmen?",
+      "options": [
+        "Nach einer mündlichen Bestätigung des Jugendamt-Beraters.",
+        "Erst wenn dem Arbeitgeber eine ärztliche Bescheinigung über die Erstuntersuchung vorliegt, die nicht älter als 14 Monate ist.",
+        "Nach einem betriebsinternen Sport- und Fitnesstest.",
+        "Ohne Untersuchung, falls eine Einverständniserklärung der Eltern vorliegt.",
+        "Das JArbSchG gilt auch für 20-jährige Azubis ohne Untersuchung."
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Nach § 32 JArbSchG ist vor Beschäftigungsbeginn eine ärztliche Erstuntersuchungs-Bescheinigung (max. 14 Monate alt) vorzulegen."
+    },
+    {
+      "id": "mc-ws-17",
+      "examRef": "Sommer 2026 • WiSo 21",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "type": "single",
+      "points": 3.33,
+      "question": "Welche der folgenden Aufgaben gehört laut § 70 BetrVG ausdrücklich zu den Aufgaben der Jugend- und Auszubildendenvertretung (JAV)?",
+      "options": [
+        "Direkte Mitbestimmung bei Einstellungen in der Produktion ohne Betriebsrat.",
+        "Alleinige Anhörung bei ordentlichen Kündigungen von Vertriebsmitarbeitern.",
+        "Beantragung von Maßnahmen (z. B. Zusatzunterricht Deutsch für ausländische Azubis) beim Betriebsrat.",
+        "Entscheidung über die Wiederholung einer nicht bestandenen IHK-Prüfung.",
+        "Monatliche direkte Berichterstattung an den Aufsichtsrat."
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Die JAV beantragt Maßnahmen zugunsten von Jugendlichen/Azubis stets beim Betriebsrat (§ 70 Abs. 1 Nr. 1 und Nr. 4 BetrVG)."
+    },
+    {
+      "id": "mc-ws-18",
+      "examRef": "Sommer 2026 • WiSo 23",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "type": "single",
+      "points": 3.33,
+      "question": "Die Globetrader GmbH ist Mitglied im Arbeitgeberverband (tarifgebunden). Welche Mitarbeiter haben rechtlich zwingend unmittelbaren Anspruch auf tarifvertragliche Leistungen?",
+      "options": [
+        "Automatisch alle Mitarbeiter unabhängig von der Gewerkschaftszugehörigkeit.",
+        "Nur Vollzeitbeschäftigte.",
+        "Unmittelbar zwingend nur diejenigen Beschäftigten, die Mitglied in der tarifschließenden Gewerkschaft sind (beiderseitige Tarifbindung, sofern keine Allgemeinverbindlichkeit oder Bezugnahmeklausel vorliegt).",
+        "Alle Mitarbeiter erst nach 2 Jahren Betriebszugehörigkeit.",
+        "Nur Azubis und Führungskräfte."
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Unmittelbare und zwingende Tarifwirkung (§ 3, § 4 TVG) gilt nur bei Tarifbindung auf beiden Seiten (AG im Verband + AN in Gewerkschaft) oder bei Allgemeinverbindlichkeit."
+    },
+    {
+      "id": "mc-ws-19",
+      "examRef": "Sommer 2026 • WiSo 24",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "type": "single",
+      "points": 3.33,
+      "question": "Welcher Sachverhalt zum unbefristeten Arbeitskampf / Streik in Deutschland trifft zu?",
+      "options": [
+        "Der DGB kann ohne Urabstimmung jederzeit unbefristete Streiks ausrufen.",
+        "Jeder Streik muss vom Arbeitsministerium genehmigt werden.",
+        "Unbefristete Streiks sind während der Friedenspflicht laufender Tarifverträge zulässig.",
+        "Auf einen unbefristeten Streik ist eine Aussperrung grundsätzlich verboten.",
+        "Auf einen unbefristeten Streik der Gewerkschaft können die Arbeitgeber mit einer Aussperrung reagieren."
+      ],
+      "correctIndices": [
+        4
+      ],
+      "explanation": "Arbeitskampfmittel der Gewerkschaft ist der Streik (nach Scheitern, Schlichtung & Urabstimmung ~75 %); Arbeitskampfmittel der Arbeitgeber ist die Aussperrung."
+    },
+    {
+      "id": "mc-ws-20",
+      "examRef": "Sommer 2026 • WiSo 25",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "type": "single",
+      "points": 3.33,
+      "question": "Welche Aussage zum Tarifrecht in Deutschland ist korrekt?",
+      "options": [
+        "Tarifverträge werden zwischen Arbeitgeberverbänden und dem Staat geschlossen.",
+        "Lohn- und Gehaltstarifverträge regeln die Urlaubsdauer und Kündigungsfristen.",
+        "Manteltarifverträge regeln allgemeine längerfristige Arbeitsbedingungen wie z. B. Wochenarbeitszeit und Urlaub.",
+        "Tarifverträge müssen gesetzlich genau 3 Jahre laufen.",
+        "Die Bundesregierung legt in Tarifverhandlungen die Mindestlöhne fest."
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Tarifautonomie: Gewerkschaften & Arbeitgeberverbände verhandeln frei. Manteltarifverträge regeln Rahmenbedingungen (Arbeitszeit, Urlaub), Entgelttarifverträge die Gehälter."
+    },
+    {
+      "id": "mc-ws-21",
+      "examRef": "Sommer 2026 • WiSo 27",
+      "area": "wiso",
+      "akaCode": "WiSo 0105",
+      "type": "single",
+      "points": 3.33,
+      "question": "Aufgrund welches Gesetzes muss in Betrieben ab einer bestimmten Größe eine Fachkraft für Arbeitssicherheit bestellt werden?",
+      "options": [
+        "Bildschirmarbeitsverordnung",
+        "Arbeitssicherheitsgesetz (ASiG)",
+        "Betriebsverfassungsgesetz",
+        "Gewerbeordnung",
+        "Sozialgesetzbuch I"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Das Gesetz über Betriebsärzte, Sicherheitsingenieure und andere Fachkräfte für Arbeitssicherheit (ASiG) verpflichtet zur Bestellung von Betriebsärzten und Fachkräften für Arbeitssicherheit."
+    },
+    {
+      "id": "mc-ws-22",
+      "examRef": "Sommer 2026 • WiSo 28",
+      "area": "wiso",
+      "akaCode": "Integrativ",
+      "type": "single",
+      "points": 3.33,
+      "question": "Die Globetrader GmbH bringt B2C-Versandverpackungen in Umlauf. Was bezweckt das Verpackungsgesetz (VerpackG)?",
+      "options": [
+        "Die Verantwortung für Entsorgung liegt ausschließlich beim Endkunden ohne Händlerpflichten.",
+        "Es schreibt eine Erhöhung des Einweganteils bei Getränken vor.",
+        "Es verpflichtet zum alleinigen Aufdruck des Grünen Punktes.",
+        "Es zwingt Händler ausschließlich zu Kunststoffen.",
+        "Es bezweckt, Auswirkungen von Verpackungsabfällen auf die Umwelt zu vermeiden oder zu verringern (inkl. LUCID-Registrierung & Systembeteiligung)."
+      ],
+      "correctIndices": [
+        4
+      ],
+      "explanation": "Das VerpackG fördert Abfallvermeidung, Mehrweg und Recyclingquoten; Online-Händler müssen Versandverpackungen bei LUCID und einem Dualen System lizenzieren."
+    },
+    {
+      "id": "mc-ws-23",
+      "examRef": "Sommer 2026 • WiSo 29",
+      "area": "wiso",
+      "akaCode": "Integrativ",
+      "type": "single",
+      "points": 3.33,
+      "question": "Welche Retouren-Strategie erhöht sowohl die Ressourceneffizienz als auch die Konformität mit dem Kreislaufwirtschaftsgesetz?",
+      "options": [
+        "Vollautomatische thermische Verwertung (Verbrennung) aller Retouren.",
+        "Priorisierung schneller Aufbereitung und Wiedereingliederung verkaufsfähiger Retouren in den Verkaufszyklus.",
+        "Künstliche Verzögerung von Rückerstattungen zur Cashflow-Optimierung.",
+        "Pauschale Vernichtung aller leicht beschädigten Artikel.",
+        "Ungeprüfter Weiterverkauf als Neuware."
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Abfallhierarchie des KrWG: Vermeidung & Vorbereitung zur Wiederverwendung stehen klar vor thermischer Verwertung oder Beseitigung!"
+    },
+    {
+      "id": "mc-ws-24",
+      "examRef": "Sommer 2026 • WiSo 30",
+      "area": "wiso",
+      "akaCode": "Integrativ",
+      "type": "multi",
+      "points": 3.33,
+      "question": "Welche 2 der folgenden 6 Begriffe sind KEINE ökologischen Produkt-Siegel oder Umweltlabel?",
+      "options": [
+        "Bio-Siegel",
+        "EU Ecolabel",
+        "Blauer Engel",
+        "ISO 14000 (Normenfamilie für betriebliches Umweltmanagement)",
+        "FSC-Siegel",
+        "Ökologischer Fußabdruck (Messgröße / Indikator)"
+      ],
+      "correctIndices": [
+        3,
+        5
+      ],
+      "explanation": "ISO 14000 ist eine Normenreihe für Umweltmanagementsysteme (kein Produkt-Ökolabel) und der Ökologische Fußabdruck ist ein Nachhaltigkeitsindikator."
+    },
+    {
+      "id": "mc-ws-25",
+      "examRef": "Winter 2025/26 • WiSo 2",
+      "area": "wiso",
+      "akaCode": "WiSo 0102",
+      "type": "single",
+      "points": 3.33,
+      "question": "Die Globetrader GmbH möchte sich an einem Unternehmen des sekundären Wirtschaftssektors beteiligen. Welches Unternehmen gehört zum sekundären Sektor?",
+      "options": [
+        "Textil-Weberei Max Wilde KG",
+        "International-Cotton-Import Rader KG",
+        "Spediteur Fix GmbH",
+        "Forstwirtschaft Fritz Maier GbR",
+        "Lagerhalter Kross OHG"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Sekundärer Sektor = verarbeitendes Gewerbe / Industrie / Handwerk (Textil-Weberei). Forstwirtschaft = primär; Import, Spediteur, Lagerhalter = tertiär."
+    },
+    {
+      "id": "mc-ws-26",
+      "examRef": "Winter 2025/26 • WiSo 4",
+      "area": "wiso",
+      "akaCode": "WiSo 0101",
+      "type": "single",
+      "points": 3.33,
+      "question": "Bei der Fehmarn Watersports GmbH (Stammkapital 35.000 € voll eingezahlt; Gesellschafter Adam 15.000 €, Blaß 8.000 €, Cuhl 12.000 €) kommt es zum Zahlungsausfall. Was trifft zu?",
+      "options": [
+        "Gläubiger können auf das Privatvermögen von Paul Adam bis 15.000 € zugreifen.",
+        "Die beiden Geschäftsführerinnen haften persönlich gesamtschuldnerisch.",
+        "Alle drei Gesellschafter haften selbstschuldnerisch privat.",
+        "Die Gesellschafter haften unmittelbar bis 35.000 € Privatvermögen.",
+        "Bei voller Einlageleistung haben Gläubiger keinen Zugriff auf das Privatvermögen der Gesellschafter."
+      ],
+      "correctIndices": [
+        4
+      ],
+      "explanation": "Bei der GmbH haftet grundsätzlich nur das Gesellschaftsvermögen (§ 13 Abs. 2 GmbHG); kein Privatvermögens-Durchgriff bei voll erbrachter Stammeinlage."
+    },
+    {
+      "id": "mc-ws-27",
+      "examRef": "Winter 2025/26 • WiSo 5",
+      "area": "wiso",
+      "akaCode": "WiSo 0101",
+      "type": "single",
+      "points": 3.33,
+      "question": "Fehmarn Watersports GmbH: Friederike Blaß und Nadine Drumm sind Geschäftsführerinnen mit Einzelvertretungsbefugnis; Ralph Kuhn hat Einzelprokura; Adam und Cuhl sind nur Gesellschafter. Was stimmt?",
+      "options": [
+        "Adam und Cuhl haben Gesamtvertretungsbefugnis.",
+        "Geschäftsführerin Nadine Drumm kann Verträge allein rechtswirksam für die GmbH abschließen.",
+        "Die Geschäftsführerinnen können nur zusammen mit dem Prokuristen handeln.",
+        "Nadine Drumm hat exakt die gleichen Befugnisse wie Prokurist Ralph Kuhn.",
+        "Alle Gesellschafter haben automatisch Einzelvertretungsbefugnis."
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Einzelvertretungsbefugnis einer Geschäftsführerin bedeutet, sie darf die GmbH allein vertreten (Prokura darf z. B. keine Grundstücke veräußern oder Bilanzen unterzeichnen)."
+    },
+    {
+      "id": "mc-ws-28",
+      "examRef": "Winter 2025/26 • WiSo 8",
+      "area": "wiso",
+      "akaCode": "WiSo 0102",
+      "type": "numeric",
+      "points": 3.33,
+      "question": "Markt für Regenhosen: Bei 130 € Angebot 5.000 / Nachfrage 6.800; bei 135 € Angebot 6.000 / Nachfrage 6.000; bei 140 € Angebot 7.000 / Nachfrage 5.200; bei 145 € Angebot 8.000 / Nachfrage 4.400. Wie hoch ist der maximal erzielbare Marktumsatz bei 145,00 € in €?",
+      "correctNumber": 638000.0,
+      "unit": "€",
+      "tolerance": 1.0,
+      "explanation": "Bei 145 € wollen Kunden nur 4.400 Stück kaufen (kleinere Marktseite bestimmt den Absatz!). Umsatz = 4.400 × 145,00 € = 638.000,00 €."
+    },
+    {
+      "id": "mc-ws-29",
+      "examRef": "Winter 2025/26 • WiSo 10",
+      "area": "wiso",
+      "akaCode": "WiSo 0102",
+      "type": "single",
+      "points": 3.33,
+      "question": "Welcher wirtschaftliche Indikator gilt als klassischer Frühindikator für einen bevorstehenden Konjunkturaufschwung?",
+      "options": [
+        "Rückläufige Steuereinnahmen",
+        "Konstante Unternehmensgründungen",
+        "Steigende Auftragseingänge in der Industrie",
+        "Zunehmende Unternehmensinsolvenzen",
+        "Steigende Arbeitslosenzahlen"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Auftragseingänge, Geschäftsklimaindex und Baugenehmigungen sind Frühindikatoren; Arbeitslosigkeit und Insolvenzen sind Spätindikatoren."
+    },
+    {
+      "id": "mc-ws-30",
+      "examRef": "Winter 2025/26 • WiSo 11",
+      "area": "wiso",
+      "akaCode": "WiSo 0103",
+      "type": "single",
+      "points": 3.33,
+      "question": "Welche gesetzliche Voraussetzung muss laut BBiG zwingend erfüllt sein, damit die Globetrader GmbH ausbilden darf?",
+      "options": [
+        "Mindestens 5 Vollzeitmitarbeiter",
+        "Persönliche und fachliche Eignung (Ausbildereignung / AEVO) des Ausbildenden bzw. bestellten Ausbilders",
+        "Rechtsform GmbH oder AG",
+        "Pflichtmitgliedschaft in einem Arbeitgeberverband",
+        "Mindestjahresumsatz von 500.000 €"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Nach §§ 27–30 BBiG müssen sowohl die Ausbildungsstätte geeignet sein als auch persönlich und fachlich geeignete Ausbilder (AEVO) bestellt werden."
+    },
+    {
+      "id": "mc-ws-31",
+      "examRef": "Sommer 2025 • WiSo 11",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "type": "numeric",
+      "points": 3.33,
+      "question": "Sofia Carelli feierte am 23.01.2025 ihren 16. Geburtstag (war am 01.01.2025 also noch 15!) und beginnt am 01.09.2025 ihre Ausbildung. Wie viele Werktage gesetzlichen Mindesturlaub erhält sie nach § 19 JArbSchG anteilig für die 4 Monate im Jahr 2025?",
+      "correctNumber": 10.0,
+      "unit": "Werktage",
+      "tolerance": 0.0,
+      "explanation": "Zu Beginn des Kalenderjahres 2025 noch nicht 16 Jahre alt → 30 Werktage Jahresurlaub. Für 4 Monate (Sept–Dez): 30 × (4/12) = 10 Werktage!"
+    },
+    {
+      "id": "mc-ws-32",
+      "examRef": "WiSo 0104 • Kündigung",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "type": "single",
+      "points": 3.33,
+      "question": "Die Globetrader GmbH kündigt einer Mitarbeiterin nach 9 Jahren Betriebszugehörigkeit ordentlich schriftlich mit Zustimmung des Betriebsrats. Welche gesetzliche Kündigungsfrist nach § 622 Abs. 2 BGB muss die Arbeitgeberin einhalten?",
+      "options": [
+        "4 Wochen zum 15. oder Monatsende",
+        "2 Monate zum Ende eines Kalendermonats",
+        "3 Monate zum Ende eines Kalendermonats",
+        "4 Monate zum Ende eines Kalendermonats",
+        "6 Monate zum Quartalsende"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Ab 8 Jahren Betriebszugehörigkeit gilt nach § 622 Abs. 2 Nr. 3 BGB eine Frist von 3 Monaten zum Ende eines Kalendermonats (ab 10 Jahren: 4 Monate)."
+    },
+    {
+      "id": "mc-ws-33",
+      "examRef": "WiSo 0104 • KSchG",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "type": "single",
+      "points": 3.33,
+      "question": "Innerhalb welcher Frist muss ein Arbeitnehmer nach Zugang einer schriftlichen Kündigung Kündigungsschutzklage beim Arbeitsgericht erheben (§ 4 KSchG)?",
+      "options": [
+        "Innerhalb von 3 Tagen",
+        "Innerhalb von 2 Wochen",
+        "Innerhalb von 3 Wochen",
+        "Innerhalb von 4 Wochen",
+        "Innerhalb von 3 Monaten"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Nach § 4 KSchG muss die Klage binnen 3 Wochen nach Zugang der schriftlichen Kündigung erhoben werden — sonst wird die Kündigung wirksam."
+    },
+    {
+      "id": "mc-ws-34",
+      "examRef": "WiSo 0105 • Unfallversicherung",
+      "area": "wiso",
+      "akaCode": "WiSo 0105",
+      "type": "single",
+      "points": 3.33,
+      "question": "Wer trägt in Deutschland die Beiträge zur gesetzlichen Unfallversicherung (Berufsgenossenschaft)?",
+      "options": [
+        "50 % Arbeitgeber, 50 % Arbeitnehmer",
+        "Der Arbeitnehmer allein",
+        "Der Arbeitgeber allein (100 %)",
+        "Die Krankenkasse aus Steuermitteln",
+        "Die Bundesagentur für Arbeit"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Die Beiträge zur Berufsgenossenschaft (gesetzliche Unfallversicherung) zahlt ausschließlich der Arbeitgeber (100 %)."
+    }
+  ],
+  "openCases": [
+    {
+      "id": "case-s26-gp1",
+      "examRef": "Sommer 2026 • GP Aufg. 1",
+      "area": "gp",
+      "akaCode": "GP 01",
+      "points": 18,
+      "recommendedMinutes": 22,
+      "title": "Re-Commerce ('preloved goods') & Outlet-Conversion-Funnel",
+      "situation": "Die Globetrader GmbH überlegt, eine eigene Re-Commerce-Kategorie ('preloved goods') für gebrauchte Outdoor-Artikel aufzubauen, und vergleicht zudem den Funnel von globetrader.de (Product Views 82 %, Warenkorb 43 %, Checkout-Abschluss 28 %) mit outlet.globetrader.de (Product Views 45 %, Warenkorb 17 %, Checkout-Abschluss 73 %).",
+      "subtasks": [
+        {
+          "code": "1.1",
+          "prompt": "Erläutern Sie anhand von 2 Aspekten, warum sich ein Re-Commerce-Angebot für die Globetrader GmbH lohnen könnte!",
+          "points": 4,
+          "modelAnswer": [
+            "Durch Ankauf und Verkauf gebrauchter Qualitätsware steigt die Kundenbindung.",
+            "Günstigere Gebrauchtpreise erschließen neue preissensible Zielgruppen.",
+            "Re-Commerce zahlt glaubwürdig auf die UN-Nachhaltigkeitsziele im Unternehmensleitbild ein."
+          ],
+          "rubricChecklist": [
+            "Wirtschaftlicher Vorteil (Kundenbindung / neue Zielgruppe) genannt",
+            "Nachhaltigkeits-/Image-Effekt passend zur Globetrader GmbH erklärt"
+          ],
+          "examTip": "Immer klar und ausformuliert auf das Unternehmensleitbild von Globetrader Bezug nehmen!"
+        },
+        {
+          "code": "1.4",
+          "prompt": "Nennen Sie 2 Aspekte, wie sich der Verkauf gebrauchter Ware operativ vom Verkauf neuer Ware unterscheidet!",
+          "points": 4,
+          "modelAnswer": [
+            "Jeder angekaufte/retournierte Artikel muss einzeln auf Echtheit, Zustand und Funktionsfähigkeit geprüft werden.",
+            "Die Preisbildung erfolgt erst individuell nach Warenprüfung (nicht über feste Lieferantenlisten).",
+            "Jedes Einzelstück muss ggf. individuell fotografiert und mit Zustandsbeschreibung im Shop eingestellt werden."
+          ],
+          "rubricChecklist": [
+            "Individuelle Zustands-/Funktionsprüfung erwähnt",
+            "Einzel-Preisbildung oder Einzel-Contentpflege (Foto/Text) benannt"
+          ],
+          "examTip": "Operative Unterschiede hängen an Unikat-Charakter: Prüfen, Bewerten, Einzeln Anlegen!"
+        },
+        {
+          "code": "1.6",
+          "prompt": "Retourenanalyse: Bekleidung hat 32.000 Retouren (98 % Neuware, 2 % = 640 Stück für Re-Commerce); Ausrüstung und Elektronik haben deutlich weniger Einheiten. Warum eignet sich Bekleidung besonders?",
+          "points": 3,
+          "modelAnswer": [
+            "Bekleidung liefert mit 640 Einheiten genügend Auswahl und Sortimentstiefe für eine akzeptierte Kategorie.",
+            "Retouren, die noch als Neuware verkaufbar sind, gehen nicht ins Re-Commerce; bei Ausrüstung/Elektronik wäre das Re-Commerce-Angebot schlicht zu klein."
+          ],
+          "rubricChecklist": [
+            "Ausreichende Auswahl (640 Stück) bei Bekleidung begründet",
+            "Abgrenzung zu Neuware-fähigen Retouren und zu kleinem Volumen der anderen Gruppen"
+          ],
+          "examTip": "Konkrete Zahlen aus der Aufgabentabelle im Antwortsatz nennen!"
+        },
+        {
+          "code": "1.7.2",
+          "prompt": "Beschreiben Sie 2 wesentliche Funnel-Unterschiede zwischen globetrader.de und outlet.globetrader.de!",
+          "points": 4,
+          "modelAnswer": [
+            "Im Outlet gibt es deutlich weniger Product Views (45 % vs. 82 %) und weniger Warenkörbe (17 % vs. 43 %).",
+            "Dafür ist im Outlet die Abschlussrate im letzten Schritt (Checkout -> Kauf) mit 73 % vs. 28 % viel höher (gezielte Schnäppchenkäufer)."
+          ],
+          "rubricChecklist": [
+            "Niedrigere Einstiegs-/Warenkorbquoten im Outlet verglichen",
+            "Deutlich höhere Checkout-Abschlussquote (73 % vs. 28 %) herausgestellt"
+          ],
+          "examTip": "Prozentzahlen aus beiden Funnels explizit gegenüberstellen!"
+        }
+      ]
+    },
+    {
+      "id": "case-s26-gp2",
+      "examRef": "Sommer 2026 • GP Aufg. 2",
+      "area": "gp",
+      "akaCode": "GP 02",
+      "points": 16,
+      "recommendedMinutes": 20,
+      "title": "SWOT-Strategien & Marktanalyse für Vermietung von Expeditionszubehör",
+      "situation": "Die Globetrader GmbH prüft den Einstieg in die Vermietung von Expeditionszubehör (Zelte, Kocher, GPS) über eine eigene Plattform und will Chancen, Risiken, Stärken und Schwächen sowie Marktpotenzial, Marktvolumen und Marktanteil bewerten.",
+      "subtasks": [
+        {
+          "code": "2.1",
+          "prompt": "Erklären Sie die SWOT-Analyse und nennen Sie je 1 konkretes internes und externes Beispiel für die Vermietung bei Globetrader!",
+          "points": 4,
+          "modelAnswer": [
+            "SWOT verknüpft interne Stärken (Strengths) & Schwächen (Weaknesses) mit externen Chancen (Opportunities) & Risiken (Threats).",
+            "Intern z. B. Stärke: etablierte Outdoor-Marke/Expertise; Schwäche: fehlende Vermiet-IT/Logistikerfahrung.",
+            "Extern z. B. Chance: wachsende Nachfrage nach nachhaltigen Mietmodellen; Risiko: Konkurrenz etablierter Vermietplattformen / Beschädigungsrisiko."
+          ],
+          "rubricChecklist": [
+            "Alle 4 englischen/deutschen Begriffe korrekt definiert",
+            "Intern vs. Extern sauber auf das Vermiet-Beispiel bezogen"
+          ],
+          "examTip": "Stärken/Schwächen liegen immer IM Unternehmen, Chancen/Risiken IM MARKT!"
+        },
+        {
+          "code": "2.2",
+          "prompt": "Leiten Sie 2 konkrete Strategien aus der SWOT-Matrix für das Vermietgeschäft ab!",
+          "points": 4,
+          "modelAnswer": [
+            "SO-Strategie: Die starke eigene Marke und bestehende Kundenbasis offensiv nutzen, um das nachhaltige Mietangebot im Shop zu bewerben.",
+            "WO-Strategie: Wegen fehlender eigener Miet-Software zunächst mit etablierten Vermiet-Plattformen kooperieren oder das Team gezielt schulen.",
+            "WT-Strategie: Umfassendes Kautions- und Versicherungskonzept gegen Schäden sowie flexible Saisonpreise aufbauen."
+          ],
+          "rubricChecklist": [
+            "Logische Kombination (z. B. SO, WO, ST oder WT) erkennbar",
+            "Direkter Praxisbezug auf Expeditionsvermietung"
+          ],
+          "examTip": "Schreibe ruhig das Kürzel (z. B. 'SO-Strategie:') direkt davor — der Korrektor liebt klare Struktur!"
+        },
+        {
+          "code": "2.3",
+          "prompt": "Definieren Sie die Begriffe Marktpotenzial, Marktvolumen und Marktanteil!",
+          "points": 5,
+          "modelAnswer": [
+            "Marktpotenzial: Die maximal mögliche Aufnahmefähigkeit eines Marktes für ein Produkt/eine Dienstleistung.",
+            "Marktvolumen: Der aktuell tatsächlich realisierte Gesamtumsatz/-absatz aller Anbieter am Markt.",
+            "Marktanteil: Der prozentuale Anteil des eigenen Unternehmens am gesamten Marktvolumen."
+          ],
+          "rubricChecklist": [
+            "Marktpotenzial (Obergrenze) sauber abgegrenzt",
+            "Marktvolumen (realisiert gesamt) und Marktanteil (eigener Anteil) korrekt definiert"
+          ],
+          "examTip": "Es gilt immer: Marktpotenzial ≥ Marktvolumen ≥ eigener Umsatz!"
+        },
+        {
+          "code": "2.4",
+          "prompt": "Erläutern Sie eine Methode der Marktforschung, um das Marktpotenzial für Miet-Equipment zu ermitteln!",
+          "points": 3,
+          "modelAnswer": [
+            "Zielgruppen-/Bedarfsanalyse per Online-Kundenbefragung: Kunden nach Mietbereitschaft, gewünschter Mietdauer und akzeptierten Preisen befragen; oder Sekundärforschung durch Auswertung von Branchenstudien (bevh/Statista) und Wettbewerbsbeobachtung."
+          ],
+          "rubricChecklist": [
+            "Konkrete Analyseart (z. B. Bedarfs-/Wettbewerbsanalyse) benannt",
+            "Umsetzung (Befragung, Sekundärdaten, Testmarkt) erklärt"
+          ],
+          "examTip": "Primärforschung (eigene Befragung) vs. Sekundärforschung (vorhandene Studien) als Bonus-Stichwort einbauen!"
+        }
+      ]
+    },
+    {
+      "id": "case-s26-gp3",
+      "examRef": "Sommer 2026 • GP Aufg. 3",
+      "area": "gp",
+      "akaCode": "GP 03",
+      "points": 15,
+      "recommendedMinutes": 18,
+      "title": "Newsletter-Segmentierung, Vertrauen bei Gebrauchtware & Bounce Rate",
+      "situation": "Die Kategorie 'preloved goods' soll an Bestandskunden per Newsletter (5.000 Versand, 4.500 zugestellt, 1.200 geöffnet, 180 Klicks) beworben werden. Kunden äußern jedoch Sorgen hinsichtlich Langlebigkeit und Zuverlässigkeit.",
+      "subtasks": [
+        {
+          "code": "3.1",
+          "prompt": "Erläutern Sie 2 Maßnahmen, wie Globetrader Vorbehalten zu Langlebigkeit/Zuverlässigkeit bei 'preloved goods' entgegenwirkt!",
+          "points": 6,
+          "modelAnswer": [
+            "Freiwillige Zusatzgarantie (über gesetzl. 12 Monate Gebrauchtgewährleistung hinaus) für kostenlose Reparatur/Austausch.",
+            "Dokumentierte Aufbereitung inkl. Austausch aller Verschleißteile (Qualitätssiegel 'Geprüft von Globetrader').",
+            "Einbindung verifizierter Kundenbewertungen und detaillierter Zustandsgrade/Originalfotos."
+          ],
+          "rubricChecklist": [
+            "Garantie-/Qualitätsversprechen mit Begründung",
+            "Aufbereitung / Transparenz / Bewertungen genannt"
+          ],
+          "examTip": "Wichtig: Bei Gebrauchtwaren kann Gewährleistung auf 1 Jahr verkürzt werden — eine freiwillige Garantie baut genau dieses Misstrauen ab!"
+        },
+        {
+          "code": "3.2",
+          "prompt": "Nennen Sie 3 CRM-Kriterien zur Auswahl besonders kaufbereiter Newsletter-Abonnenten!",
+          "points": 6,
+          "modelAnswer": [
+            "Bisheriges Kaufverhalten / Umsatzhöhe: Kunden mit hochpreisigen Käufen schätzen preisreduzierte Marken-Qualität.",
+            "Kaufhäufigkeit (Stammkunden): hohes Grundvertrauen in Globetrader.",
+            "Wunschliste / Gespeicherte Artikel / Klickhistorie in der passenden Sortimentskategorie."
+          ],
+          "rubricChecklist": [
+            "Drei unterschiedliche CRM-/Verhaltenskriterien genannt",
+            "Bezug zur Wahrscheinlichkeit des Re-Commerce-Kaufs erklärt"
+          ],
+          "examTip": "Denke an RFM: Recency, Frequency, Monetary + Interessenkategorie!"
+        },
+        {
+          "code": "3.4",
+          "prompt": "Erklären Sie Bounce Rate im E-Mail-Kontext und unterscheiden Sie Hard Bounce vs. Soft Bounce!",
+          "points": 3,
+          "modelAnswer": [
+            "Bounce Rate = Anteil nicht zustellbarer E-Mails an allen versendeten E-Mails (hier: 500 von 5.000 = 10 %).",
+            "Hard Bounce: Dauerhafte Unzustellbarkeit (z. B. ungültige/gelöschte E-Mail-Adresse, Domain existiert nicht → sofort bereinigen!).",
+            "Soft Bounce: Vorübergehende Unzustellbarkeit (z. B. Postfach voll, Server temporär nicht erreichbar → erneuter Zustellversuch sinnvoll)."
+          ],
+          "rubricChecklist": [
+            "Bounce Rate korrekt erklärt (hier 10 %)",
+            "Hard (dauerhaft) vs. Soft (temporär) sauber getrennt"
+          ],
+          "examTip": "Hard Bounces nach DSGVO/List-Hygiene sofort aus dem Verteiler entfernen!"
+        }
+      ]
+    },
+    {
+      "id": "case-w25-gp1",
+      "examRef": "Winter 2025/26 • GP Aufg. 1",
+      "area": "gp",
+      "akaCode": "GP 01 / GP 03",
+      "points": 17,
+      "recommendedMinutes": 20,
+      "title": "Messenger-Vertriebskanal (WhatsApp/TikTok), Micro-Conversions & SMART-Ziele",
+      "situation": "Die Globetrader GmbH analysiert eine Studie zur Nutzung von WhatsApp und TikTok über Generationen (Gen Z: 92 % WhatsApp / >50 % TikTok; Gen Y: 91 % WhatsApp / halb so viel TikTok; Gen X: 88 % WhatsApp / 10 % TikTok; Babyboomer: 50 % WhatsApp / kaum TikTok) und will den neuen Messenger-Vertriebskanal mit SMART-Zielen und Micro-Conversions aufsetzen.",
+      "subtasks": [
+        {
+          "code": "1.1",
+          "prompt": "Leiten Sie 3 Erkenntnisse aus den Altersgruppen-Daten für die Kanalwahl ab!",
+          "points": 6,
+          "modelAnswer": [
+            "Gen Z nutzt WhatsApp fast flächendeckend (92 %) und zu über 50 % TikTok — ideal für Social-Commerce.",
+            "Gen X nutzt WhatsApp noch zu 88 %, ist auf TikTok aber nur noch zu 10 % aktiv.",
+            "Ältere Zielgruppen (Babyboomer/Nachkriegsgeneration) erreicht man über TikTok kaum, über WhatsApp hingegen noch gut zur Hälfte bis zwei Dritteln."
+          ],
+          "rubricChecklist": [
+            "Drei datengestützte Vergleiche über verschiedene Alterskohorten"
+          ],
+          "examTip": "Konkrete Generationen (Z, Y, X, Babyboomer) vergleichen!"
+        },
+        {
+          "code": "1.4",
+          "prompt": "Definieren Sie 3 aufeinanderfolgende Micro-Conversions in einem Messenger-Conversion-Funnel bis zum Kauf!",
+          "points": 3,
+          "modelAnswer": [
+            "1. Kunde startet Beratung im Messenger und klickt auf vorgeschlagenes Produkt.",
+            "2. Kunde legt empfohlenes Produkt in gewünschter Größe/Farbe in den Warenkorb.",
+            "3. Kunde startet den Shop-Checkout (Macro-Conversion = Kaufabschluss)."
+          ],
+          "rubricChecklist": [
+            "Logische Schritt-für-Schritt-Abfolge von Chat-Klick bis Checkout"
+          ],
+          "examTip": "Micro-Conversions sind messbare Zwischenschritte VOR der Macro-Conversion!"
+        },
+        {
+          "code": "1.6",
+          "prompt": "Nennen Sie die 5 Buchstaben der SMART-Formel und formulieren Sie ein konkretes SMARTes Umsatzziel für den Messenger-Kanal!",
+          "points": 5,
+          "modelAnswer": [
+            "S = Spezifisch, M = Messbar, A = Attraktiv/Akzeptiert, R = Realistisch, T = Terminiert.",
+            "Beispielziel: 'Die Kundenberater im Messenger-Kanal erzielen im ersten Halbjahr 2026 bis zum 30.06.2026 eine Umsatzsteigerung von mindestens 10 % gegenüber dem Vorjahreszeitraum.'"
+          ],
+          "rubricChecklist": [
+            "Alle 5 SMART-Kriterien benannt",
+            "Ausformuliertes Ziel mit konkreter %/€-Zahl und festem Enddatum"
+          ],
+          "examTip": "Ohne Datum und Messgröße fehlt T und M — niemals vergessen!"
+        }
+      ]
+    },
+    {
+      "id": "case-w25-gp2",
+      "examRef": "Winter 2025/26 • GP Aufg. 2",
+      "area": "gp",
+      "akaCode": "GP 02",
+      "points": 15,
+      "recommendedMinutes": 18,
+      "title": "Marktforschung E-Mountainbikes, Test-Hypothese & Bezugskalkulation",
+      "situation": "Die Globetrader GmbH möchte die Vermietung von E-Mountainbikes in Filialen testen und E-Bikes beschaffen (Listeneinkaufspreis 6.200 €, 10 % Rabatt, 2 % Skonto, 26,60 € Bezugskosten).",
+      "subtasks": [
+        {
+          "code": "2.1",
+          "prompt": "Formulieren Sie 4 konkrete Frage-Themen für eine Kundenbefragung zur E-Bike-Vermietung!",
+          "points": 6,
+          "modelAnswer": [
+            "Gewünschte Mietdauer (Tages-, Wochenend-, Wochenmiete)",
+            "Einsatzzweck (Tour, Trail, Urlaub)",
+            "Benötigtes Zubehör (Helm, Schloss, Kindersitz, Träger)",
+            "Angemessener Mietpreis pro Tag (Zahlungsbereitschaft)"
+          ],
+          "rubricChecklist": [
+            "Vier unterschiedliche, praxisnahe Befragungsdimensionen"
+          ],
+          "examTip": "Keine Ja/Nein-Fragen vorschlagen, wenn offene Informationsbedarfe gefragt sind!"
+        },
+        {
+          "code": "2.2",
+          "prompt": "Formulieren Sie eine prüfbare Test-Hypothese für die Testphase in ausgewählten Filialen!",
+          "points": 2,
+          "modelAnswer": [
+            "'Das Mietangebot für E-Mountainbikes in den Filialen bedient eine so hohe Nachfrage, dass innerhalb der Testphase eine gewinnbringende Auslastung (Deckungsbeitrag > Fixkosten) erreicht wird.'"
+          ],
+          "rubricChecklist": [
+            "Überprüfbare Wenn-Dann- oder Wirkungsannahme formuliert"
+          ],
+          "examTip": "Eine gute Hypothese muss am Testende eindeutig mit wahr/falsch belegbar sein!"
+        },
+        {
+          "code": "2.3",
+          "prompt": "Wie verändert das neue E-Bike-Mietangebot Sortimentsbreite und -tiefe? Begründen Sie kurz!",
+          "points": 2,
+          "modelAnswer": [
+            "Die Sortimentsbreite im Dienstleistungs-/Mietbereich nimmt zu, da eine neue Unterkategorie (E-Bike-Vermietung) hinzukommt (bzw. -tiefe wächst bei mehreren Rahmengrößen/Modellen)."
+          ],
+          "rubricChecklist": [
+            "Richtige Zuordnung zu Sortimentsbreite (neue Kategorie) vs. -tiefe (Varianten)"
+          ],
+          "examTip": "Breite = Anzahl Warengruppen/Kategorien; Tiefe = Auswahl innerhalb einer Gruppe!"
+        },
+        {
+          "code": "2.4",
+          "prompt": "Erstellen Sie die vollständige Bezugskalkulation bis zum Bezugspreis (LEP 6.200 €, Rabatt 10 %, Skonto 2 %, Bezugskosten 26,60 €)!",
+          "points": 5,
+          "modelAnswer": [
+            "Listeneinkaufspreis: 6.200,00 €",
+            "− 10 % Lieferantenrabatt: 620,00 €",
+            "= Zieleinkaufspreis: 5.580,00 €",
+            "− 2 % Lieferantenskonto: 111,60 €",
+            "= Bareinkaufspreis: 5.468,40 €",
+            "+ Bezugskosten: 26,60 €",
+            "= Bezugspreis: 5.495,00 €"
+          ],
+          "rubricChecklist": [
+            "Alle 4 Zwischenschritte inkl. exakter Bezeichnungen und korrekter Eurobeträge"
+          ],
+          "examTip": "Jede Zeile sauber beschriften — oft gibt es Punkte pro Zeile!"
+        }
+      ]
+    },
+    {
+      "id": "case-s25-gp",
+      "examRef": "Sommer 2025 • GP Aufg. 1 & 2",
+      "area": "gp",
+      "akaCode": "GP 01 / GP 02",
+      "points": 16,
+      "recommendedMinutes": 18,
+      "title": "Spezialmarktplätze, Nutzwertanalyse & Renner-Penner-Portfolio",
+      "situation": "Nach Erfolgen auf einem Generalisten-Marktplatz prüft Globetrader kleinere Mode-/Sport-Marktplätze per Nutzwertanalyse und wertet bestehende Artikel in den Kategorien Renner, Gewinner, Schläfer und Penner aus.",
+      "subtasks": [
+        {
+          "code": "1",
+          "prompt": "Skizzieren Sie die 5 Schritte einer Nutzwertanalyse bei der Auswahl eines neuen Online-Marktplatzes!",
+          "points": 5,
+          "modelAnswer": [
+            "1. Entscheidungskriterien festlegen (z. B. Gebühren, Zielgruppenfit, API-Schnittstelle, Markenimage).",
+            "2. Kriterien nach Bedeutung gewichten (Summe = 100 %).",
+            "3. Marktplätze je Kriterium auf einheitlicher Punkteskala bewerten (z. B. 1–10).",
+            "4. Teilnutzwerte berechnen (Gewicht × Punktzahl) und je Marktplatz aufsummieren.",
+            "5. Marktplatz mit höchstem Gesamtnutzwert auswählen (inkl. Plausibilitätsprüfung)."
+          ],
+          "rubricChecklist": [
+            "Kriterienwahl, Gewichtung, Bewertung, Multiplikation/Addition, Entscheidung"
+          ],
+          "examTip": "Vorteil der Nutzwertanalyse: macht qualitative Kriterien neben den reinen Kosten vergleichbar!"
+        },
+        {
+          "code": "2",
+          "prompt": "Unterscheiden Sie 'Renner' und 'Penner' in der Sortimentsanalyse und nennen Sie je 2 geeignete Maßnahmen für Penner-Artikel!",
+          "points": 6,
+          "modelAnswer": [
+            "Renner = hoher Umsatz/Absatz und schneller Lagerumschlag; Penner = geringer Umsatz/Deckungsbeitrag bei hohem gebundenen Bestand.",
+            "Maßnahmen für Penner: (1) Abverkauf über Rabattaktionen/Outlet oder Produkt-Bundles (Cross-Selling), (2) Prüfung von Verbundeffekten — falls ohne Verbundeffekt: Produktelimination & Bestand abbauen."
+          ],
+          "rubricChecklist": [
+            "Definition Renner vs. Penner anhand Umsatz & Umschlag/Bestand",
+            "2 konkrete Handlungsmaßnahmen inkl. Abverkauf/Verbundprüfung/Elimination"
+          ],
+          "examTip": "Vor Produktelimination immer Verbundeffekte (Zubehör/Lockartikel) prüfen!"
+        }
+      ]
+    },
+    {
+      "id": "case-w24-gp",
+      "examRef": "Winter 2024/25 • GP Aufg. 4",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "points": 14,
+      "recommendedMinutes": 16,
+      "title": "Deckungsbeitragsrechnung & Preissenkungs-Spielraum (Outdoor-Uhr Typ B)",
+      "situation": "Eine Produktgruppe erzielt einen Gesamtbetriebsgewinn von 15.600,00 € (nach Abzug von 21.000,00 € Unternehmensfixkosten). Die Geschäftsführung akzeptiert kurzfristig eine Senkung des Betriebsgewinns auf 5.000,00 €, um den Preis von 400 Stück der Outdoor-Uhr Typ B (aktuell netto 120,00 €) zu senken.",
+      "subtasks": [
+        {
+          "code": "4.1",
+          "prompt": "Wie viel Gesamtdeckungsbeitrag (DB) erwirtschaftet das Sortiment vor der Preissenkung?",
+          "points": 3,
+          "modelAnswer": [
+            "DB = Betriebsgewinn + Unternehmensfixkosten = 15.600,00 € + 21.000,00 € = 36.600,00 €."
+          ],
+          "rubricChecklist": [
+            "Zusammenhang DB = Gewinn + Fixkosten korrekt angewendet"
+          ],
+          "examTip": "Wenn Gewinn und Fixkosten gegeben sind, ist der Gesamt-DB sofort deren Summe!"
+        },
+        {
+          "code": "4.2",
+          "prompt": "Um wie viel € darf der Verkaufspreis der Outdoor-Uhr Typ B (400 Stück) bei gleichbleibender Absatzmenge und gleichen Kosten sinken, wenn noch 5.000,00 € Betriebsgewinn bleiben sollen? Wie lautet der neue Verkaufspreis?",
+          "points": 6,
+          "modelAnswer": [
+            "Maximaler Gewinn-/Erlösrückgang = 15.600,00 € − 5.000,00 € = 10.600,00 €.",
+            "Preissenkung je Stück = 10.600,00 € / 400 Stück = 26,50 €.",
+            "Neuer Netto-Verkaufspreis = 120,00 € − 26,50 € = 93,50 €."
+          ],
+          "rubricChecklist": [
+            "ΔGewinn = 10.600 € berechnet",
+            "Pro-Stück-Senkung 26,50 € und neuer Preis 93,50 € korrekt"
+          ],
+          "examTip": "Bei konstanten variablen Kosten und fixer Absatzmenge schlägt jede Preisänderung 1:1 auf DB und Gewinn durch!"
+        }
+      ]
+    },
+    {
+      "id": "case-s24-gp",
+      "examRef": "Sommer 2024 • GP Aufg. 1 & 3",
+      "area": "gp",
+      "akaCode": "GP 01 / GP 03",
+      "points": 14,
+      "recommendedMinutes": 16,
+      "title": "ROPO Customer Journey (Wanderschuh 'Daniel') & ROAS-Bewertung",
+      "situation": "Die Globetrader GmbH will den stationären und digitalen Handel beim Kauf eines Wanderschuhs ('Daniel') nach dem ROPO-Prinzip verzahnen und zwei Marketingkampagnen anhand des ROAS bewerten.",
+      "subtasks": [
+        {
+          "code": "1",
+          "prompt": "Stellen Sie eine durchgängige ROPO Customer Journey vom ersten digitalen Touchpoint bis zur Empfehlung in Social Media in 5 Schritten dar!",
+          "points": 8,
+          "modelAnswer": [
+            "1. Inspiration/Suche online (z. B. Google-Suche oder Social-Media-Beitrag zu Wanderschuhen).",
+            "2. Information auf der Produktdetailseite (Material, Größenberatung, Bewertungen, Filialverfügbarkeit prüfen).",
+            "3. Online-Reservierung ('Click & Reserve') in der Kölner Filiale.",
+            "4. Kauf vor Ort in der Filiale nach Anprobe & persönlicher Fachberatung (Purchase Offline).",
+            "5. After-Sales-E-Mail mit Bitte um Bewertung und Post/Empfehlung in den sozialen Medien."
+          ],
+          "rubricChecklist": [
+            "ROPO = Research Online, Purchase Offline sauber umgesetzt",
+            "Verzahnung durch Filialverfügbarkeit/Reservierung und Abschluss in Social Media"
+          ],
+          "examTip": "Bei ROPO findet die Recherche online statt, der Kauf aber stationär in der Filiale — nicht mit Show-Rooming (umgekehrt) verwechseln!"
+        },
+        {
+          "code": "2",
+          "prompt": "Was sagt ein ROAS von 6,0 aus und warum reicht er allein noch nicht für das endgültige Gewinnurteil?",
+          "points": 6,
+          "modelAnswer": [
+            "Ein ROAS von 6,0 bedeutet: Jeder in Werbung investierte Euro erzeugt 6,00 € Umsatz (entspricht einer KUR von 16,67 %).",
+            "Der ROAS betrachtet aber nur den Umsatz — ohne Wareneinsatz, Retourenquote, Versand- und Fixkosten zu berücksichtigen. Bei geringer Handelsspanne (z. B. 15 %) wäre selbst ROAS 6,0 ein Verlustgeschäft!"
+          ],
+          "rubricChecklist": [
+            "Korrekte Interpretation (6 € Umsatz je 1 € Ad Spend)",
+            "Kritik: Umsatz ≠ Deckungsbeitrag/Gewinn, Retouren & Marge fehlen"
+          ],
+          "examTip": "Immer ROAS mit der eigenen Deckungsbeitragsmarge vergleichen!"
+        }
+      ]
+    },
+    {
+      "id": "case-w23-gp",
+      "examRef": "Winter 2023/24 • GP Aufg. 1 & 2",
+      "area": "gp",
+      "akaCode": "GP 01 / GP 03",
+      "points": 14,
+      "recommendedMinutes": 16,
+      "title": "Landingpage-Diagnose per Micro-Conversions (0,8 % CR)",
+      "situation": "Eine neue Landingpage für Camping-Tourismus weist nur eine Gesamt-Conversion-Rate von 0,8 % auf. Analytics zeigt jedoch: 80 % klicken von der Landingpage weiter auf die Produktkategorie, aber 75 % brechen erst beim Übergang zur Produktdetailseite / zum Warenkorb ab.",
+      "subtasks": [
+        {
+          "code": "1",
+          "prompt": "Warum reicht der Blick auf die Gesamt-CR von 0,8 % nicht aus, und wo liegt das eigentliche Problem?",
+          "points": 6,
+          "modelAnswer": [
+            "Die Gesamt-CR zeigt nur das Endergebnis (Kauf), nicht aber, an welcher Stelle Nutzer abspringen.",
+            "Da 80 % von der Landingpage weiterklicken, erfüllt die Landingpage ihren Zweck gut; das Problem liegt erst nachgelagert auf den Kategorie-/Produktseiten (z. B. fehlende Filter, Preise zu hoch, schlechte Bilder oder fehlende Lagerverfügbarkeit)."
+          ],
+          "rubricChecklist": [
+            "Unterscheidung Gesamt-CR vs. Micro-Conversion-Stufen",
+            "Korrekte Lokalisierung hinter der Landingpage (80 % Weiterklick!)"
+          ],
+          "examTip": "Solche Trichter-Aufgaben verlangen genau die Stelle zu benennen, an der der stärkste Drop-off passiert!"
+        },
+        {
+          "code": "2",
+          "prompt": "Nennen Sie 3 konkrete UX-Maßnahmen zur Optimierung der Kategorie- und Produktseiten!",
+          "points": 6,
+          "modelAnswer": [
+            "1. Klare Filter- und Sortierfunktionen (Preis, Verfügbarkeit, Saison, Marke).",
+            "2. Hochauflösende Produktfotos, eindeutige Lieferzeiten und transparente Gesamtpreise.",
+            "3. Vertrauenselemente (Kundenbewertungen, Gütesiegel) und prominenter 'In den Warenkorb'-Button oberhalb der Falz."
+          ],
+          "rubricChecklist": [
+            "Drei konkrete, auf UX/Usability bezogene Maßnahmen auf Kategorie-/Produktseite"
+          ],
+          "examTip": "Beziehe Maßnahmen explizit auf die diagnostizierte Absprungstufe!"
+        }
+      ]
+    },
+    {
+      "id": "case-s23-gp",
+      "examRef": "Sommer 2023 • GP Aufg. 4",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "points": 15,
+      "recommendedMinutes": 18,
+      "title": "Netto-Umsatz, Retourenabzug, Deckungsbeitrag & Preisuntergrenze (Outdoor-Hosen)",
+      "situation": "Die Globetrader GmbH verkauft 330 Outdoor-Hosen zu je 99,00 € brutto (19 % USt.). 45 Hosen werden retourniert. Der Bezugspreis je Hose beträgt 54,00 €, variable Handlungskosten liegen bei 13,00 €, der Gesamt-Nettoumsatz der Sparte Outdoorbekleidung liegt bei 68.626,89 €.",
+      "subtasks": [
+        {
+          "code": "4.1",
+          "prompt": "Berechnen Sie den Netto-Umsatz der Outdoor-Hosen nach Retouren sowie deren prozentualen Anteil an der Sparte Outdoorbekleidung!",
+          "points": 6,
+          "modelAnswer": [
+            "Behaltene Menge = 330 − 45 = 285 Hosen.",
+            "Nettoverkaufspreis je Hose = 99,00 € / 1,19 = 83,19 € (exakt 83,193277 €).",
+            "Netto-Umsatz Hosen = 285 × 83,193277 € = 23.710,08 € (bei gerundetem Stückpreis: 23.709,15 €).",
+            "Anteil an Sparte = (23.710,08 / 68.626,89) × 100 = 34,55 %."
+          ],
+          "rubricChecklist": [
+            "45 Retouren abgezogen (= 285 Stk.)",
+            "19 % USt. herausgerechnet (/ 1,19)",
+            "Umsatzanteil ~34,55 % korrekt ermittelt"
+          ],
+          "examTip": "Im IHK-Lösungshinweis werden beide Rundungswege (mit exaktem vs. auf 83,19 € gerundetem Einzelpreis) anerkannt!"
+        },
+        {
+          "code": "4.2",
+          "prompt": "Ermitteln Sie den Stückdeckungsbeitrag, den Gesamtdeckungsbeitrag der 285 Hosen sowie die kurzfristige Preisuntergrenze!",
+          "points": 6,
+          "modelAnswer": [
+            "Stückdeckungsbeitrag db = 83,19 € − 54,00 € − 13,00 € = 16,19 €.",
+            "Gesamt-DB = 285 × 16,19 € = 4.614,15 €.",
+            "Kurzfristige Preisuntergrenze = Bezugspreis + var. Handlungskosten = 54,00 € + 13,00 € = 67,00 €."
+          ],
+          "rubricChecklist": [
+            "db = 16,19 €",
+            "DB = 4.614,15 €",
+            "Kurzfristige PUG = 67,00 €"
+          ],
+          "examTip": "Kurzfristige PUG = variable Kosten je Stück; darunter entsteht mit jedem verkauften Stück zusätzlicher Verlust!"
+        }
+      ]
+    },
+    {
+      "id": "case-s22-gp",
+      "examRef": "Sommer 2022 • GP Aufg. 1 & 2",
+      "area": "gp",
+      "akaCode": "GP 01 / GP 02",
+      "points": 14,
+      "recommendedMinutes": 16,
+      "title": "Umsatz +24 % trotz sinkender Warenkörbe & B2B-Vertriebschancen",
+      "situation": "Im Online-Shop steigt der Umsatz um +24 %, obwohl die Anzahl der abgeschlossenen Warenkörbe um −2 % sinkt. Gleichzeitig erwägt die Globetrader GmbH, B2B-Gartenbaubetriebe regional mit Outdoor-Arbeitskleidung über ein neues B2B-Portal zu beliefern.",
+      "subtasks": [
+        {
+          "code": "1.1",
+          "prompt": "Erklären Sie schlüssig, wie der Umsatz im Online-Shop um 24 % steigen konnte, obwohl 2 % weniger Warenkörbe abgeschlossen wurden!",
+          "points": 4,
+          "modelAnswer": [
+            "Der durchschnittliche Warenkorbwert (AOV) pro Bestellung ist deutlich gestiegen — z. B. durch höhere Preise, mehr Artikel pro Bestellung (Cross-Selling / Upselling), Versandkostenfreigrenzen oder geringere Storno-/Retourenquoten."
+          ],
+          "rubricChecklist": [
+            "Anstieg des Ø Warenkorbwerts (AOV) erkannt",
+            "Konkrete Ursachen (Cross-Selling, höhere Preispunkte, Mindestbestellwert) genannt"
+          ],
+          "examTip": "Umsatz = Anzahl Bestellungen × AOV — sinkt ein Faktor leicht, muss der andere stark gewachsen sein!"
+        },
+        {
+          "code": "2.1",
+          "prompt": "Nennen Sie 3 Besonderheiten, die beim Aufbau eines B2B-Portals für Gartenbaubetriebe gegenüber dem B2C-Shop beachtet werden müssen!",
+          "points": 6,
+          "modelAnswer": [
+            "1. Nettopreis-Anzeige (zzgl. USt.) & kundenspezifische Staffel-/Rahmenpreise.",
+            "2. B2B-Zahlungsarten wie Rechnungskauf mit Zahlungsziel (z. B. 30 Tage), Sammelrechnungen & Freigabe-Workflows.",
+            "3. Bestellfunktionen wie Schnellbestellung per Artikelnummer/CSV-Upload, Nachbestell-Listen und Abwicklung ohne Verbraucher-Widerrufsrecht."
+          ],
+          "rubricChecklist": [
+            "Nettopreise/Staffelpreise",
+            "B2B-Zahlungsbedingungen",
+            "B2B-Bestell-UX / rechtliche Unterschiede (kein B2C-Widerruf)"
+          ],
+          "examTip": "B2B ≠ B2C: Bei B2B stehen Effizienz, individuelle Konditionen und Netto-Darstellung im Vordergrund!"
+        }
+      ]
+    },
+    {
+      "id": "case-w21-gp",
+      "examRef": "Winter 2021/22 • GP Aufg. 1 & 3",
+      "area": "gp",
+      "akaCode": "GP 01 / GP 04",
+      "points": 14,
+      "recommendedMinutes": 16,
+      "title": "Desktop vs. Mobile Funnel-Vergleich & KPI-Monitoring",
+      "situation": "Der Anteil der Smartphone-Besucher steigt im 3. Quartal von 25 % auf 50 % aller Sessions. Desktop konvertiert mit 3,6 %, Mobile jedoch nur mit 1,2 %.",
+      "subtasks": [
+        {
+          "code": "1.2",
+          "prompt": "Welche Auswirkung hat der steigende Mobile-Anteil auf die Gesamt-Conversion-Rate des Shops, und mit welchen 3 Maßnahmen steuern Sie bei Mobile nach?",
+          "points": 8,
+          "modelAnswer": [
+            "Da der Kanal mit niedrigerer CR (Mobile 1,2 %) auf 50 % Anteil wächst, sinkt die gewichtete Gesamt-CR des Shops spürbar (gewichteter Durchschnitt fällt von 3,0 % auf 2,4 %!).",
+            "Maßnahmen: (1) One-Page / Mobile Checkout mit großen Touch-Buttons & Autofill, (2) Mobile-Wallets (Apple Pay, PayPal Express) integrieren, (3) Bildgrößen/Ladezeiten (Core Web Vitals) optimieren und Sticky 'In den Warenkorb'-Button nutzen."
+          ],
+          "rubricChecklist": [
+            "Mathematischen Effekt auf Gesamt-CR (Sinkt!) erklärt",
+            "Drei gezielte Mobile-UX/Checkout-Maßnahmen genannt"
+          ],
+          "examTip": "Rechne den Effekt kurz vor (0,75×3,6 + 0,25×1,2 = 3,0 % vs. 0,5×3,6 + 0,5×1,2 = 2,4 %) — das sichert volle Punktzahl!"
+        },
+        {
+          "code": "3.1",
+          "prompt": "Definieren Sie 'KPI' und 'Monitoring' im E-Commerce-Controlling!",
+          "points": 4,
+          "modelAnswer": [
+            "KPI (Key Performance Indicator) sind zentrale Leistungskennzahlen, mit denen die Zielerreichung und Leistungsfähigkeit von Prozessen, Kanälen und Kampagnen gemessen wird (z. B. CR, ROAS, Retourenquote).",
+            "Monitoring bezeichnet die fortlaufende, systematische Dauerbeobachtung dieser Kennzahlen (z. B. Absatz, Traffic, Rankings, 404-Fehler), um Abweichungen früh zu erkennen."
+          ],
+          "rubricChecklist": [
+            "KPI als steuerungsrelevante Schlüsselkennzahl definiert",
+            "Monitoring als kontinuierliche Überwachung definiert"
+          ],
+          "examTip": "Monitoring = beobachten; Controlling = beobachten + Soll-Ist vergleichen + gegensteuern!"
+        }
+      ]
+    },
+    {
+      "id": "case-s26-kk1",
+      "examRef": "Sommer 2026 • KuKo Aufg. 1",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "points": 40,
+      "recommendedMinutes": 25,
+      "title": "Vermiet-Plattform: Miet- vs. Kauf- vs. Leihvertrag, Gutschrift & Nachhaltige Retoure",
+      "situation": "Auf der neuen Vermiet-Plattform der Globetrader GmbH meldet ein Kunde: (1) Zubehör kam verspätet an, (2) ein Teil war beschädigt, (3) er hat die Miete bereits bezahlt und fordert Geld zurück.",
+      "subtasks": [
+        {
+          "code": "1.1",
+          "prompt": "Stellen Sie den Unterschied zwischen Gutschrift und Rückerstattung dar und erklären Sie den Vorteil einer Gutschrift für Globetrader!",
+          "points": 8,
+          "modelAnswer": [
+            "Bei einer Gutschrift wird der Betrag als Guthaben im Kundenkonto hinterlegt; bei einer Rückerstattung wird der Geldbetrag ausgezahlt.",
+            "Vorteil für Globetrader: Kundenbindung (Kunde bleibt dem Shop erhalten und nutzt das Guthaben für Folgekäufe/Mieten; Liquidität bleibt im Unternehmen)."
+          ],
+          "rubricChecklist": [
+            "Guthaben auf Kundenkonto vs. Auszahlung",
+            "Kundenbindung / Folgeumsatz als Vorteil"
+          ],
+          "examTip": "Achtung: Bei gesetzlichem Anspruch auf Rückerstattung darf eine Gutschrift nur freiwillig als attraktive Alternative angeboten, nicht aufgezwungen werden!"
+        },
+        {
+          "code": "1.2",
+          "prompt": "Grenzen Sie Kaufvertrag, Mietvertrag und Leihvertrag rechtlich sauber voneinander ab!",
+          "points": 9,
+          "modelAnswer": [
+            "Kaufvertrag (§ 433 BGB): Dauerhafter Übergang von Eigentum und Besitz an einer Sache gegen Zahlung des Kaufpreises.",
+            "Mietvertrag (§§ 535 ff. BGB): Zeitlich befristete Gebrauchsüberlassung einer Sache gegen Entgelt (Miete).",
+            "Leihvertrag (§§ 598 ff. BGB): Zeitlich befristete, unentgeltliche Gebrauchsüberlassung einer Sache."
+          ],
+          "rubricChecklist": [
+            "Eigentumsübergang gegen Geld (Kauf)",
+            "Gebrauchsüberlassung gegen Entgelt auf Zeit (Miete)",
+            "Unentgeltlich auf Zeit (Leihe)"
+          ],
+          "examTip": "Im Alltag sagt man 'Auto ausleihen' statt 'mieten' — in der IHK-Prüfung strikt trennen: Leihe = immer kostenlos!"
+        },
+        {
+          "code": "1.3 & 1.4",
+          "prompt": "Nennen Sie 2 Prozessschritte für den Austausch beschädigten Equipments sowie 2 kundenfreundliche Rücksendehilfen!",
+          "points": 9,
+          "modelAnswer": [
+            "Prozessschritte: (1) Grund der Leistungsstörung im System erfassen, (2) Rücksendung & Zustandsprüfung einleiten, (3) Ersatz-Versand eines funktionierenden Zubehörs.",
+            "Kundenfreundlichkeit: vorfrankiertes Retourenlabel (QR-Code), leicht verständliche Rücksendeanleitung, digitales Schadensprotokoll, wiederverwendbare Versandbox."
+          ],
+          "rubricChecklist": [
+            "Logische Austausch-Prozessschritte",
+            "Zwei konkrete Servicehilfen (Label, Anleitung, Mehrwegbox)"
+          ],
+          "examTip": "Immer beide Perspektiven abdecken: interner Prozess + Kundenerlebnis!"
+        },
+        {
+          "code": "1.5 & 1.6",
+          "prompt": "Nennen Sie 2 Zwecke einer Kaution sowie 2 konkrete Nachhaltigkeitsmaßnahmen im Rücksendeprozess!",
+          "points": 14,
+          "modelAnswer": [
+            "Kaution: (1) Anreiz für pfleglichen Umgang, (2) Absicherung von Reparatur-/Schadensersatzansprüchen, (3) Sicherstellung der rechtzeitigen Rückgabe.",
+            "Nachhaltigkeit: (1) Papierlose digitale Retourenscheine/QR-Codes, (2) Mehrweg-Versandverpackungen für Hin- und Rückweg, (3) Passgenaue Verpackungsgrößen ohne unnötiges Füllmaterial."
+          ],
+          "rubricChecklist": [
+            "Zwei Funktionen der Kaution genannt",
+            "Zwei konkrete ressourcenschonende Retourenmaßnahmen genannt"
+          ],
+          "examTip": "Beziehe Nachhaltigkeitsmaßnahmen auf Globetraders SDGs (Papierverzicht, Mehrweg, Volumenreduktion)!"
+        }
+      ]
+    },
+    {
+      "id": "case-s26-kk2",
+      "examRef": "Sommer 2026 • KuKo Aufg. 2",
+      "area": "kuko",
+      "akaCode": "KuKo 02",
+      "points": 60,
+      "recommendedMinutes": 35,
+      "title": "Kanalanpassung (E-Mail & Hotline) + DSGVO-Einwilligung & Löschkonzept",
+      "situation": "Für die neue Vermiet-Plattform soll die Kundenkommunikation über E-Mail und Telefonhotline angepasst und ein DSGVO-konformes Einwilligungs- und Löschkonzept für Mieterdaten umgesetzt werden.",
+      "subtasks": [
+        {
+          "code": "2.1",
+          "prompt": "Nennen und erläutern Sie je 2 konkrete Anpassungsmöglichkeiten für E-Mail und Telefonhotline beim Vermiet-Service!",
+          "points": 16,
+          "modelAnswer": [
+            "E-Mail: (1) Automatisierte Miet-, Versand- und Rückgabebestätigungen; (2) Standardisierte Templates/Textbausteine für häufige Mietfragen (Verfügbarkeit/Kaution); (3) Direkt-Link aus E-Mail in Live-Chat.",
+            "Hotline: (1) Rückruf-Service statt langer Warteschleife; (2) IVR-Menü zur Weiterleitung an Mietservice/Schadensannahme; (3) Erweiterte Servicezeiten am Wochenende (wenn Touren stattfinden) oder mehrsprachiger Support."
+          ],
+          "rubricChecklist": [
+            "2 konkrete E-Mail-Maßnahmen à 4 Pkt.",
+            "2 konkrete Hotline-Maßnahmen à 4 Pkt."
+          ],
+          "examTip": "Immer nicht nur das Stichwort nennen, sondern in 1–2 Sätzen erläutern, wie es beim Mietservice hilft (4 Punkte pro Maßnahme!)."
+        },
+        {
+          "code": "2.2",
+          "prompt": "Nennen Sie 2 DSGVO-Anforderungen an die Einwilligung sowie 2 Anforderungen an die Speicherung/Löschung der Mieterdaten!",
+          "points": 16,
+          "modelAnswer": [
+            "Einwilligung: (1) Aktive, freiwillige Handlung nötig (Checkbox selbst anklicken — kein Opt-out / nicht vorangekreuzt!); (2) Informierte Einwilligung (Transparenz über Zweck & Datenarten) + jederzeitige Widerrufsmöglichkeit (z. B. Abmeldelink).",
+            "Speicherung/Löschung: (1) Zweckbindung (Daten nur für Mietdauer & Gewährleistungs-/Schadensabwicklung nutzen); (2) Automatisierte Fristenlöschung/Anonymisierung (z. B. 30 Tage nach Abschluss des Mietvorgangs, vorbehaltlich gesetzlicher HGB/AO-Aufbewahrungspflichten) + sichere Löschung ohne Wiederherstellbarkeit."
+          ],
+          "rubricChecklist": [
+            "Aktive & informierte Einwilligung + Widerruf erklärt",
+            "Zweckbindung + automatisierte/sichere Löschung erklärt"
+          ],
+          "examTip": "Bei Aufbewahrungsfristen kurz zwischen werblichen/operativen Daten (löschen!) und Rechnungsbelegen (HGB/AO 6–10 Jahre archivieren) unterscheiden!"
+        }
+      ]
+    },
+    {
+      "id": "case-w25-kk1",
+      "examRef": "Winter 2025/26 • KuKo Aufg. 1",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "points": 40,
+      "recommendedMinutes": 25,
+      "title": "B2B-Schlechtleistung, § 377 HGB Mängelrüge & 3-stufiges Mahnverfahren",
+      "situation": "Globetrader erhält von der Sportsunited GmbH (B2B) Mountainbikes mit defekten Federungen und Kratzern am Rahmen. Zudem ist Geschäftskunde Michael Kruse e. K. im Zahlungsverzug.",
+      "subtasks": [
+        {
+          "code": "1.2",
+          "prompt": "Darf Globetrader sofort vom Kaufvertrag mit Sportsunited zurücktreten? Welche Handlungspflicht gilt nach § 377 HGB und welche Rechte bestehen wegen Federung bzw. Kratzern?",
+          "points": 14,
+          "modelAnswer": [
+            "Nein — ein sofortiger Rücktritt ist nicht zulässig; der Verkäuferin muss zunächst die Möglichkeit zur Nacherfüllung (mit angemessener Frist) eingeräumt werden.",
+            "Pflicht nach § 377 HGB: Globetrader muss als Kaufmann die Ware unverzüglich untersuchen und die Mängel unverzüglich rügen (Mängelrüge).",
+            "Vorgehen: Bei defekter Federung Ersatzlieferung (oder Nachbesserung) verlangen; bei leichten Kratzern ebenfalls Nacherfüllung oder nachrangig Kaufpreisminderung."
+          ],
+          "rubricChecklist": [
+            "Vorrang der Nacherfüllung vor Rücktritt",
+            "Unverzügliche Mängelrüge § 377 HGB",
+            "Konkrete Rechte (Ersatzlieferung/Nachbesserung/Minderung)"
+          ],
+          "examTip": "B2B-Fall = immer an § 377 HGB denken!"
+        },
+        {
+          "code": "1.5 & 1.6",
+          "prompt": "Beschreiben Sie das 3-stufige kaufmännische Mahnverfahren sowie 2 Voraussetzungen für das gerichtliche Mahnverfahren!",
+          "points": 13,
+          "modelAnswer": [
+            "1. Stufe (Zahlungserinnerung): Höflicher Hinweis auf offene Rechnung (Rechnungskopie beilegen).",
+            "2. Stufe (Ausdrückliche Mahnung): Deutliche Zahlungsaufforderung mit konkretem Zahlungsziel.",
+            "3. Stufe (Verschärfte Mahnung): Letzte Fristsetzung mit Androhung gerichtlicher Schritte / Inkasso / Verzugszinsen.",
+            "Voraussetzungen gerichtliches Mahnverfahren: (1) Fällige, berechnete Geldforderung in Euro; (2) Zahlungsverzug des Schuldners (Zahlungsfrist abgelaufen); (3) Anspruch ist nicht von noch ausstehender Gegenleistung abhängig."
+          ],
+          "rubricChecklist": [
+            "Alle 3 Mahnstufen mit Tonfall/Inhalt beschrieben",
+            "2 Voraussetzungen (Fälligkeit, Verzug, keine Gegenleistung ausstehend)"
+          ],
+          "examTip": "Rechtlich genügt schon eine einzige Mahnung für Verzug — die 3 Stufen sind kaufmännische Praxis zur Kundenbindung!"
+        }
+      ]
+    },
+    {
+      "id": "case-w25-kk2",
+      "examRef": "Winter 2025/26 • KuKo Aufg. 2",
+      "area": "kuko",
+      "akaCode": "KuKo 02",
+      "points": 60,
+      "recommendedMinutes": 35,
+      "title": "Push-/Pull-Servicekommunikation, NPS/CSAT & Kundenforum vs. Blog",
+      "situation": "Die Globetrader GmbH möchte den Kundenservice durch proaktive Servicekommunikation (ohne Marketing-Werbung!) entlasten und ein Kundenforum sowie einen Service-Blog etablieren.",
+      "subtasks": [
+        {
+          "code": "2.1 & 2.2",
+          "prompt": "Grenzen Sie Pull- von Push-Servicekommunikation ab und nennen Sie je 2 reine Service-Kanäle (keine Werbung!)",
+          "points": 14,
+          "modelAnswer": [
+            "Pull-Kommunikation: Initiative geht vom Kunden aus, der aktiv nach Lösung/Hilfe sucht. Service-Beispiele: SEO-optimierte Hilfe-Artikel/Tutorials im Blog, FAQ/Helpcenter, organischer Service-Social-Media-Kanal.",
+            "Push-Kommunikation: Initiative geht vom Unternehmen aus. Service-Beispiele: E-Mail mit Aufbau-/Pflegehinweisen zu bereits gekauften Produkten, Push-Nachrichten für wichtige Software-Updates oder Sicherheitsrückrufe."
+          ],
+          "rubricChecklist": [
+            "Initiator-Unterschied Pull vs. Push korrekt",
+            "Beispiele strikt servicebezogen (keine Rabatt-/Werbe-Newsletter!)"
+          ],
+          "examTip": "Lies Aufgabenhinweise extrem genau: In W25/26 wurden reine Marketing-Beispiele mit 0 Punkten abgestraft!"
+        },
+        {
+          "code": "2.3",
+          "prompt": "Nennen Sie je 1 geeignete Kennzahl für Kundenzufriedenheit, Zielgruppen-Engagement und Service-Kosten!",
+          "points": 12,
+          "modelAnswer": [
+            "Zufriedenheit: Net Promoter Score (NPS — Weiterempfehlungsbereitschaft) oder CSAT (1–5-Skala nach Kontakt).",
+            "Engagement: Aufrufe von Service-Blogbeiträgen oder Wachstum der Service-Community/Follower.",
+            "Kosten: Erstlöser-Quote (First Contact Resolution) oder gesunkene Kontaktkosten im Service-Center / geringere Retourenquote."
+          ],
+          "rubricChecklist": [
+            "Alle 3 Dimensionen mit konkreter Kennzahl + Messbedeutung beantwortet"
+          ],
+          "examTip": "Erkläre jede Kennzahl immer kurz in 1–2 Sätzen!"
+        },
+        {
+          "code": "2.5 & 2.6",
+          "prompt": "Unterscheiden Sie ein Kundenforum von einem Unternehmens-Blog und nennen Sie 3 Kommunikationsregeln für das Forum!",
+          "points": 16,
+          "modelAnswer": [
+            "Kundenforum: Interaktive Plattform, auf der Kunden und Mitarbeiter Fragen stellen, Themen diskutieren und einander helfen (Community-Fokus).",
+            "Blog: Redaktionelle Artikelsammlung durch Unternehmensmitarbeiter (Ratgeber, Produktnews); Kommentare möglich, aber deutlich geringere Interaktivität.",
+            "3 Regeln (Netiquette): (1) Respektvoller, höflicher Umgang ohne Beleidigungen, (2) Sachliche und konstruktive Beiträge auch bei Konflikten, (3) Datenschutz & Diskretion (keine privaten Daten teilen)."
+          ],
+          "rubricChecklist": [
+            "Interaktivität Community (Forum) vs. redaktionelle Artikel (Blog)",
+            "3 sinnvolle Netiquette-/Kommunikationsregeln"
+          ],
+          "examTip": "Bei Foren unbedingt auch § 185 StGB (Beleidigung) und Datenschutz (keine Bestellnummern posten) im Hinterkopf behalten!"
+        }
+      ]
+    },
+    {
+      "id": "case-s25-kk",
+      "examRef": "Sommer 2025 • KuKo Aufg. 1 & 2",
+      "area": "kuko",
+      "akaCode": "KuKo 01 / KuKo 02",
+      "points": 32,
+      "recommendedMinutes": 22,
+      "title": "Rücksendekosten bei Widerruf & ABC-Kundenbetreuung",
+      "situation": "Im Segment Outdoor-Bekleidung Damen ist die Retourenquote bei 'Kauf auf Rechnung' stark erhöht. Die Geschäftsführung erwägt, Kunden künftig Rücksendekosten bei Widerruf aufzuerlegen. Zudem betreut Globetrader B2B-Kunden mit unterschiedlichsten Jahresumsätzen (Top-4-Kunden = 65 % Umsatzanteil).",
+      "subtasks": [
+        {
+          "code": "1.1",
+          "prompt": "Beurteilen Sie die Belastung der Rücksendekosten bei Widerruf anhand von 2 Argumenten (Recht & Wirtschaftlichkeit/Kundensicht)!",
+          "points": 8,
+          "modelAnswer": [
+            "Rechtlich: Die Globetrader GmbH darf Verbrauchern die unmittelbaren Rücksendekosten bei Widerruf auferlegen, sofern sie vor Vertragsschluss ordnungsgemäß darüber belehrt hat (§ 357 Abs. 5 BGB).",
+            "Betriebswirtschaftlich: Senkt direkte Portokosten und bremst 'Auswahlbestellungen'; Risiko ist jedoch eine sinkende Conversion Rate und Unzufriedenheit, falls Wettbewerber kostenlose Retouren anbieten."
+          ],
+          "rubricChecklist": [
+            "Rechtliche Voraussetzung (Vorabinformation) genannt",
+            "Chancen (weniger Retouren/Kosten) vs. Risiko (Conversion-Verlust) abgewogen"
+          ],
+          "examTip": "Achtung: Bei MÄNGELN (Gewährleistung) trägt immer der Verkäufer die Rücksendekosten — nur beim Widerruf darf der Kunde zahlen!"
+        },
+        {
+          "code": "2",
+          "prompt": "Wie sollte Globetrader im Kundenservice zwischen A-Kunden (65 % Umsatz) und C-Kunden differenzieren?",
+          "points": 8,
+          "modelAnswer": [
+            "A-Kunden (Top-Umsatzträger): Persönlicher Ansprechpartner/Key-Account-Manager, bevorzugte Hotline (VIP-Routing), schnelle Kulanzlösungen und proaktive Betreuung.",
+            "C-Kunden (geringer Einzelumsatz): Effiziente, kostengünstige Standardprozesse über Self-Service-Portal, FAQs, Chatbots und standardisierte E-Mail-Textbausteine."
+          ],
+          "rubricChecklist": [
+            "Hohe Betreuungsintensität bei A-Kunden",
+            "Kosteneffizienz/Automatisierung bei C-Kunden"
+          ],
+          "examTip": "Ziel ist nicht Unfreundlichkeit bei C-Kunden, sondern angemessene Kosten-Nutzen-Relation!"
+        }
+      ]
+    },
+    {
+      "id": "case-w24-kk",
+      "examRef": "Winter 2024/25 • KuKo Aufg. 1 & 2",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "points": 24,
+      "recommendedMinutes": 18,
+      "title": "Verjährung offener Forderungen & außergerichtliche Mahnschreiben",
+      "situation": "Das Debitorenmanagement der Globetrader GmbH prüft eine unbezahlte Rechnung der Penk Survival KG aus dem Jahr 2024. Der Kunde reagiert nicht auf die erste Zahlungserinnerung.",
+      "subtasks": [
+        {
+          "code": "1.1",
+          "prompt": "Wann verjährt diese Forderung aus 2024 regelmäßig? Begründen Sie unter Nennung der Frist und des Fristbeginns!",
+          "points": 6,
+          "modelAnswer": [
+            "Die Forderung verjährt mit Ablauf des 31.12.2027 (24:00 Uhr).",
+            "Begründung: Die regelmäßige Verjährungsfrist beträgt 3 Jahre (§ 195 BGB) und beginnt gemäß § 199 BGB mit dem Schluss des Jahres, in dem der Anspruch entstanden ist und der Gläubiger Kenntnis erlangt (also 31.12.2024 → Ende 31.12.2027)."
+          ],
+          "rubricChecklist": [
+            "Exaktes Datum 31.12.2027",
+            "3 Jahre + Beginn mit Jahresschluss erklärt"
+          ],
+          "examTip": "Jahresschlussrechnung immer sorgfältig überprüfen: 2024 + 3 = 31.12.2027!"
+        },
+        {
+          "code": "1.2",
+          "prompt": "Welche Angaben sollte eine Zahlungserinnerung (1. Mahnung) enthalten, um Missverständnisse zu vermeiden und Kundenbeziehungen zu schonen?",
+          "points": 6,
+          "modelAnswer": [
+            "Höflicher, sachlicher Ton ('versehentlich übersehen'), Rechnungsnummer, Rechnungsdatum, offener Betrag, ursprüngliches Fälligkeitsdatum, neue klare Zahlungsfrist, Bankverbindung (IBAN) und Hinweis auf Ansprechpartner bei Rückfragen (am besten Rechnungskopie beilegen)."
+          ],
+          "rubricChecklist": [
+            "Höflicher Tonfall",
+            "Mind. 4 konkrete Rechnungs-/Zahlungsangaben genannt"
+          ],
+          "examTip": "Im B2C erst durch Mahnung (oder 30-Tage-Regel mit Rechnungshinweis) Verzug auslösen — daher Datum klar benennen!"
+        }
+      ]
+    },
+    {
+      "id": "case-s24-kk",
+      "examRef": "Sommer 2024 • KuKo Aufg. 1",
+      "area": "kuko",
+      "akaCode": "KuKo 01 / GP 04",
+      "points": 20,
+      "recommendedMinutes": 15,
+      "title": "Kommissionierungsfehler als Retourengrund analysieren & abstellen",
+      "situation": "Bei der Retourenanalyse im Bereich Wandern/Hiking zeigen sich gegenüber dem Branchenschnitt um 4–6 Prozentpunkte erhöhte Retouren mit den Gründen 'Lieferung unvollständig', 'Falscher Artikel geliefert' und 'Lieferung doppelt'.",
+      "subtasks": [
+        {
+          "code": "1",
+          "prompt": "Wo liegt im Unternehmen die Hauptursache dieser Retourengründe und mit welchen 3 Maßnahmen senken Sie die Fehlerquote?",
+          "points": 10,
+          "modelAnswer": [
+            "Die Ursache liegt eindeutig in der Lagerkommissionierung und Ausgangskontrolle (Picking & Packing), nicht bei der Produktqualität.",
+            "Maßnahmen: (1) Konsequentes Barcodescanning (MDE / Pick-by-Scan / Pick-by-Light) vor dem Einpacken, (2) Kontrollwiegen der gepackten Pakete vor Versandlabel-Druck, (3) Optimierte Lagerfach-Beschriftung und Trennung ähnlich aussehender Artikel/Größen sowie Mitarbeiterschulung."
+          ],
+          "rubricChecklist": [
+            "Kommissionierung/Packing als Engpass erkannt",
+            "3 konkrete technische oder organisatorische Gegenmaßnahmen"
+          ],
+          "examTip": "Jeder Pickfehler verursacht doppelte Logistikkosten + Kundenfrust — Scanner-Kontrolle (Soll-Ist-Abgleich) ist die Standardantwort!"
+        }
+      ]
+    },
+    {
+      "id": "case-w23-kk",
+      "examRef": "Winter 2023/24 • KuKo Aufg. 2",
+      "area": "kuko",
+      "akaCode": "KuKo 02",
+      "points": 24,
+      "recommendedMinutes": 18,
+      "title": "App-Churn-Analyse & Voice Assistant vs. Telefonhotline",
+      "situation": "In der Shopping-App liegt die Churn-Rate bei Neukunden bei 19,9 %, bei Bestandskunden jedoch unter dem Branchenschnitt von 5 %. Zudem prüft die Geschäftsleitung, ob neben der Telefonhotline ein Voice Assistant eingeführt werden soll.",
+      "subtasks": [
+        {
+          "code": "2.2.2",
+          "prompt": "Welche Schlussfolgerung ziehen Sie aus der unterschiedlichen Churn-Rate (19,9 % vs. <5 %) und welche 2 Maßnahmen leiten Sie für Neukunden ab?",
+          "points": 9,
+          "modelAnswer": [
+            "Neukunden verlieren deutlich schneller das Interesse an der App als Bestandskunden — das Onboarding bzw. der erste Eindruck nach App-Installation überzeugt noch nicht.",
+            "Maßnahmen: (1) Geführtes App-Onboarding & Willkommens-Vorteil (z. B. App-Erstbestell-Gutschein), (2) Neukundenbefragung bei Deinstallation/Inaktivität zur Ursache, (3) Relevante Push-Benachrichtigungen ohne Spam."
+          ],
+          "rubricChecklist": [
+            "Erkenntnis: Onboarding-/Erstnutzungsproblem bei Neukunden",
+            "2 konkrete Bindungsmaßnahmen für Neukunden"
+          ],
+          "examTip": "Zahlen aus der Aufgabe ('19,9 % vs. <5 %') als Beleg im ersten Satz anführen!"
+        },
+        {
+          "code": "2.6",
+          "prompt": "Vergleichen Sie Voice Assistant (Sprachassistent) und klassische Telefonhotline im Service anhand von je 2 Vor-/Nachteilen!",
+          "points": 8,
+          "modelAnswer": [
+            "Voice Assistant: Vorteile = 24/7 erreichbar, keine Wartezeit, geringe Kosten bei Standardanfragen (Lieferstatus). Nachteile = begrenzt bei komplexen/emotionalen Beschwerden, Spracherkennungsfehler, Datenschutzbedenken.",
+            "Telefonhotline: Vorteile = individuelle Empathie, Lösung komplexer Reklamationen. Nachteile = hohe Personalkosten, begrenzte Servicezeiten, Warteschlangen."
+          ],
+          "rubricChecklist": [
+            "Vor-/Nachteile beider Kanäle sauber gegenübergestellt"
+          ],
+          "examTip": "Ideal ist Hybrid-Routing: Voicebot/IVR klärt Standardfragen (Bestellstatus) und übergibt bei Frust/Komplexität nahtlos an Agenten!"
+        }
+      ]
+    },
+    {
+      "id": "case-s23-kk",
+      "examRef": "Sommer 2023 • KuKo Aufg. 1",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "points": 24,
+      "recommendedMinutes": 16,
+      "title": "Zugesagtes Gratis-Geschenk, ausstehende Teillieferung & Mängelrechte",
+      "situation": "Kunde Herr Vorberg bestellt Outdoor-Artikel samt Campinggeschirr und einem zugesagten kostenlosen Outdoor-Buch als Zugabe. Das Buch wird geliefert, das Campinggeschirr jedoch nicht; außerdem ist ein anderer Artikel defekt.",
+      "subtasks": [
+        {
+          "code": "1",
+          "prompt": "Muss Herr Vorberg das Gratis-Buch zurückgeben, wenn die Hauptware ausfällt? Welche Rechte hat Globetrader bzw. der Kunde wegen des fehlenden Campinggeschirrs?",
+          "points": 12,
+          "modelAnswer": [
+            "Herr Vorberg darf das Buch grundsätzlich behalten, wenn es sich um ein bedingungslos zugesagtes Werbegeschenk handelt (sofern kein Widerruf/Rückabwicklungsvorbehalt für Zugaben vereinbart wurde).",
+            "Für das nicht gelieferte Campinggeschirr gilt: Es besteht weiterhin Lieferpflicht (sofern keine Unmöglichkeit); kann Globetrader nicht mehr liefern, muss ein bereits gezahlter Kaufpreis erstattet werden (bzw. bei Verzug nach Fristsetzung Rücktritt/Schadensersatz)."
+          ],
+          "rubricChecklist": [
+            "Rechtliche Beurteilung der Zugabe",
+            "Pflicht zur Nachlieferung oder Kaufpreiserstattung bei Nichtlieferung"
+          ],
+          "examTip": "Bei fehlender Teillieferung liegt ein Verzug / Nichterfüllung vor — immer auf Fristsetzung & Erstattungspflicht bei Rücktritt eingehen!"
+        }
+      ]
+    },
+    {
+      "id": "case-w22-kk",
+      "examRef": "Winter 2022/23 • KuKo Aufg. 1 & 2",
+      "area": "kuko",
+      "akaCode": "KuKo 01 / KuKo 02",
+      "points": 32,
+      "recommendedMinutes": 22,
+      "title": "Schlechtleistung vs. Widerruf & professionelle Kunden-E-Mail",
+      "situation": "Ein Verbraucher meldet 3 Wochen nach Erhalt eines Wanderrucksacks einen gerissenen Tragegurt und möchte 'den Kauf widerrufen'.",
+      "subtasks": [
+        {
+          "code": "1.2",
+          "prompt": "Prüfen Sie, ob der Kunde noch das Widerrufsrecht ausüben kann, und erklären Sie stattdessen seine tatsächlichen gesetzlichen Rechte!",
+          "points": 12,
+          "modelAnswer": [
+            "Die reguläre 14-tägige Widerrufsfrist (§ 355 BGB) ist nach 3 Wochen abgelaufen (sofern ordnungsgemäß belehrt wurde).",
+            "Es liegt jedoch ein Sachmangel (Schlechtleistung nach § 434 BGB) vor! Der Kunde hat daher Anspruch auf Gewährleistung (24 Monate; Beweislastumkehr 12 Monate nach § 477 BGB): zunächst Nacherfüllung nach Wahl des Kunden (Nachbesserung oder Nachlieferung); erst nach Fehlschlagen Rücktritt oder Minderung."
+          ],
+          "rubricChecklist": [
+            "Ablauf 14-Tage-Widerrufsfrist festgestellt",
+            "Gewährleistung / Nacherfüllung (§§ 434, 437, 439, 477 BGB) sauber erklärt"
+          ],
+          "examTip": "Klassische Verwechslung von Laien in KuKo: Nach 14 Tagen kein Widerruf mehr, aber 24 Monate Gewährleistung!"
+        },
+        {
+          "code": "2.1",
+          "prompt": "Formulieren Sie den Kern einer kundenorientierten Antwort-E-Mail an den Kunden (Empathie + konkrete Lösung + positiver Abschluss)!",
+          "points": 10,
+          "modelAnswer": [
+            "Sehr geehrter Herr ..., vielen Dank für Ihre Nachricht. Es tut uns sehr leid, dass der Tragegurt Ihres Rucksacks gerissen ist — das entspricht nicht unserem Qualitätsanspruch. Da ein Gewährleistungsfall vorliegt, senden wir Ihnen selbstverständlich kostenfrei ein neues Ersatzmodell (oder reparieren ihn umgehend). Im Anhang finden Sie das vorfrankierte Rücksendeetikett. Als kleines Dankeschön für Ihre Geduld legen wir einen 10-€-Gutschein bei. Freundliche Grüße, Ihr Globetrader Service-Team."
+          ],
+          "rubricChecklist": [
+            "Freundliche Anrede & Entschuldigung/Empathie",
+            "Klare fachlich richtige Lösung (Nacherfüllung kostenfrei)",
+            "Konkreter nächster Schritt (Retourenlabel) + Grußformel"
+          ],
+          "examTip": "In KuKo gibt es oft 4 Punkte nur für Form/Tonfall — niemals schroff auf 'Frist abgelaufen!' pochen!"
+        }
+      ]
+    },
+    {
+      "id": "case-s21-kk",
+      "examRef": "Sommer 2021 • KuKo Aufg. 1",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "points": 22,
+      "recommendedMinutes": 15,
+      "title": "Preisfehler im Shop: Bestelleingangsbestätigung vs. Auftragsbestätigung",
+      "situation": "Aufgrund eines PIM-Importfehlers wird eine hochwertige Outdoor-Uhr statt für 349,00 € für 34,90 € angezeigt. Ein Kunde bestellt, erhält die automatische Bestellbestätigung ('Vielen Dank für den Eingang Ihrer Bestellung...') und fordert nach Stornierung durch Globetrader die Lieferung zum Preis von 34,90 €.",
+      "subtasks": [
+        {
+          "code": "1.1",
+          "prompt": "Prüfen Sie, ob der Anspruch des Kunden rechtlich gerechtfertigt ist! (3 Schritte des Online-Vertragsschlusses)",
+          "points": 10,
+          "modelAnswer": [
+            "Der Anspruch des Kunden ist NICHT gerechtfertigt, da noch kein rechtswirksamer Kaufvertrag (§ 433 BGB) zustande gekommen ist.",
+            "1. Die Präsentation im Shop ist lediglich eine invitatio ad offerendum (unverbindliche Einladung zur Angebotsabgabe).",
+            "2. Erst die Bestellung des Kunden stellt den rechtsverbindlichen Antrag dar.",
+            "3. Die automatische Eingangsbestätigung erfüllt nur die gesetzliche Informationspflicht (§ 312i BGB) und stellt keine Annahmeerklärung dar. (Hilfsweise wäre zudem eine Anfechtung wegen Erklärungsirrtums nach § 119 BGB möglich.)"
+          ],
+          "rubricChecklist": [
+            "Invitatio ad offerendum erklärt",
+            "Bestellung = Antrag; Eingangsbestätigung ≠ Annahme"
+          ],
+          "examTip": "Checke in deinen eigenen AGB immer, ob die Bestellbestätigung wirklich sauber von der Auftragsbestätigung getrennt ist!"
+        }
+      ]
+    },
+    {
+      "id": "case-s20-kk",
+      "examRef": "Sommer 2020 • KuKo Aufg. 1 & 2",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "points": 20,
+      "recommendedMinutes": 14,
+      "title": "Zahlungsfrist mit Skonto berechnen & Retourenkosten senken",
+      "situation": "Globetrader erhält eine Lieferantenrechnung vom 10. März mit den Bedingungen: 'Zahlbar innerhalb von 8 Tagen mit 2 % Skonto oder innerhalb von 30 Tagen rein netto.'",
+      "subtasks": [
+        {
+          "code": "1.2",
+          "prompt": "Wann beginnt die Zahlungsfrist bei Zugang am 10. März und ab welchem Datum verfällt der Skontoanspruch?",
+          "points": 6,
+          "modelAnswer": [
+            "Gemäß § 187 Abs. 1 BGB zählt der Tag des Zugangs (10. März) nicht mit — die Frist beginnt am 11. März.",
+            "8 Tage Frist (11. bis einschl. 18. März) → Ab dem 19. März verfällt der Anspruch auf Skonto!"
+          ],
+          "rubricChecklist": [
+            "Fristbeginn 11. März (§ 187 Abs. 1 BGB)",
+            "Verfall ab 19. März exakt berechnet"
+          ],
+          "examTip": "Bei Ereignisfristen zählt das Ereignis (Zugangstag) nicht mit; Fristende ist 8 Tage später 24:00 Uhr!"
+        },
+        {
+          "code": "2.1",
+          "prompt": "Nennen Sie 3 Maßnahmen, mit denen Globetrader Retourenkosten und die Retourenquote langfristig senken kann!",
+          "points": 6,
+          "modelAnswer": [
+            "1. Präzisere Produktbeschreibungen, Maß-/Größentabellen und 360°-Produktvideos.",
+            "2. Sichere, passgenaue Versandverpackung gegen Transportschäden.",
+            "3. Attraktive Anreize zum Behalten / Umtausch statt Erstattung (z. B. Gutschein bei Umtausch in andere Größe)."
+          ],
+          "rubricChecklist": [
+            "Prävention vor Versand + Prozessoptimierung abgedeckt"
+          ],
+          "examTip": "Die beste Retoure ist die, die gar nicht erst entsteht!"
+        }
+      ]
+    },
+    {
+      "id": "case-w22-gp",
+      "examRef": "Winter 2022/23 • GP Aufg. 1 & 2",
+      "area": "gp",
+      "akaCode": "GP 03",
+      "points": 14,
+      "recommendedMinutes": 16,
+      "title": "Influencer-Marketing, Ethik-Compliance & Wirtschaftlichkeit eines A/B-Tests",
+      "situation": "Ein bezahlter Outdoor-Influencer fällt durch unangemessene, marken- und wertewidrige Aussagen in sozialen Medien auf. Zudem liefert ein Online-Test zwar erste Umsätze, zeigt aber noch keinen belastbaren Wirtschaftlichkeitsnachweis.",
+      "subtasks": [
+        {
+          "code": "1.1 & 1.2",
+          "prompt": "Nennen Sie 2 Risiken unangemessener Influencer-Aussagen für die Globetrader GmbH sowie 2 ethische Auswahlkriterien für künftige Influencer-Kooperationen!",
+          "points": 8,
+          "modelAnswer": [
+            "Risiken: (1) Nachhaltiger Imageschaden / Vertrauensverlust bei Kunden, (2) Boykottaufrufe / Shitstorm und sinkende Umsätze bzw. Abmahnrisiko bei irreführender/unmarkierter Werbung.",
+            "Auswahlkriterien: (1) Wertepassung zum nachhaltigen Unternehmensleitbild, (2) seriöse bisherige Kommunikationshistorie & glaubwürdige Community-Interaktion ohne gekaufte Follower."
+          ],
+          "rubricChecklist": [
+            "2 Image-/Umsatzrisiken genannt",
+            "2 überprüfbare ethische Kriterien genannt"
+          ],
+          "examTip": "Immer vertragliche Compliance-Klausel + Kennzeichnungspflicht ('Werbung'/'Anzeige' nach UWG) ergänzen!"
+        },
+        {
+          "code": "2.2",
+          "prompt": "Warum reichen reine Test-Umsatzerlöse noch nicht für ein endgültiges Wirtschaftlichkeitsurteil über einen neuen Kanal aus?",
+          "points": 6,
+          "modelAnswer": [
+            "Reiner Umsatz berücksichtigt weder die kanal- und projektspezifischen Kosten (IT, Marketing, Logistik, Retouren) noch statistische Signifikanz und langfristige Kundenbindung. Erst nach Vergleich von Deckungsbeitrag, KUR und Fixkosten lässt sich Wirtschaftlichkeit bewerten."
+          ],
+          "rubricChecklist": [
+            "Fehlende Kosten-/Deckungsbeitragsbetrachtung",
+            "Statistische Belastbarkeit / Testzeitraum erwähnt"
+          ],
+          "examTip": "Merke: Umsatz ohne Kostenvergleich = keine Wirtschaftlichkeitsaussage!"
+        }
+      ]
+    },
+    {
+      "id": "case-w21-kk",
+      "examRef": "Winter 2021/22 • KuKo Aufg. 1 & Korrekturhinweis",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "points": 16,
+      "recommendedMinutes": 14,
+      "title": "Verjährung mit Hemmung berechnen & fehlerhafte Rechnung korrigieren",
+      "situation": "Eine am 15.05.2021 fällige B2B-Forderung über 4.200 € soll vor Ablauf der Verjährung gesichert werden. Zudem reklamiert ein Kunde eine fehlerhafte Rechnung mit falschem Steuersatz.",
+      "subtasks": [
+        {
+          "code": "1.1",
+          "prompt": "Wann würde diese Forderung regelmäßig verjähren, und wie verhindert Globetrader kurz vor Fristablauf den endgültigen Rechtsverlust?",
+          "points": 8,
+          "modelAnswer": [
+            "Regelmäßiger Beginn: 31.12.2021; reguläres Ende nach 3 Jahren: 31.12.2024 (24:00 Uhr).",
+            "Verhinderung durch Hemmung der Verjährung (§ 204 BGB): rechtzeitige Zustellung eines gerichtlichen Mahnbescheids oder Erhebung einer Zahlungsklage (eine rein private Mahnung reicht NICHT aus!)."
+          ],
+          "rubricChecklist": [
+            "Exaktes Ende 31.12.2024 benannt",
+            "Hemmung durch gerichtlichen Mahnbescheid/Klage statt privater Mahnung"
+          ],
+          "examTip": "Wenn in einer Klausur ein gerichtliches Mahnverfahren zeitweise lief, verlängert sich die Frist um die Dauer der Hemmung!"
+        },
+        {
+          "code": "1.2",
+          "prompt": "Wie korrigiert die Buchhaltung der Globetrader GmbH eine bereits verbuchte, fehlerhafte Rechnung rechtskonform (GoBD/UStG)?",
+          "points": 8,
+          "modelAnswer": [
+            "Eine bereits versendete und verbuchte Rechnung darf nicht einfach gelöscht oder überschrieben werden (Unveränderbarkeit nach GoBD).",
+            "Stattdessen wird eine Stornorechnung (Rechnungskorrektur mit Bezug auf die alte Rechnungsnummer) erstellt und anschließend eine neue, korrekte Rechnung mit neuer fortlaufender Rechnungsnummer ausgestellt."
+          ],
+          "rubricChecklist": [
+            "Verbot des Überschreibens / GoBD-Unveränderbarkeit",
+            "Stornorechnung + neue Rechnung mit Bezug auf alte Nr."
+          ],
+          "examTip": "Immer 'Rechnungskorrektur/Stornorechnung + neue Rechnungsnummer' statt 'alte Rechnung einfach neu ausdrucken'!"
+        }
+      ]
+    }
+  ],
+  "englishTrainer": {
+    "glossary": [
+      {
+        "en": "purchase order (PO)",
+        "de": "Bestellung / Bestellauftrag",
+        "context": "Vertragsanbahnung"
+      },
+      {
+        "en": "order confirmation",
+        "de": "Auftragsbestätigung (Annahme!)",
+        "context": "Vertragsschluss"
+      },
+      {
+        "en": "acknowledgement of receipt",
+        "de": "Bestelleingangsbestätigung (keine Annahme!)",
+        "context": "Vertragsschluss"
+      },
+      {
+        "en": "invoice / billing",
+        "de": "Rechnung / Abrechnung",
+        "context": "Buchhaltung"
+      },
+      {
+        "en": "payment reminder / dunning notice",
+        "de": "Zahlungserinnerung / Mahnung",
+        "context": "Mahnwesen"
+      },
+      {
+        "en": "default in payment",
+        "de": "Zahlungsverzug",
+        "context": "Leistungsstörung"
+      },
+      {
+        "en": "default interest",
+        "de": "Verzugszinsen",
+        "context": "§ 288 BGB"
+      },
+      {
+        "en": "right of withdrawal / cancellation",
+        "de": "Widerrufsrecht",
+        "context": "Fernabsatz B2C"
+      },
+      {
+        "en": "refund",
+        "de": "Rückerstattung (Geld zurück)",
+        "context": "Rückabwicklung"
+      },
+      {
+        "en": "credit note / store credit / voucher",
+        "de": "Gutschrift / Guthaben / Gutschein",
+        "context": "Kundenbindung"
+      },
+      {
+        "en": "return shipment / return label",
+        "de": "Rücksendung / Retourenetikett",
+        "context": "Logistik"
+      },
+      {
+        "en": "defective / damaged goods",
+        "de": "mangelhafte / beschädigte Ware",
+        "context": "Schlechtleistung"
+      },
+      {
+        "en": "warranty (statutory) vs. guarantee (voluntary)",
+        "de": "Gewährleistung (gesetzlich) vs. Garantie (freiwillig)",
+        "context": "Recht"
+      },
+      {
+        "en": "replacement delivery",
+        "de": "Ersatzlieferung / Nachlieferung",
+        "context": "Nacherfüllung"
+      },
+      {
+        "en": "repair / subsequent improvement",
+        "de": "Nachbesserung / Reparatur",
+        "context": "Nacherfüllung"
+      },
+      {
+        "en": "price reduction",
+        "de": "Kaufpreisminderung",
+        "context": "Gewährleistung"
+      },
+      {
+        "en": "goodwill gesture",
+        "de": "Kulanzregelung",
+        "context": "Kundenbindung"
+      },
+      {
+        "en": "terms and conditions (T&C)",
+        "de": "Allgemeine Geschäftsbedingungen (AGB)",
+        "context": "Recht"
+      },
+      {
+        "en": "privacy policy / GDPR compliance",
+        "de": "Datenschutzerklärung / DSGVO-Konformität",
+        "context": "Datenschutz"
+      },
+      {
+        "en": "cash discount (trade discount)",
+        "de": "Skonto (Rabatt)",
+        "context": "Kalkulation"
+      },
+      {
+        "en": "shipping delay / delivery delay",
+        "de": "Lieferverzug / Versandverzögerung",
+        "context": "Leistungsstörung"
+      },
+      {
+        "en": "out of stock / backorder",
+        "de": "nicht auf Lager / Nachlieferung",
+        "context": "Lager/Shop"
+      },
+      {
+        "en": "customs clearance / duties",
+        "de": "Zollabfertigung / Zölle",
+        "context": "International"
+      },
+      {
+        "en": "tracking number / parcel carrier",
+        "de": "Sendungsnummer / Paketdienst",
+        "context": "Fulfillment"
+      },
+      {
+        "en": "customer satisfaction (CSAT)",
+        "de": "Kundenzufriedenheit",
+        "context": "KuKo KPIs"
+      },
+      {
+        "en": "average order value (AOV)",
+        "de": "Durchschnittlicher Bestellwert",
+        "context": "Shop KPIs"
+      },
+      {
+        "en": "conversion rate (CR)",
+        "de": "Konversionsrate / Abschlussquote",
+        "context": "Analytics"
+      },
+      {
+        "en": "bounce rate",
+        "de": "Absprungrate",
+        "context": "Analytics"
+      },
+      {
+        "en": "return rate",
+        "de": "Retourenquote",
+        "context": "Controlling"
+      },
+      {
+        "en": "customer lifetime value (CLV)",
+        "de": "Kundenlebenszeitwert",
+        "context": "CRM"
+      },
+      {
+        "en": "contribution margin",
+        "de": "Deckungsbeitrag",
+        "context": "KLR"
+      },
+      {
+        "en": "break-even point",
+        "de": "Gewinnschwelle",
+        "context": "KLR"
+      },
+      {
+        "en": "fixed costs vs. variable costs",
+        "de": "Fixkosten vs. variable Kosten",
+        "context": "KLR"
+      },
+      {
+        "en": "cross-selling / upselling",
+        "de": "Querverkauf (Zubehör) / Höherverkauf",
+        "context": "Sortiment"
+      },
+      {
+        "en": "sustainable packaging / reusable box",
+        "de": "nachhaltige Verpackung / Mehrwegbox",
+        "context": "Umweltschutz"
+      },
+      {
+        "en": "accessibility (BFSG)",
+        "de": "Barrierefreiheit",
+        "context": "UX & Recht"
+      },
+      {
+        "en": "complaint vs. claim",
+        "de": "Beschwerde vs. Reklamation (Rechtsanspruch)",
+        "context": "Service"
+      },
+      {
+        "en": "escalation / supervisor",
+        "de": "Eskalation / Vorgesetzte(r)",
+        "context": "Service"
+      },
+      {
+        "en": "subscription cancellation button",
+        "de": "Kündigungsbutton (§ 312k BGB)",
+        "context": "E-Commerce Recht"
+      },
+      {
+        "en": "deposit (rental)",
+        "de": "Kaution (bei Vermietung)",
+        "context": "Re-Commerce"
+      }
+    ],
+    "usefulPhrases": [
+      {
+        "category": "Anrede & Dank",
+        "phrases": [
+          "Dear Mr./Ms. [Last Name],",
+          "Thank you for reaching out to Globetrader GmbH.",
+          "Thank you for bringing this matter to our attention."
+        ]
+      },
+      {
+        "category": "Entschuldigung & Empathie",
+        "phrases": [
+          "We sincerely apologize for the inconvenience caused.",
+          "We fully understand your frustration regarding the delayed delivery."
+        ]
+      },
+      {
+        "category": "Lösung & Handlung",
+        "phrases": [
+          "We have immediately arranged a replacement shipment free of charge.",
+          "Please find attached a prepaid return label for your convenience.",
+          "As a gesture of goodwill, we would like to offer you a 15 € voucher."
+        ]
+      },
+      {
+        "category": "Abschluss",
+        "phrases": [
+          "Please let us know if you need any further assistance.",
+          "Best regards / Kind regards, Your Globetrader Customer Service Team"
+        ]
+      }
+    ],
+    "emailTasks": [
+      {
+        "id": "eng-01",
+        "title": "Beschädigte Zelt-Lieferung (Replacement & Goodwill)",
+        "situation": "A UK customer (Ms. Claire Bennett, Order #GT-48291) writes that her newly delivered expedition tent arrived with a torn outer seam. She asks for an immediate replacement before her hiking trip next Friday.",
+        "requirements": [
+          "Apologize sincerely and show empathy",
+          "Confirm free replacement delivery via express shipping today",
+          "Send prepaid return label for the damaged item",
+          "Offer a 10 % goodwill voucher for her next order"
+        ],
+        "modelEmail": "Subject: Urgent Replacement for Your Order #GT-48291\n\nDear Ms. Bennett,\n\nThank you for contacting us. We sincerely apologize that your expedition tent arrived with a torn seam — this certainly does not meet our quality standards.\n\nSo that you are ready for your hiking trip next Friday, we have immediately dispatched a brand-new replacement tent via free express delivery (tracking number: EX-992014). It will arrive within 2 business days.\n\nAttached to this email, you will find a prepaid return label. Please simply hand the damaged tent over to any parcel shop within the next 14 days.\n\nAs a small apology for the inconvenience, please accept a 10 % goodwill voucher for your next purchase: OUTDOOR10.\n\nWe wish you a wonderful trip and remain at your disposal for any further questions.\n\nKind regards,\nYour Globetrader GmbH Customer Service Team"
+      },
+      {
+        "id": "eng-02",
+        "title": "Lieferverzug beim E-Bike-Zubehör (Shipping Delay)",
+        "situation": "Mr. Tom Miller (Order #GT-50112) ordered a bike rack 7 days ago (promised delivery: 3–4 business days). The supplier had a bottleneck. Offer either waiting 4 more days + 15 € store credit OR immediate cancellation & full refund.",
+        "requirements": [
+          "Explain delay transparently and apologize",
+          "Present both clear options (wait + 15 € credit vs. full refund)",
+          "Ask for a short reply to proceed immediately"
+        ],
+        "modelEmail": "Subject: Update on Your Order #GT-50112 – Bike Rack\n\nDear Mr. Miller,\n\nThank you for your patience and your inquiry regarding order #GT-50112. Due to an unexpected bottleneck at our supplier, your bike rack has unfortunately been delayed and could not be shipped within the promised 3–4 business days.\n\nWe sincerely apologize for this delay and would like to offer you two options:\n1. Keep your order: Your parcel will be shipped in 4 business days, and as compensation we will credit 15.00 € to your customer account.\n2. Cancel free of charge: We immediately cancel the order and issue a full refund to your original payment method.\n\nPlease reply briefly with your preferred option so we can process it right away.\n\nKind regards,\nYour Globetrader GmbH Customer Service Team"
+      },
+      {
+        "id": "eng-03",
+        "title": "Vermiet-Plattform: Kaution & Gutschrift vs. Erstattung",
+        "situation": "Ms. Laura Scott asks why her 150 € rental deposit hasn't been refunded yet (she returned the climbing gear 2 days ago) and asks if she can keep a voucher instead of a refund for a delayed GPS device.",
+        "requirements": [
+          "Confirm safe receipt & inspection within 48 hours and release of the 150 € deposit",
+          "Explain difference between store credit (voucher) and bank refund clearly",
+          "Confirm processing according to her preference"
+        ],
+        "modelEmail": "Subject: Your Rental Deposit & Compensation – Booking #RENT-772\n\nDear Ms. Scott,\n\nThank you for returning the climbing gear in excellent condition. Our quality check was completed today, and we have immediately released your 150.00 € deposit. Depending on your bank, the funds will appear on your account within 2–3 business days.\n\nRegarding the delayed GPS device, we gladly offer you a choice between a 25.00 € store credit (usable immediately for your next rental or purchase) or a direct 25.00 € bank refund.\n\nPlease let us know which option you prefer.\n\nBest regards,\nYour Globetrader GmbH Customer Service Team"
+      },
+      {
+        "id": "eng-04",
+        "title": "Widerrufsfrist abgelaufen — B2C-Kulanz oder Gewährleistung prüfen",
+        "situation": "A customer wants to withdraw from an order of hiking boots received 22 days ago because they do not fit comfortably. Explain politely that the 14-day statutory withdrawal period has expired, but offer an extended 30-day size exchange or store credit as goodwill.",
+        "requirements": [
+          "Politely point out the 14-day withdrawal period has passed",
+          "Offer constructive alternative (free size exchange or store voucher if unworn)",
+          "Maintain respectful, appreciative tone"
+        ],
+        "modelEmail": "Subject: Your Return Request – Order #GT-39840\n\nDear Customer,\n\nThank you for your message regarding the hiking boots from order #GT-39840.\n\nAs the 14-day statutory right of withdrawal expired last week, a standard cash refund is unfortunately no longer possible. However, customer satisfaction is very important to us. As long as the boots are unworn and in original condition, we are happy to offer you a free exchange for another size or a store credit for the full purchase price as a gesture of goodwill.\n\nJust reply to this email to receive your free return label.\n\nKind regards,\nYour Globetrader GmbH Customer Service Team"
+      },
+      {
+        "id": "eng-05",
+        "title": "B2B-Rechnungsreklamation (Missing Trade Discount)",
+        "situation": "A B2B partner (Nordic Trails Ltd.) complains that invoice #INV-2026-884 shows the full list price of 4,000 € instead of the agreed 10 % B2B trade discount (3,600 € net). Issue a corrected credit note / invoice.",
+        "requirements": [
+          "Verify customer account and confirm error transparently",
+          "Confirm corrected invoice over 3,600 € net and cancellation/credit note for difference",
+          "Confirm unchanged payment deadline"
+        ],
+        "modelEmail": "Subject: Corrected Invoice for #INV-2026-884\n\nDear Nordic Trails Team,\n\nThank you for pointing out the pricing discrepancy on invoice #INV-2026-884. After checking your customer profile, we confirm that your agreed 10 % B2B trade discount was mistakenly not applied.\n\nWe apologize for the oversight. Attached you will find a credit note for 400.00 € net along with the corrected invoice totaling 3,600.00 € net (plus applicable VAT). The 30-day payment term restarts from today's invoice date.\n\nThank you for your valued partnership.\n\nBest regards,\nGlobetrader GmbH B2B Accounting"
+      },
+      {
+        "id": "eng-06",
+        "title": "DSGVO Auskunfts- & Löschanfrage (GDPR Data Deletion)",
+        "situation": "A former customer requests deletion of all marketing and rental profile data under GDPR Art. 17. Explain what will be deleted immediately and note statutory tax retention periods for invoices.",
+        "requirements": [
+          "Confirm immediate deletion of newsletter/marketing and rental history data",
+          "Explain transparent exception for statutory commercial/tax retention (invoices) under HGB/AO",
+          "Confirm completion"
+        ],
+        "modelEmail": "Subject: Confirmation of Your Data Deletion Request (GDPR Art. 17)\n\nDear Customer,\n\nWe hereby confirm that we have processed your deletion request pursuant to Art. 17 GDPR. Your customer account, newsletter subscription, and marketing/rental history data have been permanently deleted from our active systems.\n\nPlease note that under German commercial and tax law (HGB / AO), we are legally required to archive existing order invoices for statutory retention periods; these documents are strictly locked against any marketing or operational use and will be automatically deleted once the legal period expires.\n\nKind regards,\nData Protection Team, Globetrader GmbH"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2207 @@
+[
+  {
+    "id": "fc-001",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was unterscheidet Multi-Channel, Cross-Channel und Omnichannel?",
+    "back": "Multi-Channel: Kanäle laufen parallel nebeneinander. Cross-Channel: Kanäle sind verknüpft (z. B. Click & Collect). Omnichannel: Nahtlose Integration über alle Touchpoints mit zentralem Bestand & CRM.",
+    "examHint": "Sommer 2026 GP 2.6 prüft genau diese Abgrenzung!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-002",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Welche 3 Vorteile und 3 Risiken hat der Verkauf über Marktplätze (z. B. Amazon) gegenüber dem eigenen Shop?",
+    "back": "Vorteile: Sofortige Reichweite, hohes Kundenvertrauen, geringe Einstiegskosten. Risiken: Hohe Provisionen, keine Hoheit über Kundendaten, starker Preis-/Buy-Box-Druck.",
+    "examHint": "Nenne immer Datenhoheit & Provisionen!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-003",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Welche Daten verwaltet das ERP-System im Gegensatz zum PIM-System?",
+    "back": "ERP: Preise, Bestände/Aufträge, Lieferanten, Debitoren/Kreditoren, Buchhaltung. PIM: Produktbeschreibungen, Attribute, Variantenstrukturen, Übersetzungen, Mediadaten für Kanäle.",
+    "examHint": "Stammdaten/ERP vs. Marketingdaten/PIM!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-004",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Wofür steht LVS/WMS und welche Daten liefert es dem Online-Shop?",
+    "back": "Lagerverwaltungssystem (Warehouse Management System): verwaltet exakte Lagerplätze, Chargen, Pick-Listen und aktuelle Echtzeit-Verfügbarkeiten (verhindert Überbuchung).",
+    "examHint": "Schnittstelle Shop ↔ ERP ↔ LVS ist Standardstoff.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-005",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was bedeutet 'Re-Commerce' und welche 3 Ausprägungen gibt es?",
+    "back": "Wiederverkauf gebrauchter oder aufbereiteter Waren: (1) Plattform kauft von Endkunden & verkauft aufbereitet weiter, (2) Vermittler für Händler-B-Ware, (3) Shop-Kategorie 'preloved goods'.",
+    "examHint": "Sommer 2026 GP Hauptthema!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-006",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Welche 3 operativen Besonderheiten erfordert Re-Commerce gegenüber Neuware?",
+    "back": "1. Individuelle Prüfung jedes Artikels auf Echtheit & Funktion. 2. Einzel-Preisbildung erst nach Zustandskontrolle. 3. Einzelne Fotografie/Zustandsbeschreibung im Shop.",
+    "examHint": "Sommer 2026 GP 1.4!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-007",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Gilt das Markenrecht auch als Verkaufsverbot für gebrauchte Originalware ohne Lizenz?",
+    "back": "Nein! Nach dem Erschöpfungsgrundsatz (§ 24 MarkenG) darf rechtmäßig im EWR in Verkehr gebrachte Originalware auch ohne Herstellerlizenz gebraucht weiterverkauft werden.",
+    "examHint": "Sommer 2026 GP 1.5 — beliebte Falle!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-008",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was ist der Unterschied zwischen Macro-Conversion und Micro-Conversion?",
+    "back": "Macro-Conversion = Hauptziel (Kaufabschluss / Lead). Micro-Conversion = messbarer Zwischenschritt davor (Produktansicht, Filterklick, Merkliste, In den Warenkorb).",
+    "examHint": "Winter 2025/26 GP 1.4 prüft 3 Micro-Conversions im Funnel.",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-009",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Wie berechnet man die Gesamt-Conversion-Rate (CR) eines Online-Shops?",
+    "back": "CR (%) = (Anzahl Kaufabschlüsse / Anzahl Sessions bzw. Visitors) × 100.",
+    "examHint": "Sommer 2026 GP 1.7.1: 1.748 / 63.574 = 2,75 %.",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-010",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was misst die Bounce Rate (Absprungrate) im Web-Analytics?",
+    "back": "Anteil der Besuche, bei denen Nutzer auf einer Seite einsteigen und den Shop ohne jede weitere Interaktion / Klick wieder verlassen.",
+    "examHint": "Hohe Bounce Rate deutet auf unpassenden Traffic oder schwache Landingpage hin.",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-011",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Wofür nutzt man Eye-Tracking und Heatmaps in der UX-Optimierung?",
+    "back": "Eye-Tracking (Blickverfolgung) zeigt mit Blickpfaden & Fixationen, was Nutzer zuerst sehen (F-Muster). Click-/Scroll-Heatmaps zeigen Klickdichte und Scrolltiefe auf der Seite.",
+    "examHint": "Hilft bei Platzierung des 'In den Warenkorb'-Buttons.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-012",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Welche 4 Maßnahmen verhindern Kaufabbrüche im Mobile Checkout?",
+    "back": "1. Gastbestellung ohne Kontozwang. 2. Fortschrittsbalken & Datensparsamkeit. 3. Große Touch-Buttons + Autofill + Live-Validierung (PLZ). 4. Beliebte Express-Wallets (PayPal, Apple Pay).",
+    "examHint": "Desktop vs. Mobile Funnel: Winter 2021/22 GP!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-013",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was ist der Unterschied zwischen Lastenheft und Pflichtenheft?",
+    "back": "Lastenheft (Auftraggeber): beschreibt WAS das System leisten soll (Anforderungen). Pflichtenheft (Auftragnehmer): beschreibt WIE die Anforderungen technisch umgesetzt werden.",
+    "examHint": "Eselsbrücke: L = Auftraggeber-Last, P = Dienstleister-Pflicht.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-014",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Nenne die 3 Rollen in Scrum und jeweils ihre Hauptaufgabe!",
+    "back": "Product Owner (Verantwortung für Product Backlog & Business Value), Scrum Master (Methodencoach, räumt Hindernisse aus), Entwicklerteam (selbstorganisierte Umsetzung im Sprint).",
+    "examHint": "Kommt häufig in GP 01 HK 06 dran.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-015",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Welche 4 Events finden in einem Scrum-Sprint statt?",
+    "back": "Sprint Planning (Planung), Daily Scrum (max. 15 Min. Abstimmung), Sprint Review (Präsentation des Increments für Stakeholder) und Sprint Retrospective (Prozessverbesserung im Team).",
+    "examHint": "Review = Produkt prüfen; Retro = Zusammenarbeit verbessern!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-016",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Welche 4 Kriterien entscheidet man bei einer Make-or-Buy-Analyse für einen Shop/Kanal?",
+    "back": "Kostenvergleich (Fix vs. variabel/Provision), Umsetzungsgeschwindigkeit (Time-to-Market), eigenes IT-Know-how/Ressourcen und strategische Unabhängigkeit/Datenhoheit.",
+    "examHint": "Immer mindestens ein qualitatives + ein quantitatives Kriterium nennen!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-017",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was unterscheidet EDI- und API-Schnittstellen im B2B-E-Commerce?",
+    "back": "EDI (Electronic Data Interchange) tauscht standardisierte Belege (Bestellung, Rechnung) im B2B aus; APIs (z. B. REST/JSON) ermöglichen Echtzeit-Abfragen von Bestand, Preis und Tracking.",
+    "examHint": "B2B-Einkauf nutzt oft auch OCI/PunchOut-Kataloge.",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-018",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was versteht man unter 'Repricing' auf Online-Marktplätzen?",
+    "back": "Automatisierte laufende Anpassung eigener Angebotspreise an Wettbewerbspreise (unter Berücksichtigung von Mindestmarge / Preisuntergrenze), um die Buy-Box zu gewinnen.",
+    "examHint": "Grenze ist immer die eigene Preisuntergrenze!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-019",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was bedeutet 'Taxonomie' und 'Produktattributierung' im Online-Vertrieb?",
+    "back": "Taxonomie = hierarchische Kategoriebaum-Struktur. Attributierung = strukturierte Merkmale (Farbe, Größe, Material, Watt) für Filter-Navigation, Suche und Marktplatz-Feeds.",
+    "examHint": "Schlechte Attribute erhöhen Null-Treffer & Retouren.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-020",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Welche 5 Kriterien umfasst ein SMARTes Projektziel?",
+    "back": "S = Spezifisch, M = Messbar, A = Attraktiv/Akzeptiert, R = Realistisch, T = Terminiert (mit festem Zieldatum).",
+    "examHint": "Winter 2025/26 GP 1.6!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-021",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was ist ein 'Single Sign-On' / Gastzugang im Checkout und warum Pflicht?",
+    "back": "Beim Gastzugang kann der Kunde ohne dauerhafte Kontoregistrierung bestellen — entspricht dem Prinzip der Datensparsamkeit (DSGVO) und senkt Checkout-Abbrüche massiv.",
+    "examHint": "Standard-Punkt in GP 01 / Teil 1.",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-022",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Welche Vorteile hat eine eigene Shopping-App gegenüber einer mobilen Website?",
+    "back": "Push-Benachrichtigungen für Retention, Nutzung von Gerätefunktionen (Kamera/Barcode-Scan, Biometrie), Offline-Merkzettel und höhere Markenloyalität.",
+    "examHint": "Nachteil: Hohe Entwicklungs-/Wartungskosten & Download-Hürde (Sommer 2023 GP).",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-023",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was bedeutet 'ROPO' im Multichannel-Vertrieb?",
+    "back": "Research Online, Purchase Offline: Kunde informiert sich im Online-Shop (Bewertungen, Filialbestand) und kauft anschließend im stationären Geschäft (Gegenteil: Showrooming).",
+    "examHint": "Sommer 2024 GP Aufg. 1!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-024",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Wie berechnet man den durchschnittlichen Warenkorbwert (AOV)?",
+    "back": "AOV = Gesamtumsatz / Anzahl der Bestellungen. Steigt der Umsatz trotz weniger Warenkörben, ist der AOV gestiegen (z. B. durch Cross-Selling/Versandfreigrenze).",
+    "examHint": "Sommer 2022 GP 1.1!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-025",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Welche 3 Risiken entstehen bei Einsatz externer Dienstleister (Outsourcing)?",
+    "back": "Abhängigkeit vom Anbieter (Vendor Lock-in), Kontroll- und Know-how-Verlust im eigenen Haus sowie Abstimmungs-/Datenschutzrisiken (AV-Vertrag nach Art. 28 DSGVO nötig!).",
+    "examHint": "Bei personenbezogenen Daten immer AVV nennen!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-026",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Welche 4 Aspekte gehören in die Kunden-Warenkorb-Transparenz vor dem Checkout?",
+    "back": "Endpreis inkl. USt., anfallende Versandkosten (oder Hinweis auf Freigrenze), voraussichtliche Lieferzeit und Änderungsmöglichkeit von Artikel/Menge.",
+    "examHint": "Rechtliche Vorgabe nach PAngV & BGB!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-027",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was ist 'Tunneling' im Checkout-Prozess?",
+    "back": "Ablenkungen (Header-Menü, Footer-Links, Werbebanner) werden im Checkout ausgeblendet, sodass der Nutzer fokussiert durch die Bestellschritte geführt wird.",
+    "examHint": "Erhöht die Checkout-Completion-Rate.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-028",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was bedeuten Geo-Tracking und geräteübergreifende Analytics-Auswertung?",
+    "back": "Geo-Tracking lokalisiert Besucher (Region/Land) für Sprache, Versandkosten und regionale Werbung. Endgeräte-Auswertung (Desktop/Mobile/Tablet) deckt UX-Probleme auf kleinen Screens auf.",
+    "examHint": "Winter 2021/22 GP: Mobile-Anteil steigt, CR sinkt ohne Optimierung.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-029",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was bedeutet 'Click & Collect' vs. 'Click & Reserve'?",
+    "back": "Click & Collect: Online kaufen & bezahlen, Abholung in der Filiale (Fernabsatzvertrag). Click & Reserve: Online unverbindlich reservieren, Prüfung und Kaufvertrag erst vor Ort in der Filiale.",
+    "examHint": "Rechtlicher Unterschied: Bei Reserve vor Ort kein Fernabsatz-Widerrufsrecht!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-030",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Welche Pflichtinhalte müssen direkt über dem Bestellbutton stehen (§ 312j BGB Button-Lösung)?",
+    "back": "Wesentliche Merkmale der Ware/Dienstleistung, Gesamtpreis (inkl. Steuern & Versandkosten), ggf. Laufzeit/Kündigungsbedingungen — Button eindeutig beschriftet z. B. 'Zahlungspflichtig bestellen'.",
+    "examHint": "Verstoß macht Vertrag nichtig!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-031",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Warum ist eine Analyse der internen Onsite-Suche so wertvoll?",
+    "back": "Zeigt konkrete Kundenwünsche in eigenen Worten, fehlende Synonyme und Sortimentslücken (hohe Null-Treffer-Quote = verschenkter Umsatz!).",
+    "examHint": "Teil von GP 01 & GP 02.",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-032",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Nenne 3 typische Zahlungsarten im E-Commerce und bewerte das Ausfallrisiko für den Händler!",
+    "back": "Vorkasse (0 % Risiko für Händler, aber Abbruchgefahr), Kauf auf Rechnung (hohe Conversion, aber Ausfallrisiko → Bonitätsprüfung nötig), Kreditkarte/Online-Bezahlsystem (sofortige Zahlungsgarantie gegen Gebühr).",
+    "examHint": "Unterschied Händler- vs. Kundensicht immer nennen.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-033",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Wann setzt ein Online-Shop eine 'Bonitätsprüfung' ein?",
+    "back": "Vor Freigabe risikobehafteter Zahlungsarten (Rechnungskauf, Lastschrift, Ratenkauf), automatisiert im Checkout anhand Score, Kaufhistorie und Adressplausibilität.",
+    "examHint": "Berechtigtes Interesse nach Art. 6 DSGVO + Info in Datenschutzerklärung.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-034",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was bedeutet 'Cost of Sale' im Marktplatz-/Kanalvergleich?",
+    "back": "Verhältnis aller kanalbezogenen Vertriebs- und Marketingkosten (z. B. Marktplatzprovision + Ads) zum erzielten Kanalumsatz in Prozent.",
+    "examHint": "Entspricht analog der KUR auf Kanalebene.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-035",
+    "category": "gp-01",
+    "akaCode": "GP 01",
+    "front": "Was unterscheidet B2B- von B2C-Anforderungen an einen Online-Shop?",
+    "back": "B2B: Nettopreise, individuelle Staffelpreise, Genehmigungs-Workflows, Nachbestelllisten/CSV-Upload, Kauf auf Ziel, kein gesetzliches Widerrufsrecht. B2C: Bruttopreise inkl. USt., 14 Tage Widerruf, Emotionalisierung.",
+    "examHint": "Sommer 2022 GP!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-036",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was bedeuten die 4 Buchstaben der SWOT-Analyse und welche Perspektiven trennt sie?",
+    "back": "Strengths (Stärken) & Weaknesses (Schwächen) = INTERN (im Unternehmen). Opportunities (Chancen) & Threats (Risiken) = EXTERN (Markt/Umwelt).",
+    "examHint": "Sommer 2026 GP 2.1 — niemals intern/extern verwechseln!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-037",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Welche 4 Strategietypen entstehen aus der SWOT-Matrix?",
+    "back": "SO (Stärken nutzen für Chancen = Offensiv), WO (Schwächen ausgleichen durch Chancen = Aufholen), ST (Risiken mit Stärken abwehren = Diversifikation), WT (Schwächen abbauen & Risiken vermeiden = Defensive).",
+    "examHint": "Sommer 2026 GP 2.2!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-038",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Grenze Marktpotenzial, Marktvolumen und Marktanteil exakt ab!",
+    "back": "Marktpotenzial = maximal mögliche Nachfrage des Gesamtmarktes. Marktvolumen = aktuell realisierter Gesamtumsatz aller Anbieter. Marktanteil = (Eigener Umsatz / Marktvolumen) × 100.",
+    "examHint": "Sommer 2026 GP 2.3!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-039",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Wie funktioniert eine Nutzwertanalyse (Scoring-Modell) in 4 Schritten?",
+    "back": "1. Kriterien definieren. 2. Gewichte festlegen (Summe = 100 % bzw. 1,0). 3. Alternativen je Kriterium bepunkten (z. B. 1–10). 4. Gewicht × Punktzahl je Alternative aufsummieren; höchster Wert gewinnt.",
+    "examHint": "Sommer 2025 GP!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-040",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Nenne Vor- und Nachteile der Nutzwertanalyse!",
+    "back": "Vorteile: Macht qualitative Faktoren (UX, Service, Marke) objektiv vergleichbar, hohe Transparenz. Nachteile: Subjektivität bei Kriterienwahl, Gewichtung und Punktevergabe.",
+    "examHint": "Klassische Anschlussfrage nach Rechentabelle!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-041",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Wie lautet das komplette Schema der Bezugskalkulation?",
+    "back": "Listeneinkaufspreis (LEP) − Lieferrabatt = Zieleinkaufspreis (ZEP) − Lieferskonto = Bareinkaufspreis (BEP) + Bezugskosten = Bezugspreis (Einstandspreis).",
+    "examHint": "Winter 2025/26 GP 2.4!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-042",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Wie rechnet man vom Bezugspreis weiter zum Bruttoverkaufspreis?",
+    "back": "Bezugspreis + Handlungskostenzuschlag = Selbstkostenpreis + Gewinnzuschlag = Barverkaufspreis (BVP). DANN Im Hundert: ZVP = BVP / (1 − Kundenskonto%), LVP_netto = ZVP / (1 − Kundenrabatt%), Brutto = LVP_netto × 1,19.",
+    "examHint": "Größte Rechenfalle: Skonto & Rabatt IM Hundert rechnen!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-043",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Wann setzt man die Vorwärts-, Rückwärts- bzw. Differenzkalkulation ein?",
+    "back": "Vorwärts: Einkaufspreis bekannt → Verkaufspreis gesucht. Rückwärts: Marktpreis vorgegeben → max. zulässiger Einkaufspreis gesucht. Differenz: Einkaufs- UND Verkaufspreis fix → erzielbarer Gewinn (€ / %) gesucht.",
+    "examHint": "Alle 3 im Sommer 2024 / Winter 2025/26 wichtig.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-044",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was bedeutet 'Dynamic Pricing' und welche Faktoren beeinflussen es?",
+    "back": "Automatisierte, zeitnahe Preisanpassung basierend auf Nachfrage, Tageszeit/Wochentag, Wettbewerberpreisen, Lagerbestand, Retourenquote und Saison/Wetter.",
+    "examHint": "Untergrenze bleibt die Preisuntergrenze; Transparenz nach PAngV beachten.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-045",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was unterscheidet Sortimentsbreite und Sortimentstiefe?",
+    "back": "Sortimentsbreite = Anzahl unterschiedlicher Produktgruppen/-kategorien (z. B. Zelte, Schuhe, Jacken). Sortimentstiefe = Anzahl der Varianten/Modelle/Größen innerhalb einer Gruppe.",
+    "examHint": "Winter 2025/26 GP 2.3!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-046",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Erkläre Kernsortiment, Randsortiment und NOS-Ware!",
+    "back": "Kernsortiment: Hauptumsatzträger / Profilprodukte. Randsortiment: ergänzende Zusatz-/Saisonartikel. NOS (Never-Out-of-Stock): ganzjährig geführte Standardartikel mit stets verfügbarem Bestand.",
+    "examHint": "Typische Sortimentsbegriffe in GP 02.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-047",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was bedeuten horizontale, vertikale und laterale Diversifikation?",
+    "back": "Horizontal: neue Produkte auf gleicher Wirtschaftsstufe (Outdoorhändler ergänzt Fahrräder). Vertikal: vor-/nachgelagerte Stufe (eigene Produktion / Re-Commerce). Lateral: völlig branchenfremdes Gebiet.",
+    "examHint": "Wird auch bei Sortimentsstrategien geprüft.",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-048",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Welche 4 Felder hat die Renner-Penner-Analyse (Sortimentsportfolio)?",
+    "back": "Renner (hoher Umsatz, schneller Umschlag), Gewinner (hohe Marge/Umsatz, moderater Bestand), Schläfer (niedriger Umsatz, kleiner Bestand), Penner (niedriger Umsatz, hoher Bestand = Kapitalbindung!).",
+    "examHint": "Sommer 2025 GP Aufg. 2!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-049",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was muss man vor einer Produktelimination (Streichung eines Penner-Artikels) unbedingt prüfen?",
+    "back": "Verbundeffekte (Cross-Selling / Lockartikel: Kaufen Kunden teure Hauptprodukte nur wegen dieses Zubehörs?), Restbestandsverwertung sowie vertragliche Lieferpflichten.",
+    "examHint": "Niemals blind allein nach negativem Einzel-DB eliminieren!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-050",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Worauf muss man bei der Durchführung eines validen A/B-Tests achten?",
+    "back": "Nur ein Merkmal variieren, Nutzer zufällig und zeitgleich aufteilen (Kontroll- vs. Testgruppe), vorab klare Hypothese & KPI definieren, statistische Signifikanz (Stichprobengröße) abwarten.",
+    "examHint": "Sommer 2022 / Winter 2025/26!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-051",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was unterscheidet einen A/B-Test von einem Multivariaten Test (MVT)?",
+    "back": "A/B-Test vergleicht zwei komplette Seitenvarianten (meist 1 Element geändert). MVT testet mehrere Elemente gleichzeitig in allen Kombinationen — braucht aber deutlich mehr Traffic für Signifikanz.",
+    "examHint": "Bei wenig Traffic immer A/B statt MVT wählen!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-052",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was bedeutet 'statistische Signifikanz' beim A/B-Testing?",
+    "back": "Die Wahrscheinlichkeit, dass ein beobachteter Unterschied zwischen Variante A und B (z. B. +0,5 % CR) tatsächlich auf die Änderung zurückgeht und nicht bloß Zufall ist (meist ≥ 95 % Konfidenzniveau).",
+    "examHint": "Vor Erreichen der Signifikanz keinen Gewinner küren!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-053",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was sind 'Null-Treffer-Anzeigen' und '404-Meldungen' in der Qualitätssicherung?",
+    "back": "Null-Treffer: Kunde sucht im Shop, erhält aber 0 Ergebnisse (Synonyme/Fehlertoleranz fehlen oder Ware ausverkauft). 404-Meldung: Aufgerufene URL existiert nicht mehr (301-Redirect nötig!).",
+    "examHint": "AKA GP 02 HK 03 Qualitätssicherung!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-054",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Welche Vorteile hat Cross-Selling vs. Upselling?",
+    "back": "Cross-Selling: passende Ergänzungsprodukte anbieten (Zelt → Isomatte/Schlafsack). Upselling: höherwertiges Modell mit besserer Marge empfehlen (Einstiegs-Zelt → Expeditionszelt).",
+    "examHint": "Erhöhen direkt den Warenkorbwert (AOV)!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-055",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was besagt der Unterschied zwischen Primär- und Sekundärforschung?",
+    "back": "Primärforschung (Field Research): Erhebung neuer Originaldaten speziell für die eigene Frage (Kundenumfrage, A/B-Test). Sekundärforschung (Desk Research): Auswertung bereits vorhandener Daten (Statista, bevh, eigene ERP-Historie).",
+    "examHint": "Sommer 2026 GP 2.4!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-056",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Wie berechnet man die Handelsspanne in Prozent?",
+    "back": "Handelsspanne (%) = ((Netto-Verkaufspreis − Einstands-/Bezugspreis) / Netto-Verkaufspreis) × 100 (Rohgewinn bezogen auf den Verkaufspreis).",
+    "examHint": "Sommer 2026 GP 1.3 — nicht mit Kalkulationszuschlag (auf Bezugspreis!) verwechseln!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-057",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was ist der Unterschied zwischen Kalkulationszuschlag und Handelsspanne?",
+    "back": "Kalkulationszuschlag bezieht die Differenz auf den Bezugspreis ((VK − BP) / BP × 100); die Handelsspanne bezieht sie auf den Netto-Verkaufspreis ((VK − BP) / VK × 100).",
+    "examHint": "Daher ist die Handelsspanne immer kleiner als der Kalkulationszuschlag!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-058",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Wann bietet sich Bündelung (Product Bundling) im Sortiment an?",
+    "back": "Um Penner-Artikel gemeinsam mit Rennern abzuverkaufen, die Vergleichbarkeit bei Preissuchmaschinen zu reduzieren und den durchschnittlichen Warenkorbwert zu steigern.",
+    "examHint": "Typische Sortimentsmaßnahme.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-059",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Welche 3 Risiken hat eine zu starke Sortimentserweiterung (zu große Breite/Tiefe)?",
+    "back": "Hohe Kapitalbindung und Lagerkosten, steigende Komplexität im Einkauf/PIM, Kannibalisierungseffekte zwischen eigenen Artikeln und Verunsicherung der Kunden (Paradox of Choice).",
+    "examHint": "Ausgewogenheit in GP 02!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-060",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Welche Faktoren umfasst ein quantitativer vs. qualitativer Angebotsvergleich bei Lieferanten?",
+    "back": "Quantitativ (rechenbar): Bezugspreis, Rabatt, Skonto, Bezugskosten, Zahlungsziel. Qualitativ (nicht direkt in €): Lieferzuverlässigkeit, Produktqualität, Nachhaltigkeitszertifikate, Kulanz/Service.",
+    "examHint": "Ergänzt sich ideal mit Nutzwertanalyse.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-061",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was ist 'Dropshipping' (Streckengeschäft) im Distributionsmix?",
+    "back": "Händler verkauft Ware im eigenen Shop, hält aber keinen eigenen Bestand: Der Hersteller/Großhändler versendet direkt an den Endkunden (geringes Lagerrisiko, aber weniger Kontrolle über Lieferzeit & Verpackung).",
+    "examHint": "Teil des Distributionsmix (ab Lager, Filiale, Hersteller, Großhändler).",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-062",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Welche Kennzahl zeigt die Bestellstruktur 'Einpöster (Single-Liner)' vs. 'Mehrpöster'?",
+    "back": "Einpöster = Bestellung mit nur 1 Artikelposition (niedrige Kommissionierzeit, aber oft niedrigerer DB durch Versandkosten). Mehrpöster = mehrere Artikel (höherer AOV, Risiko von Sendungsteilung).",
+    "examHint": "Sendungsteilung erhöht Verpackungs-/Versandkosten und CO2.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-063",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was versteht man unter 'Verknappung und Befristung' als verkaufsfördernde Maßnahme?",
+    "back": "Hinweise wie 'Nur noch 3 auf Lager' oder 'Angebot endet in 4 Stunden' erzeugen Dringlichkeit (Scarcity). Rechtlich nach UWG dürfen sie aber niemals erfunden/fake sein!",
+    "examHint": "Fake-Countdowns sind abmahnfähige Irreführung (§ 5 UWG)!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-064",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Wie berechnet man die 'Optimale Bestellmenge' im Grundgedanken?",
+    "back": "Zielkonflikt zwischen Bestellkosten (sinken pro Stück bei großen Mengen) und Lagerhaltungskosten (steigen bei großen Beständen) — Optimum liegt beim Minimum der Gesamtkosten.",
+    "examHint": "AKA Teil 1 / GP 02 Nachfrageermittlung.",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-065",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was ist ein 'Sortimentswechsel / Saisonbereinigung'?",
+    "back": "Planmäßiges Ausphasen auslaufender Saisonartikel (z. B. Sommer-Zelte im Herbst über Outlet/Rabatt) und Einphasen der Nachfolgeserie, um Abschreibungsrisiken im Lager zu minimieren.",
+    "examHint": "Verbindung zu outlet.globetrader.de!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-066",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Warum führt zu hohe Variantenvielfalt im Shop manchmal zu sinkender Conversion Rate?",
+    "back": "Zu viele fast identische Varianten ohne klare Vergleichshilfe überfordern Kunden (Choice Overload) — Abhilfe schaffen Vergleichstabellen, 'Bestseller'-Badges und geführte Produktfinder.",
+    "examHint": "UX-Schnittstelle GP 01/02.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-067",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Welche Vorteile hat eine eigene Eigenmarke (Private Label) für Globetrader?",
+    "back": "Höhere Handelsspanne/Deckungsbeitrag, kein direkter Preisvergleich auf Preissuchmaschinen, stärkere Markenbindung und Kontrolle über Nachhaltigkeitsstandards.",
+    "examHint": "Winter 2025/26 WiSo: Eigenmarke Outdoor-Bekleidung.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-068",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was zeigt eine ABC-Analyse im Sortiment?",
+    "back": "A-Artikel (~70–80 % Umsatz bei ~10–20 % der Artikel), B-Artikel (~15–20 % Umsatz), C-Artikel (~5 % Umsatz bei vielen Artikeln → Standardisierung/Elimination prüfen).",
+    "examHint": "Pendant zur ABC-Kundenanalyse!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-069",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Wie hängt das PIM-System mit dem Markterfolg eines Produktlaunchs zusammen?",
+    "back": "Vollständige, konsistente, SEO-optimierte Produktdaten, Maße und Bilder im PIM verhindern Null-Treffer, stärken das Google-Ranking und senken Retouren wegen falscher Erwartungen.",
+    "examHint": "Qualitätskontrolle von Produktdaten!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-070",
+    "category": "gp-02",
+    "akaCode": "GP 02",
+    "front": "Was ist bei 'Labortests' (Usability-Lab) gegenüber Online-A/B-Tests anders?",
+    "back": "Labortest: wenige Probanden lösen unter Beobachtung Aufgaben (qualitatives 'Warum?' hinter Problemen). A/B-Test: tausende echte Shop-Besucher liefern statistisch belastbare Zahlen ('Was?' funktioniert besser).",
+    "examHint": "GP 02 HK 02 Testmethoden unterscheiden!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-071",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was unterscheidet Push-Marketing und Pull-Marketing im Online-Marketing?",
+    "back": "Pull: Kunde sucht aktiv (SEO, Google-Suchanzeigen/SEA, Content-Marketing, Preisvergleichsportale). Push: Unternehmen spricht Nutzer proaktiv an (Social Ads, Display-Banner, Newsletter, Retargeting).",
+    "examHint": "Winter 2024/25 GP Aufg. 3!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-072",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Wie unterscheidet sich SEO von SEA innerhalb von SEM?",
+    "back": "SEM (Search Engine Marketing) = Oberbegriff. SEO = unbezahlte organische Optimierung (Technik, Content, Backlinks — langfristig). SEA = bezahlte Suchmaschinenwerbung (Google Ads per CPC-Auktion — sofort wirksam).",
+    "examHint": "Niemals SEO als kostenlos bezeichnen — es kostet Zeit/Content!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-073",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Wie funktionieren die 4 wichtigsten Abrechnungsmodelle CPM, CPC, CPL und CPO?",
+    "back": "CPM/TKP = je 1.000 Impressions (Reichweite); CPC = je Klick (Traffic); CPL = je qualifizierter Kontakt/Lead; CPO/CPA = je Kaufabschluss (geringstes Kostenrisiko für Shop).",
+    "examHint": "Sommer 2026 GP 3.6 prüft dies direkt!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-074",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Wie berechnet man CPM (Tausenderkontaktpreis), CPC und CPO?",
+    "back": "CPM = (Werbekosten / Impressions) × 1.000; CPC = Werbekosten / Klicks; CPO = Werbekosten / Bestellungen.",
+    "examHint": "Beim CPM Faktor 1.000 nicht vergessen!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-075",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Wie lauten die Formeln für CTR, ROAS und KUR?",
+    "back": "CTR (%) = (Klicks / Impressions) × 100; ROAS = Werbeumsatz / Werbekosten; KUR (%) = (Werbekosten / Werbeumsatz) × 100.",
+    "examHint": "Sommer 2024 GP + Sommer 2026 GP 3.3 & 3.7!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-076",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Wie berechnet man den maximal akzeptablen CPC aus KUR, AOV und CR?",
+    "back": "Max. CPC = (Max. KUR × AOV) × Conversion Rate. Beispiel Sommer 2026: 20 % × 120 € × 4 % = 0,96 €.",
+    "examHint": "Originalaufgabe Sommer 2026 GP 3.7!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-077",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was ist 'Retargeting' und welches Risiko droht bei Übertreibung?",
+    "back": "Wiederansprache von Shop-Besuchern (z. B. Warenkorbabbrechern) auf anderen Websites/Social Media. Risiko: Reaktanz (Nerv-Effekt, Marken-Schaden) → Gegenmaßnahme: Frequency Capping + Ausschluss bereits gekaufter Artikel!",
+    "examHint": "GP 03 HK 04: Reaktanz beobachten!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-078",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was beschreibt die 'Customer Journey' und welche Phasen gibt es typischerweise?",
+    "back": "Alle Berührungspunkte (Touchpoints) eines Kunden mit einer Marke vor, während und nach dem Kauf: Awareness (Aufmerksamkeit) → Consideration (Abwägung) → Conversion (Kauf) → Retention (Bindung/Service).",
+    "examHint": "Sommer 2024 GP Aufg. 1!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-079",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Welche 5 Attributionsmodelle solltest du für die Prüfung kennen?",
+    "back": "Last-Click (100 % letzter Kontakt), First-Click (100 % erster), Linear (gleich verteilt), Time-Decay (zeitlich absteigend zu älteren), Positionsbasiert/Badewanne (z. B. 40 % First / 40 % Last / 20 % Mitte).",
+    "examHint": "GP 03 HK 04!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-080",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Warum verzerrt 'Last-Click-Attribution' oft die Budgetverteilung?",
+    "back": "Sie gibt 100 % des Erfolgs dem letzten Touchpoint (z. B. Markensuche oder Gutschein-Seite) und unterbewertet vorbereitende Awareness-Kanäle (Social/Video/Blog).",
+    "examHint": "Folge: Awareness-Budgets würden fälschlicherweise gestrichen!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-081",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Welche Kennzahl misst den Erfolg beim E-Mail-Marketing und was ist die Bounce Rate?",
+    "back": "Öffnungsrate (Open Rate), Klickrate (CTR bezogen auf zugestellte Mails!), Conversion Rate und Abmelderate. Bounce Rate = Anteil unzustellbarer E-Mails (Hard vs. Soft Bounce).",
+    "examHint": "Sommer 2026 GP 3.3 & 3.4!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-082",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Unterscheide Hard Bounce und Soft Bounce!",
+    "back": "Hard Bounce: Dauerhafte Unzustellbarkeit (Adresse existiert nicht / Tippfehler → sofort löschen!). Soft Bounce: Temporäre Störung (Postfach voll, Server down → später erneut versuchen).",
+    "examHint": "Sommer 2026 GP 3.4!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-083",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was muss bei der Newsletter-Anmeldung (Opt-in) rechtlich zwingend beachtet werden (§ 7 UWG, DSGVO)?",
+    "back": "Ausdrückliche, aktive Einwilligung (keine vorangekreuzte Checkbox), klare Zweckbeschreibung, Protokollierung per Double-Opt-In-Verfahren (DOI) und Abmeldelink + Impressum in jeder Mail.",
+    "examHint": "Ausnahme § 7 Abs. 3 UWG für Bestandskunden ist sehr eng!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-084",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Wann darf man Bestandskunden ohne explizite Einwilligung per E-Mail bewerben (§ 7 Abs. 3 UWG)?",
+    "back": "Nur wenn alle 4 Bedingungen erfüllt sind: (1) Adresse beim Verkauf erhalten, (2) Werbung nur für eigene ähnliche Waren, (3) Kunde hat nicht widersprochen, (4) bei Erhebung & jeder Mail klar auf kostenloses Widerspruchsrecht hingewiesen.",
+    "examHint": "Sehr beliebte UWG-Prüfungsfrage!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-085",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was ist 'Brand Bidding' im SEA und wann wird es rechtswidrig?",
+    "back": "Buchen fremder Markennamen als Google-Ads-Keyword. Im Anzeigentext darf die fremde Marke grds. nicht erscheinen und Nutzer dürfen nicht über die Herkunft getäuscht werden (MarkenG / UWG!).",
+    "examHint": "GP 03 HK 06!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-086",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was kennzeichnet 'Content-Marketing' gegenüber klassischer Produktwerbung?",
+    "back": "Liefert kostenlose, nützliche, beratende oder unterhaltende Inhalte (Ratgeber, Packlisten, Touren-Videos), um Vertrauen aufzubauen, SEO-Traffic zu gewinnen und Pull-Nachfrage zu erzeugen.",
+    "examHint": "Langfristiges Instrument für Pull & Bindung.",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-087",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was sind 'Landingpages' und wie optimiert man sie für bezahlte Anzeigen?",
+    "back": "Spezielle Zielseiten genau passend zur Anzeige (Message Match!): klare Headline, Fokus auf ein Angebot, wenig Ablenkung, Trust-Signale, schnelle Ladezeit, klarer Call-to-Action (CTA).",
+    "examHint": "Steigert Google-Ads-Qualitätsfaktor und senkt CPC!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-088",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was bedeutet 'Viewability' im Display-Marketing?",
+    "back": "Sichtbarkeit einer Werbeanzeige (z. B. nach IAB-Standard: mindestens 50 % der Werbefläche mind. 1 Sekunde im sichtbaren Browserbereich — Above the Fold).",
+    "examHint": "GP 03 HK 03: Platzierung im sichtbaren Bereich prüfen!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-089",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Welche Werbeformate im Display/Social-Bereich nennt der AKA-Katalog?",
+    "back": "Klassischer Banner (Leaderboard/Rectangle), Skyscraper (hochkant rechts), Carousel (mehrere wischbare Produktkarten), Video-Ads (z. B. Reels/TikTok) und Native Ads.",
+    "examHint": "Immer technische Vorgaben (Pixel/Dateigröße/Aspect Ratio) beachten!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-090",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Welche 3 Marketing-Maßnahmen eignen sich gezielt für Bestandskundenbindung vs. Kundenreaktivierung?",
+    "back": "Bindung: VIP-Newsletter, Treuepunkte, personalisiertes Cross-Selling. Reaktivierung: automatische Win-back-Mail nach X Tagen Inaktivität + zeitlich begrenzter Rückkehr-Gutschein.",
+    "examHint": "GP 03 HK 01!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-091",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was ist 'Produktdatenmarketing' (Feed-Marketing)?",
+    "back": "Optimierung und Ausspielung strukturierter Produktfeeds (Titel, GTIN, Preis, Verfügbarkeit, Bild) an Preisvergleichsportale, Google Shopping, Affiliates und Marktplätze.",
+    "examHint": "Qualität der PIM-Daten bestimmt direkt die Klickrate!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-092",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Warum müssen Influencer-Posts und gesponserte Artikel klar gekennzeichnet werden?",
+    "back": "Nach § 5a Abs. 4 UWG ist nicht erkennbare kommerzielle Werbung (Schleichwerbung) unzulässig — Kennzeichnung z. B. mit 'Werbung' oder 'Anzeige' gleich zu Beginn erforderlich.",
+    "examHint": "Winter 2022/23 GP Influencer-Thema!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-093",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was versteht man unter 'Regionalem Online-Marketing' (Local SEO / Geo-Targeting)?",
+    "back": "Gezielte Ansprache von Nutzern im Einzugsgebiet einer Filiale über Google Unternehmensprofil, lokale Keywords ('Outdoor Shop Köln') und umkreisbezogene Ads (ROPO-Förderung).",
+    "examHint": "Ideal für Multichannel-Händler wie Globetrader (2 Filialen!).",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-094",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was sind 'Anstoßketten' (Marketing Automation / Trigger-Mails)?",
+    "back": "Automatisierte, ereignisgesteuerte Kommunikationsstrecken (z. B. Warenkorbabbruch → Erinnerung nach 2 Std.; Erstkauf → Pflege-Tipps nach 7 Tagen; Kaufjubiläum → Gutschein).",
+    "examHint": "Erhöht Relevanz & CLV bei minimalem manuellen Aufwand.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-095",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Welche rechtlichen Vorgaben gelten für Gewinnspiele und Gutscheine im Marketing?",
+    "back": "Klare Teilnahmebedingungen, keine Kopplung von Einwilligungspflicht an Gewinnspiel (Kopplungsverbot DSGVO beachten!), klare Einlösebedingungen/Mindestbestellwert und Gültigkeitsdauer bei Gutscheinen.",
+    "examHint": "Abmahngefahr nach UWG prüfen!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-096",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was ist 'Benchmarking' im Online-Marketing (und wie führt man es durch)?",
+    "back": "Systematischer Leistungsvergleich mit führenden Wettbewerbern oder Branchenstandards (z. B. Testbestellungen, Preis-/Sortimentsvergleich, Sichtbarkeitsindex), um Optimierungspotenziale zu erkennen.",
+    "examHint": "Sommer 2026 GP 4.1!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-097",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Warum sinkt der Werbewert ohne sauberes Consent-Tracking (Cookie-Verlust) und was hilft?",
+    "back": "Lehnen Nutzer Tracking-Cookies ab (§ 25 TDDDG), fehlen Daten für Retargeting und Attribution. Lösungen: First-Party-Daten (Kundenkonto/Newsletter), Server-Side-Tracking, UTM-Codes & Gutscheincodes.",
+    "examHint": "Aktueller Trend für 2027!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-098",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Welche Kennzahlen zeigen bei einer Video-Kampagne eher Awareness vs. Abverkauf?",
+    "back": "Awareness: Video Views, Reichweite, View-Through-Rate (VTR), CPM. Abverkauf/Performance: CTR, CPO, Conversion Rate, ROAS und KUR.",
+    "examHint": "Zielgruppen- & zielgerechte KPI-Wahl!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-099",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was bedeutet 'Frequency Capping' im Mediaplan?",
+    "back": "Begrenzung, wie oft ein einzelner Nutzer dieselbe Werbeanzeige innerhalb eines Zeitraums (z. B. max. 3× pro Woche) sieht — verhindert Streuverluste und Reaktanz.",
+    "examHint": "Schützt Budget und Markenimage.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-100",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Wie berechnet man den maximal möglichen CPO eines Neukunden unter Einbeziehung des CLV?",
+    "back": "Wenn der erste Kauf nur geringen DB liefert, aber Folgekauf-Wahrscheinlichkeit (CLV) hoch ist, kann max. CPO bis zum erwarteten Gesamt-CLV (minus Zielrendite) angesetzt werden.",
+    "examHint": "GP 03 HK 05: CLV in Werbeerfolgsrechnung einbeziehen!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-101",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was ist der Unterschied zwischen CPM- und CPC-Abrechnung beim Risiko?",
+    "back": "Bei CPM trägt der Werbetreibende das Klickrisiko (zahlt auch bei 0 Klicks). Bei CPC zahlt er nur bei tatsächlichem Klick auf die Anzeige (Publisher trägt Aufmerksamkeitsrisiko).",
+    "examHint": "Wird gern bei Abrechnungsmodellen gefragt.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-102",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Wie lassen sich Newsletter-Empfänger für 'preloved goods' sinnvoll im CRM segmentieren?",
+    "back": "Nach bisheriger Preisklasse/Umsatz, Kaufhäufigkeit (Stammkundenvertrauen), gespeicherten Merklisten-Artikeln, Kategorie-Interesse und Nachhaltigkeitsaffinität.",
+    "examHint": "Sommer 2026 GP 3.2!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-103",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Welche Gefahr entsteht bei 'Testbestellungen' beim Wettbewerber?",
+    "back": "Nützlich fürs Benchmarking (Lieferzeit, Verpackung, Follow-up-Mails), aber niemals unlauter behindern oder massenhaft zum Schaden des Wettbewerbers bestellen und widerrufen (§ 4 UWG!).",
+    "examHint": "GP 03 HK 07 Benchmarking!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-104",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Was ist der Unterschied zwischen 'Auktionspreis (Max CPC)' und tatsächlichem Klickpreis bei Google Ads?",
+    "back": "Beim Zweitpreis-/Auktionsmodell zählt neben dem Maximalgebot der Qualitätsfaktor (Anzeigenrelevanz + Landingpage-UX); man zahlt nur so viel, um den Rang knapp vor dem Nächstplatzierten zu halten.",
+    "examHint": "Landingpage-Qualität spart bares Werbegeld!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-105",
+    "category": "gp-03",
+    "akaCode": "GP 03",
+    "front": "Wann sollte ein Online-Shop eine Kampagne trotz gutem ROAS von 5,0 stoppen?",
+    "back": "Wenn die entsprechende Produktgruppe nur 15 % Deckungsbeitragsmarge hat: ROAS 5,0 entspricht KUR 20 % — das Unternehmen verliert pro Bestellung 5 % des Umsatzes!",
+    "examHint": "Goldene Regel: KUR < DB-Marge!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-106",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wie berechnet man Stückdeckungsbeitrag (db), Gesamtdeckungsbeitrag (DB) und Betriebsergebnis?",
+    "back": "db = Nettoverkaufspreis (p) − variable Stückkosten (kv). DB = db × Absatzmenge (x). Betriebsergebnis = DB − Fixkosten (Kf).",
+    "examHint": "Sommer 2023 & Winter 2024/25 GP!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-107",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wie lautet die Break-Even-Point-Formel und welche Rundungsregel gilt zwingend?",
+    "back": "BEP (Menge) = Fixkosten (Kf) / Stückdeckungsbeitrag (db). BEP (Umsatz) = BEP (Menge) × Netto-Preis. Ergebnis bei Stückzahlen IMMER auf die nächste ganze Zahl AUFRUNDEN!",
+    "examHint": "Bei Abrundung blieben Fixkosten ungedeckt (= Verlust)!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-108",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Unterscheide kurzfristige und langfristige Preisuntergrenze!",
+    "back": "Kurzfristige PUG = variable Stückkosten (kv; db = 0 — deckt keine Fixkosten, nur vorübergehend bei freier Kapazität). Langfristige PUG = volle Stückkosten (kv + Kf/x = Selbstkostenpreis).",
+    "examHint": "Sommer 2023 GP: 67,00 €!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-109",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Welche 2 Fehler passieren bei der Deckungsbeitragsrechnung in IHK-Klausuren am häufigsten?",
+    "back": "1. Bruttoverkaufspreis statt Nettopreis genommen (19 % USt. mit / 1,19 herausrechnen!). 2. Retourenmenge vergessen von der Absatzmenge abzuziehen!",
+    "examHint": "Sommer 2023 GP 4.1 & 4.4 exakt diese beiden Fallen!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-110",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wie berechnet man den Fixkostendeckungsgrad in %?",
+    "back": "(Gesamtdeckungsbeitrag DB / Fixkosten Kf) × 100. Unter 100 % macht das Unternehmen Verlust, über 100 % Gewinn.",
+    "examHint": "Sommer 2026 GP 4.5: 30.000 / 75.000 = 40 %!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-111",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Was bedeutet 'Fixkostendegression'?",
+    "back": "Bei steigender Auslastung/Menge (z. B. mehr gefahrene km oder Bestellungen) verteilen sich die konstanten Fixkosten auf mehr Einheiten — die Fixkosten pro Stück sinken!",
+    "examHint": "Sommer 2026 GP 4.2!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-112",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wie hängen Deckungsbeitrag, Fixkosten und Betriebsgewinn zusammen, wenn ein Preis gesenkt werden soll?",
+    "back": "Bei konstanter Menge und Kosten entspricht der maximal akzeptable Gewinnrückgang exakt dem zulässigen Erlös-/Deckungsbeitragsrückgang (ΔGewinn / Absatzmenge = max. Preissenkung je Stück).",
+    "examHint": "Winter 2024/25 GP 4.2!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-113",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wie unterscheidet sich Vollkostenrechnung von Teilkostenrechnung?",
+    "back": "Vollkostenrechnung verteilt ALLE Kosten (fix + variabel) über Kostenarten → Kostenstellen (BAB) → Kostenträger auf Produkte (Gefahr: falsche Preisentscheidungen bei Fixkostenumlage!). Teilkostenrechnung trennt fix/variabel (DB-Rechnung).",
+    "examHint": "Für kurzfristige Zusatzaufträge & PUG ist Teilkosten überlegen.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-114",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Welche 3 Stufen durchläuft die Vollkostenrechnung?",
+    "back": "1. Kostenartenrechnung (Welche Kosten sind entstanden?), 2. Kostenstellenrechnung (Wo sind sie entstanden — Gemeinkosten per BAB?), 3. Kostenträgerrechnung (Wofür? — Preiskalkulation).",
+    "examHint": "Basiswissen KLR GP 04.",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-115",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wie lauten die Formeln für Liquidität 1. und 2. Grades?",
+    "back": "Liq. 1 (%) = (Flüssige Mittel / kurzfr. Verbindlichkeiten) × 100. Liq. 2 (%) = ((Flüssige Mittel + kurzfr. Forderungen) / kurzfr. Verbindlichkeiten) × 100 (Ziel ≥ 100 %).",
+    "examHint": "Vorräte gehören erst in Liquidität 3. Grades!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-116",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wie berechnet man Eigenkapitalrentabilität und Umsatzrentabilität?",
+    "back": "EK-Rentabilität (%) = (Gewinn / Eigenkapital) × 100. Umsatzrentabilität (%) = (Gewinn / Netto-Umsatz) × 100.",
+    "examHint": "Winter 2024/25 GP!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-117",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Nenne die 6 Schritte des Controlling-Regelkreises (Soll-Ist-Abweichungsanalyse) in richtiger Reihenfolge!",
+    "back": "1. Sollwerte zusammenstellen → 2. Istwerte erfassen → 3. Abweichungen erkennen → 4. Abweichungsursachen ermitteln → 5. Korrekturmaßnahmen entscheiden → 6. Korrekturmaßnahmen durchführen.",
+    "examHint": "Originalaufgabe Sommer 2026 GP 4.3!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-118",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Grenze Brutto-Nachfrage, Brutto-Umsatz und Netto-Umsatz exakt ab!",
+    "back": "Brutto-Nachfrage = alle eingegangenen Bestellungen. Minus Stornos (vor Versand) = Brutto-Umsatz (versendet). Minus Retouren/Widerrufe = Netto-Umsatz (tatsächlich erlöst!).",
+    "examHint": "AKA GP 04 HK 02 / Teil 1!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-119",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wie berechnet man Stornoquote vs. Retourenquote?",
+    "back": "Stornoquote = (stornierte Bestellungen / gesamte Bestelleingänge) × 100. Retourenquote = (retournierte Bestellungen / tatsächlich versendete Bestellungen) × 100.",
+    "examHint": "Unterschiedlicher Nenner beachten (Bestelleingang vs. Versand)!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-120",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Was bedeuten die 3 Buchstaben der RFM-Analyse?",
+    "back": "Recency (Wie kürzlich war der letzte Kauf?), Frequency (Wie häufig kauft der Kunde?), Monetary Value (Wie hoch ist sein Gesamtumsatz/-ertrag?).",
+    "examHint": "Kunden mit niedrigem R aber hohem F/M sind Top-Kandidaten für Reaktivierung!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-121",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Was ist der Customer Lifetime Value (CLV) und wie berechnet man ihn einfach?",
+    "back": "Der gesamte erwartete Deckungsbeitrag eines Kunden über die komplette Geschäftsbeziehung: CLV = (Ø DB pro Kauf × Käufe/Jahr × Bindungsdauer in Jahren) − Akquisitionskosten (CAC).",
+    "examHint": "Sommer 2026 GP 4.4!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-122",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Welche beiden Grundsymbole wechseln sich in einer EPK stets ab, und wie sehen sie aus?",
+    "back": "Ereignis (Sechseck — passiver Zustand, z. B. 'Bestellung eingegangen') und Funktion (abgerundetes Rechteck — aktive Tätigkeit, z. B. 'Lagerbestand prüfen').",
+    "examHint": "Strenger Wechsel E → F → E → F!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-123",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Welche 3 Konnektoren gibt es in einer EPK und welche verbotene Kombination musst du kennen?",
+    "back": "AND (und: alle Zweige parallel), OR (inklusives Oder: mind. ein Zweig), XOR (entweder-oder: genau ein Zweig). VERBOTEN: Nach einem Ereignis darf nie ein XOR-/OR-Split folgen (Ereignis kann nicht entscheiden!).",
+    "examHint": "Häufigste Fehlerquelle in IHK-EPK-Aufgaben!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-124",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Welche 4 Fehler können beim Import/Export von CSV-Dateien im Controlling auftreten?",
+    "back": "Falsches Trennzeichen (Semikolon vs. Komma/Tab), falsche Zeichenkodierung (Umlaute kaputt statt UTF-8), falsches Dezimaltrennzeichen (Punkt vs. Komma) und unterschiedliche Datumsformate (TT.MM.JJJJ vs. YYYY-MM-DD).",
+    "examHint": "GP 04 HK 03 Statistiken!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-125",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Aus welchen Teilzeiten setzt sich die interne Durchlaufzeit einer Online-Bestellung zusammen?",
+    "back": "Auftragseingang/Prüfung + Kommissionierung (Picking) + Verpackung (Packing) + Bereitstellung/Versandübergabe (Shipping) inkl. etwaiger Liegezeiten zwischen den Stationen.",
+    "examHint": "GP 04 HK 05 Leistungsqualität!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-126",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wie berechnet man die Pickfehlerquote im Lager?",
+    "back": "Pickfehlerquote (%) = (fehlerhaft kommissionierte Positionen / insgesamt kommissionierte Positionen) × 100.",
+    "examHint": "Hohe Pickfehler erzeugen Retourengründe wie 'falscher Artikel' (Sommer 2024 KuKo).",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-127",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wie berechnet man die Lagerumschlagshäufigkeit und durchschnittliche Lagerdauer?",
+    "back": "Lagerumschlag = Jahres-Wareneinsatz / Ø Lagerbestand. Ø Lagerdauer (Tage) = 360 / Lagerumschlag. (Hoher Umschlag = geringe Kapitalbindung!).",
+    "examHint": "Achtung: Wareneinsatz zu Einstandspreisen nehmen!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-128",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Was ist der Unterschied zwischen absoluter und relativer Abweichung beim Soll-Ist-Vergleich?",
+    "back": "Absolute Abweichung = Ist − Soll (in € oder Stück). Relative Abweichung (%) = ((Ist − Soll) / Soll) × 100.",
+    "examHint": "Basis im Nenner ist immer der Sollwert!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-129",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Warum ist ein Vergleich von Kunden nach Herkunftskanal (CLV je Kanal) so wertvoll?",
+    "back": "Zeigt, welche Werbe- oder Vertriebskanäle nicht nur billige Einmalkäufer/Retourenjäger, sondern langfristig loyale und profitable Wiederkäufer bringen.",
+    "examHint": "GP 04 HK 04!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-130",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Was zeigt eine GuV-Saldoposition 'Eigenkapital' auf der Soll-Seite vs. Haben-Seite?",
+    "back": "Im GuV-Konto: Erträge stehen im Haben, Aufwendungen im Soll. Steht der Ausgleichssaldo 'Eigenkapital' im Soll, übersteigen die Erträge → Reingewinn (Gewinn); im Haben → Verlust!",
+    "examHint": "Sommer 2026 GP 4.6!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-131",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Was bedeutet 'Überbuchung' im E-Commerce und wie entsteht sie?",
+    "back": "Kunde kann einen Artikel bestellen, obwohl er physisch nicht mehr auf Lager liegt — entsteht meist durch zeitverzögerte Bestandssynchronisation zwischen LVS, ERP, Shop und Marktplätzen.",
+    "examHint": "Echtzeit-API / Pufferbestände helfen!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-132",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Welche Kosten entstehen durch eine einzelne Retoure (Retourenkosten-Komponenten)?",
+    "back": "Hin- und ggf. Rückversandporto, Kosten für Kundenservice-Bearbeitung, Warenannahme/Prüfung/Reinigung/Neuverpackung, Wertverlust (B-Ware) sowie Zahlungsgebühren.",
+    "examHint": "Wichtig zur Abwägung von Mindestbestellwert vs. Retourengebühr.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-133",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Was ist der Unterschied zwischen 'Widerrufsquote' und 'Reklamationsquote'?",
+    "back": "Widerrufsquote misst Rücksendungen ohne Mangel im Rahmen des 14-tägigen Widerrufsrechts; Reklamationsquote misst Meldungen aufgrund mangelhafter/fehlerhafter Ware oder falscher Lieferung.",
+    "examHint": "Mangel-Retouren deuten auf Qualitäts-/Pickprobleme hin!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-134",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wozu dient ein 'Branchenvergleich' (Benchmarking) in der KLR?",
+    "back": "Zeigt, ob die eigene Kennzahl (z. B. Retourenquote 12 % oder Pickfehler 1 %) im Marktvergleich gut ist oder Optimierungsbedarf gegenüber der Konkurrenz besteht.",
+    "examHint": "Sommer 2024 KuKo (4–6 Prozentpunkte über Branchenwert)!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-135",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Warum kann eine Erhöhung des Zahlungsziels im B2B zwar den Umsatz steigern, aber die Liquidität gefährden?",
+    "back": "Die Forderungslaufzeit steigt, Geld fließt später auf das Bankkonto (Liquidität 1. Grades sinkt), während eigene Lieferantenrechnungen und Gehälter fristgerecht bezahlt werden müssen.",
+    "examHint": "Liquidität vs. Rentabilität Zielkonflikt!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-136",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wie berechnet man die Churn-Rate (Abwanderungsrate)?",
+    "back": "Churn-Rate (%) = (abgewanderte Kunden in Periode / durchschnittlicher Kundenbestand bzw. Anfangsbestand) × 100.",
+    "examHint": "Winter 2023/24 KuKo: 244 / 1.225 = 19,9 %!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-137",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Was ist 'Soll-Ist-Abweichungsanalyse' vs. 'Plankostenrechnung'?",
+    "back": "Plankosten legen Vorgabewerte vorab fest; die Abweichungsanalyse vergleicht hinterher Soll und Ist, trennt nach Preis- und Mengenabweichungen und leitet Gegenmaßnahmen ab.",
+    "examHint": "GP 04 HK 01!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-138",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wie misst man die Effizienz einer Versandstation mit dem Faktor 'Cost per Order Fulfillment'?",
+    "back": "Gesamte Logistik-/Abwicklungskosten (Lagerpersonal, Kartons, Füllmaterial, Porto) geteilt durch die Anzahl versendeter Pakete — hilft Einsparpotenziale beim Packing zu quantifizieren.",
+    "examHint": "Teil von GP 04 HK 05!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-139",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Was unterscheidet Einzelkosten von Gemeinkosten in der KLR?",
+    "back": "Einzelkosten lassen sich dem einzelnen Produkt direkt zurechnen (z. B. Wareneinsatz, individueller Karton); Gemeinkosten fallen für mehrere Produkte gemeinsam an (Lagerstrom, Shop-Lizenz, Gehälter) → Umlage über Schlüssel/BAB.",
+    "examHint": "Basis für KLR & Kalkulation!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-140",
+    "category": "gp-04",
+    "akaCode": "GP 04",
+    "front": "Wie wirken sich hohe Retouren auf den Gesamtdeckungsbeitrag aus?",
+    "back": "Sie mindern die tatsächlich abgesetzte Menge (Erlöse fallen weg) UND verursachen zusätzliche variable Rückabwicklungs- und Aufbereitungskosten — doppelter Gewinndämpfer!",
+    "examHint": "Sommer 2023 & Sommer 2026 GP!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-141",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Erkläre die 3 Schritte bis zum wirksamen Online-Kaufvertrag!",
+    "back": "1. Shop-Anzeige = invitatio ad offerendum (unverbindlich). 2. Klick auf 'Zahlungspflichtig bestellen' = verbindliches Angebot des Kunden. 3. Ausdrückliche Auftragsbestätigung oder Warenversand = Annahme → Kaufvertrag (§ 433 BGB)!",
+    "examHint": "Sommer 2021 KuKo 1.1: Bestelleingangsbestätigung (§ 312i BGB) ist noch KEINE Annahme!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-142",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Grenze Kaufvertrag, Mietvertrag und Leihvertrag rechtlich ab!",
+    "back": "Kaufvertrag (§ 433 BGB): Dauerhafte Eigentumsübertragung gegen Entgelt. Mietvertrag (§ 535 BGB): Zeitlich begrenzte Gebrauchsüberlassung gegen Entgelt. Leihvertrag (§ 598 BGB): Zeitlich begrenzte UNENTGELTLICHE Gebrauchsüberlassung.",
+    "examHint": "Sommer 2026 KuKo 1.2!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-143",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Was unterscheidet eine Gutschrift von einer Rückerstattung für Händler & Kunden?",
+    "back": "Gutschrift: Betrag wird als Guthaben im Kundenkonto gutgeschrieben → bindet Kunden an den Shop & Liquidität bleibt im Betrieb. Rückerstattung: Geld wird zurückgezahlt.",
+    "examHint": "Sommer 2026 KuKo 1.1!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-144",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Welche 3 Funktionen hat eine Kaution im Vermietgeschäft?",
+    "back": "1. Anreiz zu pfleglichem Umgang. 2. Sicherheit für Reparatur-/Schadensersatzansprüche. 3. Anreiz zur pünktlichen Rückgabe des Equipments.",
+    "examHint": "Sommer 2026 KuKo 1.5!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-145",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Was ist bei einer mangelhaften Lieferung (Schlechtleistung) im B2C das erste Recht des Käufers?",
+    "back": "Anspruch auf Nacherfüllung (§ 439 BGB): Käufer hat die Wahl zwischen Nachbesserung (Reparatur) und Nachlieferung (Neulieferung) — Verkäufer trägt ALLE Transport-/Wegekosten!",
+    "examHint": "Vorrang der Nacherfüllung vor Rücktritt/Minderung!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-146",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Wann darf ein Käufer wegen eines Mangels zurücktreten oder den Kaufpreis mindern?",
+    "back": "Erst nachdem er dem Verkäufer erfolglos eine angemessene Frist zur Nacherfüllung gesetzt hat, die Nacherfüllung fehlgeschlagen ist (i. d. R. 2 Versuche) oder ernsthaft verweigert wurde.",
+    "examHint": "Winter 2025/26 KuKo 1.2.1!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-147",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Welche besondere Pflicht gilt beim B2B-Handelskauf bei Mängeln (§ 377 HGB)?",
+    "back": "Untersuchungs- und Rügepflicht: Der kaufmännische Käufer muss Ware unverzüglich prüfen und offene Mängel sofort (verdeckte nach Entdeckung) rügen — sonst gilt die Ware als genehmigt!",
+    "examHint": "Winter 2025/26 KuKo 1.2.2!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-148",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Unterscheide Gewährleistung, Garantie und Kulanz!",
+    "back": "Gewährleistung: gesetzliche Pflicht des Verkäufers (24 Monate ab Übergabe bei Neuware). Garantie: freiwillige, vertragliche Zusicherung (meist Hersteller) laut Garantiebedingungen. Kulanz: freiwilliges Entgegenkommen ohne Rechtspflicht.",
+    "examHint": "Sommer 2026 GP 3.1 / KuKo 01!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-149",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Wie lange dauert die Beweislastumkehr bei B2C-Verbrauchsgüterkauf (§ 477 BGB)?",
+    "back": "12 Monate ab Gefahrübergang (Übergabe der Ware) — nicht mehr 6 Monate! In den ersten 12 Monaten wird vermutet, dass der Mangel bereits beim Kauf vorhanden war.",
+    "examHint": "Wichtige Rechtsänderung seit 2022!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-150",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Wann tritt beim Kunden Zahlungsverzug ein (§ 286 BGB)?",
+    "back": "Bei Fälligkeit + Nichtzahlung + Zugang einer Mahnung — ODER ohne Mahnung bei kalendermäßig bestimmter Frist (z. B. 'zahlbar bis 15.05.') ODER spätestens 30 Tage nach Fälligkeit & Rechnungserhalt (bei B2C nur bei Hinweis auf Rechnung!).",
+    "examHint": "Winter 2024/25 & 2025/26 KuKo!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-151",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Wie läuft das 3-stufige kaufmännische (außergerichtliche) Mahnverfahren ab?",
+    "back": "1. Zahlungserinnerung (höflich, Rechnungskopie). 2. Ausdrückliche Mahnung (deutlich, neue Frist). 3. Verschärfte Mahnung (letzte Frist + Androhung von Verzugszinsen/Inkasso/gerichtl. Mahnbescheid).",
+    "examHint": "Winter 2025/26 KuKo 1.5!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-152",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Wie hoch ist der gesetzliche Verzugszinssatz nach § 288 BGB für B2C vs. B2B?",
+    "back": "B2C (Verbraucher beteiligt): Basiszinssatz + 5 Prozentpunkte. B2B (kein Verbraucher beteiligt): Basiszinssatz + 9 Prozentpunkte (zzgl. Anspruch auf 40 € Verzugspauschale).",
+    "examHint": "Winter 2025/26 KuKo 1.3–1.4!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-153",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Wie lautet die Formel für taggenaue Verzugszinsen?",
+    "back": "Verzugszinsen = (Rechnungsbetrag × Verzugszinssatz × Verzugstage) / (100 × 365) [Hinweis: manche IHK-Aufgaben geben explizit 360 Tage an — Text genau lesen!].",
+    "examHint": "Winter 2025/26 KuKo 1.4!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-154",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Welche 3 Voraussetzungen braucht das gerichtliche Mahnverfahren?",
+    "back": "1. Fällige, berechnete Geldforderung in Euro. 2. Schuldner befindet sich im Zahlungsverzug. 3. Anspruch hängt nicht von einer noch ausstehenden eigenen Gegenleistung (z. B. Lieferung) ab.",
+    "examHint": "Winter 2025/26 KuKo 1.6!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-155",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Wie läuft das gerichtliche Mahnverfahren bis zur Zwangsvollstreckung ab?",
+    "back": "Antrag beim zuständigen Mahngericht → Zustellung Mahnbescheid (2 Wochen Widerspruchsfrist) → falls kein Widerspruch: Antrag & Zustellung Vollstreckungsbescheid (2 Wochen Einspruchsfrist) → Vollstreckungstitel!",
+    "examHint": "Bei Widerspruch folgt das streitige Klageverfahren.",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-156",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Wie lange dauert die regelmäßige Verjährungsfrist und wann beginnt sie (§§ 195, 199 BGB)?",
+    "back": "3 Jahre! Beginn erst mit dem Schluss des Jahres (31.12.), in dem der Anspruch entstanden ist und der Gläubiger davon Kenntnis hat (z. B. Fälligkeit 05/2024 → Beginn 31.12.2024 → Ende 31.12.2027, 24:00 Uhr).",
+    "examHint": "Winter 2024/25 & Winter 2021/22 KuKo!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-157",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Was ist der Unterschied zwischen Hemmung und Neubeginn der Verjährung?",
+    "back": "Hemmung (z. B. Mahnbescheid, Klage): Die Uhr hält während der Dauer an und läuft danach um die Restzeit weiter. Neubeginn (z. B. Teilzahlung, Schuldanerkenntnis): Die vollen 3 Jahre starten ab dem Tag komplett neu!",
+    "examHint": "Private Mahnung hemmt NICHT!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-158",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Welche Frist und Voraussetzungen gelten beim Fernabsatz-Widerrufsrecht (§ 355, § 312g BGB)?",
+    "back": "14 Tage ab Erhalt der Ware bei Verbrauchern (B2C — NICHT bei B2B!), ohne Angabe von Gründen durch eindeutige Erklärung. Bei fehlender Belehrung erlischt das Recht nach max. 12 Monaten + 14 Tagen.",
+    "examHint": "Winter 2022/23 KuKo!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-159",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Wer trägt beim Widerruf die Kosten der Rücksendung (§ 357 BGB)?",
+    "back": "Der Verbraucher trägt die unmittelbaren Rücksendekosten, SOFERN der Unternehmer ihn vor Vertragsschluss ordnungsgemäß über diese Kostentragung informiert hat (bei Mangel dagegen immer der Händler!).",
+    "examHint": "Sommer 2025 KuKo!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-160",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Nenne 4 gesetzliche Ausnahmen vom Widerrufsrecht (§ 312g Abs. 2 BGB)!",
+    "back": "1. Kundenspezifische Sonderanfertigungen. 2. Schnell verderbliche Waren. 3. Versiegelte Hygiene-/Gesundheitsartikel nach Entsiegelung. 4. Entsiegelte Audio-/Video-/Software-Datenträger (sowie termingebundene Freizeit-/Reiseleistungen).",
+    "examHint": "Oft als Einzelprüfung im Fall!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-161",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Wie prüft man die Berechnung einer Ereignisfrist wie 'zahlbar in 8 Tagen mit Skonto' (§ 187, § 188 BGB)?",
+    "back": "Tag des Zugangs zählt nach § 187 Abs. 1 BGB nicht mit (Friststart am Folgetag); Frist endet nach 8 Tagen um 24:00 Uhr — ab dem 9. Folgetag verfällt Skonto.",
+    "examHint": "Sommer 2020 KuKo 1.2!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-162",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Was liegt bei 'Annahmeverzug des Kunden' vor (§ 293 BGB) und welche Rechte hat der Händler?",
+    "back": "Händler bietet Lieferung ordnungsgemäß an, Kunde nimmt nicht an (z. B. Paket nicht abgeholt / Annahme verweigert). Folge: Preisgefahr geht auf Kunden über, Händler haftet nur noch für Vorsatz/grobe Fahrlässigkeit und kann Mehraufwand (Lager/Neuversand) fordern.",
+    "examHint": "KuKo 01 HK 01!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-163",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Was passiert bei 'Lieferungsverzug' eines Lieferanten an Globetrader?",
+    "back": "Voraussetzungen: Fälligkeit + Nichtlieferung + Mahnung (sofern kein Fixtermin). Rechte: weiterhin Lieferung + Verzögerungsschaden ODER nach angemessener Nachfrist Rücktritt vom Vertrag bzw. Schadensersatz statt der Leistung.",
+    "examHint": "Winter 2023/24 KuKo Aufg. 1!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-164",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Wie korrigiert man eine bereits gebuchte, fehlerhafte Rechnung rechtskonform?",
+    "back": "Niemals einfach löschen oder mit gleicher Nummer überschreiben (GoBD)! Sondern Stornorechnung/Rechnungskorrektur mit Verweis auf die alte Rechnungsnummer ausstellen und neue korrekte Rechnung mit neuer Nummer erstellen.",
+    "examHint": "KuKo 01 HK 01!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-165",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Nenne 3 Maßnahmen für einen effizienten und nachhaltigen Retourenprozess!",
+    "back": "1. Papierlose digitale Retourenscheine/QR-Codes. 2. Mehrweg-Versandtaschen für Hin-/Rücksendung. 3. Passgenaue Kartongrößen (wenig Füllmaterial) + schnelle Zustandsprüfung/Wiedervereinnahmung.",
+    "examHint": "Sommer 2026 KuKo 1.6!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-166",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Welche Rechte gelten bei mangelhaften digitalen Produkten (Downloads, Online-Kurse, Apps nach §§ 327 ff. BGB)?",
+    "back": "Pflicht zur Vertragsmäßigkeit inkl. Sicherheits- und Funktions-Updates während des maßgeblichen Zeitraums; bei Mängeln Anspruch auf Nacherfüllung, Vertragsbeendigung, Minderung & Schadensersatz.",
+    "examHint": "Sommer 2023 KuKo ('Fit für Mountain')!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-167",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Was bedeutet 'Eigentumsvorbehalt' (§ 449 BGB) und worin liegt der Unterschied zu Besitz?",
+    "back": "Besitz = tatsächliche Sachherrschaft (Kunde hat Paket in der Hand). Eigentum = rechtliche Herrschaft. Beim Eigentumsvorbehalt geht das Eigentum erst nach vollständiger Zahlung auf den Käufer über.",
+    "examHint": "Wichtig bei Zahlungsausfall/Insolvenz!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-168",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Was ist die Folge von 'Unmöglichkeit' bei nicht mehr lieferbarer Ware (§ 275 BGB)?",
+    "back": "Anspruch auf Lieferung ist ausgeschlossen, und die Gegenleistungspflicht (Kaufpreis) entfällt — bereits gezahltes Geld muss unverzüglich erstattet werden.",
+    "examHint": "Sommer 2023 KuKo!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-169",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Wofür steht die 'Frist zur Rückzahlung' nach einem wirksamen Widerruf (§ 357 Abs. 1, Abs. 4 BGB)?",
+    "back": "Der Händler muss binnen 14 Tagen ab Zugang des Widerrufs erstatten, darf aber die Rückzahlung zurückhalten, bis die Ware eingegangen oder der Absendenachweis erbracht ist.",
+    "examHint": "Wichtiges Zurückbehaltungsrecht!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-170",
+    "category": "kuko-01",
+    "akaCode": "KuKo 01",
+    "front": "Warum schaltet man kaufmännische Mahnungen vor den gerichtlichen Mahnbescheid?",
+    "back": "Zur Wahrung der Kundenbeziehung (oft war die Rechnung nur übersehen), zur Vermeidung sofortiger Gerichts-/Inkassokosten und zur Deeskalation vor Eskalation.",
+    "examHint": "KuKo 01 Kosten-Nutzen-Relation!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-171",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Erkläre das 4-Ohren-Modell (Kommunikationsquadrat) von Friedemann Schulz von Thun!",
+    "back": "Jede Nachricht hat 4 Ebenen: 1. Sachinhalt (reine Fakten), 2. Selbstkundgabe (was Sender über sich verrät), 3. Beziehungshinweis (wie Sender zum Empfänger steht), 4. Appell (wozu Sender bewegen will).",
+    "examHint": "In KuKo stets alle 4 Ebenen am konkreten Kundensatz belegen!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-172",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Welche 3 Axiome von Paul Watzlawick sind für E-Commerce-Kundenservice zentral?",
+    "back": "1. 'Man kann nicht nicht kommunizieren' (auch Schweigen/keine Antwort ist eine Botschaft). 2. 'Inhalts- und Beziehungsaspekt' (Beziehung bestimmt Inhalt). 3. 'Digitale (Worte) vs. analoge (Tonfall/Mimik) Kommunikation' (fehlt im Text-Chat!).",
+    "examHint": "Erklärt, warum E-Mails/Chats schnell kalt oder ironisch wirken.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-173",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Was unterscheidet eine 'Reklamation' von einer 'Beschwerde'?",
+    "back": "Reklamation: Kunde rügt objektiven Sach- oder Rechtsmangel mit konkretem Rechtsanspruch (Gewährleistung). Beschwerde: Kunde äußert subjektive Unzufriedenheit (Wartezeit, Unfreundlichkeit, Website-Problem) ohne direkten Rechtsanspruch.",
+    "examHint": "Beide ernst nehmen — sonst Churn!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-174",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Wie reagiert man professionell auf einen wütenden, aber nicht beleidigenden Social-Media-Kommentar (offener Kanal)?",
+    "back": "Schnell, höflich und lösungsorientiert öffentlich antworten (Empathie zeigen, NICHT einfach löschen → Streisand-Effekt!) und den Kunden zur Klärung der Daten in einen geschlossenen Kanal (DM / E-Mail) einladen.",
+    "examHint": "Datenschutz: Niemals Bestellnummern/Adressen öffentlich posten!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-175",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Wie grenzen sich offene von geschlossenen Kommunikationskanälen ab?",
+    "back": "Offene Kanäle (Social Media, Forum, Bewertungsportal, Blog): für jeden einsehbar, hohe Reichweite, Risiko öffentlicher Kritik. Geschlossene Kanäle (E-Mail, Hotline, Live-Chat, Kundenkonto): 1:1 vertraulich, datenschutzkonform.",
+    "examHint": "KuKo 02 HK 01!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-176",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Was unterscheidet ein Kundenforum von einem Unternehmens-Blog?",
+    "back": "Kundenforum: Interaktive Community, in der Nutzer & Mitarbeiter Fragen stellen und diskutieren. Blog: Redaktionelle Fachartikel/Ratgeber von Mitarbeitern, weniger interaktiv (nur Kommentarfunktion).",
+    "examHint": "Winter 2025/26 KuKo 2.5!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-177",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Nenne 4 wichtige Kommunikationsregeln (Netiquette) für ein Kundenforum!",
+    "back": "1. Respektvoller, höflicher Ton. 2. Sachlich & konstruktiv bleiben (auch bei Kritik). 3. Hilfsbereitschaft & klare Sprache. 4. Datenschutz & Diskretion wahren + keine Beleidigungen (§ 185 StGB).",
+    "examHint": "Winter 2025/26 KuKo 2.6!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-178",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Wie geht man bei ehrverletzenden, rassistischen oder beleidigenden Posts auf eigenen Kanälen vor?",
+    "back": "Prüfen gegen StGB (§ 185 Beleidigung, Volksverhetzung) / AGG / Hausrecht (Netiquette): Beitrag sofort ausblenden/löschen, Screenshot/Beweis sichern, ggf. Nutzer sperren und bei schweren Fällen juristisch/intern eskalieren.",
+    "examHint": "KuKo 02 HK 03!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-179",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Was unterscheidet Push- von Pull-Servicekommunikation (mit je 2 Service-Beispielen)?",
+    "back": "Pull (Kunde sucht aktiv): Hilfe-Blog/Ratgeber, SEO-FAQs, Service-Videos auf Social Media. Push (Unternehmen sendet aktiv): E-Mail mit Pflegehinweisen nach Kauf, Push-Nachricht bei Software-Update/Rückruf.",
+    "examHint": "Winter 2025/26 KuKo 2.2 (keine Werbung nennen!).",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-180",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Wie funktioniert der Net Promoter Score (NPS)?",
+    "back": "Frage auf 0–10 Skala zur Weiterempfehlung: Promotoren (9–10), Passive (7–8, bleiben bei Subtraktion außen vor!), Kritiker (0–6). Formel: NPS = % Promotoren − % Kritiker (Wert −100 bis +100).",
+    "examHint": "Winter 2025/26 KuKo 2.3!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-181",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Was misst der CSAT (Customer Satisfaction Score) und die First Contact Resolution (FCR)?",
+    "back": "CSAT: direkte Kundenzufriedenheit nach einem Kontakt/Kauf (z. B. 1–5 Sterne). FCR (Erstlöser-Quote): Anteil aller Serviceanfragen, die beim allerersten Kontakt vollständig gelöst werden (senkt Kosten & steigert Zufriedenheit).",
+    "examHint": "Winter 2025/26 KuKo 2.3!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-182",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Nenne 3 Anpassungen für E-Mail und 3 für die Telefonhotline bei Einführung eines Vermiet-Services!",
+    "back": "E-Mail: automatische Miet-/Rückgabebestätigungen, Vorlagen/Templates, Link zum Live-Chat. Hotline: Rückruf-Service statt Warteschleife, IVR-Vorauswahl, erweiterte Zeiten (Wochenende) & Mehrsprachigkeit.",
+    "examHint": "Sommer 2026 KuKo 2.1!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-183",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Wie muss der Prozess beim Telefon- oder E-Mail-Support zur Kundenverifizierung aussehen?",
+    "back": "Vor Herausgabe von Bestell-, Adress- oder Zahlungsdaten immer mind. 2–3 Merkmale abgleichen (z. B. vollständiger Name + Bestellnummer + Postleitzahl/Geburtsdatum) — Datenschutz nach DSGVO!",
+    "examHint": "KuKo 02 HK 04!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-184",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Was sind 'Textbausteine' und worauf muss bei ihrer Nutzung geachtet werden?",
+    "back": "Vorgefertigte Antwortvorlagen für Standardanfragen (sparen Zeit, sichern einheitliche Qualität & Rechtskonformität). Risiko: Wirken roboterhaft/unpersönlich, wenn nicht individuell mit Namen und Fallbezug angepasst!",
+    "examHint": "KuKo 02 HK 04!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-185",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Wie gliedert man ein professionelles Beschwerdegespräch (5-Schritte-Leitfaden)?",
+    "back": "1. Freundlich begrüßen & aktiv zuhören (ausreden lassen). 2. Verständnis/Empathie zeigen & für Hinweis danken. 3. Sachverhalt gezielt klären (W-Fragen). 4. Konkrete Lösung/Alternative anbieten. 5. Verbindlich verabschieden & Next Step bestätigen.",
+    "examHint": "KuKo 02 HK 04!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-186",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Worin unterscheidet sich Pre-Sale-Beratung von After-Sales-Service?",
+    "back": "Pre-Sale: Beratung VOR dem Kauf zur Beseitigung von Kaufhürden (Größe, Kompatibilität, Lieferzeit). After-Sales: Betreuung NACH dem Kauf (Tracking, Aufbauanleitung, Reklamation, Kulanz, Bindung).",
+    "examHint": "KuKo 02 HK 04!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-187",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Welche 3 Vorteile und 2 Nachteile hat ein KI-Chatbot / Self-Service im Kundenservice?",
+    "back": "Vorteile: 24/7 sofortige Antwort, Entlastung bei Standardfragen (Lieferstatus/Passwort), skalierbar bei Peaks. Nachteile: Frust bei komplexen/emotionalen Beschwerden ohne Eskalation an Menschen, Pflegeaufwand.",
+    "examHint": "Winter 2023/24 KuKo 2.6!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-188",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Was bedeutet 'Cross-Channel-Situation' in der Kundenkommunikation?",
+    "back": "Kunde wechselt mitten im Anliegen den Kanal (z. B. stellt Frage im Chat, ruft später an oder geht mit Online-Retouren-QR-Code in die Filiale) — zentrales CRM/Ticketsystem nötig, damit er sein Anliegen nicht neu erzählen muss!",
+    "examHint": "KuKo 02 HK 01!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-189",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Wie berechnet man die Antwortzeit und Antwortrate im Service-Controlling?",
+    "back": "Durchschnittliche Antwortzeit = Summe der Zeiten bis zur Erstreaktion / Anzahl beantworteter Anfragen. Antwortrate (%) = (beantwortete Anfragen in SLA-Frist / gesamte Anfragen) × 100.",
+    "examHint": "KuKo 02 HK 04!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-190",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Wie differenziert man Kommunikationskanäle anhand von A-, B- und C-Kunden (ABC-Analyse)?",
+    "back": "A-Kunden (größter Umsatzanteil): persönliche Ansprechpartner, Direktdurchwahl, bevorzugte SLA. B-Kunden: schneller Standard-Support. C-Kunden: kosteneffizient über FAQ, Self-Service, Chatbot und Textbausteine.",
+    "examHint": "Sommer 2025 KuKo Aufg. 2!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-191",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Was bedeutet 'symmetrische' vs. 'komplementäre' Kommunikation nach Watzlawick?",
+    "back": "Symmetrisch: Kommunikation auf Augenhöhe. Komplementär: unterschiedliche Rollen/Positionen (z. B. Experte/Berater ↔ ratsuchender Kunde — im Service professionell & ohne Überheblichkeit führen!).",
+    "examHint": "Seltenere Detailfrage aus Watzlawicks 5. Axiom.",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-192",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Welche 4 DSGVO-Grundregeln gelten bei Kundenservice-Einwilligungen und Ticket-Löschung?",
+    "back": "1. Aktive, informierte Einwilligung (keine vorangekreuzte Checkbox). 2. Widerruf jederzeit einfach möglich. 3. Zweckbindung. 4. Automatisierte, sichere Löschung/Anonymisierung nach Ablauf der Zweck-/Aufbewahrungsfrist.",
+    "examHint": "Sommer 2026 KuKo 2.2!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-193",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Was bedeutet 'Konsequenzen aus Beschwerden fürs Sortiment ableiten'?",
+    "back": "Häufige Beschwerden (z. B. 'Reißverschluss klemmt' oder 'fällt kleiner aus') werden im CRM getaggt und an Einkauf/PIM gemeldet → Größentabelle anpassen, Qualität mit Lieferant klären oder Artikel auslisten.",
+    "examHint": "KuKo 02 HK 04!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-194",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Welche Vorteile hat ein strukturiertes FAQ gegenüber manuellem E-Mail-Support?",
+    "back": "Reduziert wiederkehrende Standardtickets (höhere Kosteneffizienz), liefert Kunden rund um die Uhr sofortige Hilfe (Pull) und stärkt bei guter Struktur zusätzlich das Google-SEO-Ranking.",
+    "examHint": "KuKo 02 HK 04!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-195",
+    "category": "kuko-02",
+    "akaCode": "KuKo 02",
+    "front": "Warum sollte man im Kundenservice 'Ich-Botschaften' und positive Formulierungen nutzen?",
+    "back": "Vermeidet Vorwürfe ('Sie haben falsch bestellt!' → Abwehr), deeskaliert Konflikte auf der Beziehungsebene (4-Ohren) und zeigt lösungsorientierte Kooperationsbereitschaft.",
+    "examHint": "Standard für KuKo-Briefe/E-Mails!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-196",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Vergleiche Einzelunternehmen, OHG, KG und GmbH hinsichtlich Haftung der Eigentümer!",
+    "back": "e. K. & OHG: unbeschränkte, unmittelbare (bei OHG gesamtschuldnerische) Haftung inkl. Privatvermögen. KG: Komplementär unbeschränkt, Kommanditist nur bis Hafteinlage. GmbH: Haftung auf Gesellschaftsvermögen beschränkt!",
+    "examHint": "Winter 2025/26 WiSo 4!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-197",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Welche Rechte & Pflichten haben Komplementär und Kommanditist in einer KG?",
+    "back": "Komplementär: Vollhafter, führt Geschäfte und vertritt die KG nach außen. Kommanditist: Teilhafter (Einlage), von Geschäftsführung & Vertretung gesetzlich ausgeschlossen (hat aber Kontrollrecht).",
+    "examHint": "Klassiker in WiSo 0101!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-198",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wie hoch ist das gesetzliche Mindeststammkapital einer GmbH vs. UG vs. AG?",
+    "back": "GmbH: mindestens 25.000 € (mind. 12.500 € bei Gründung einzuzahlen). UG (haftungsbeschränkt): ab 1 € (mit 25 % jährlicher Gewinnthesaurierungspflicht bis 25.000 €). AG: mindestens 50.000 € Grundkapital.",
+    "examHint": "Sommer 2025 WiSo!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-199",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Was darf ein Prokurist (§ 49 HGB) und was darf er NICHT?",
+    "back": "Darf alle gewöhnlichen und außergewöhnlichen Rechtsgeschäfte des Handelsgewerbes (z. B. Kredite aufnehmen, Personal einstellen, Prozesse führen). DARF NICHT: Grundstücke verkaufen/belasten (ohne Zusatzbefugnis), Bilanz/Steuererklärung unterschreiben, Firma auflösen/ändern, Prokura erteilen.",
+    "examHint": "Winter 2025/26 WiSo 5!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-200",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wie unterscheidet sich Prokura von Handlungsvollmacht (§ 54 HGB)?",
+    "back": "Prokura: nur ausdrücklich durch Inhaber/GF + Eintragung ins Handelsregister, umfasst auch außergewöhnliche Geschäfte. Handlungsvollmacht: formlos (auch mündlich/durch Prokurist), nur gewöhnliche Geschäfte des Betriebs.",
+    "examHint": "Wichtig: Kein Handelsregistereintrag bei Handlungsvollmacht!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-201",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Was ist der Unterschied zwischen Stabstelle und Instanz im Organigramm?",
+    "back": "Instanz = Leitungsstelle mit Entscheidungs- und Weisungsrecht nach unten. Stabstelle (z. B. Hausjurist, Nachhaltigkeitsmanagement) = reine Beratungs-/Expertenstelle OHNE Weisungsrecht gegenüber Abteilungen!",
+    "examHint": "Sommer 2026 WiSo 1 & 2!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-202",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Vergleiche Einliniensystem, Stabliniensystem und Matrixorganisation!",
+    "back": "Einliniensystem: jeder MA hat genau 1 Vorgesetzten (klar, aber lange Dienstwege). Stabliniensystem: Einlinie + beratende Stabstellen (Sommer 2026!). Matrix: 2 Vorgesetzte nach Funktion & Produkt/Region (kurze Wege, aber Kompetenzkonflikte).",
+    "examHint": "Sommer 2026 WiSo 1!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-203",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Unterscheide Maximalprinzip und Minimalprinzip (ökonomisches Prinzip)!",
+    "back": "Maximalprinzip: Mit gegebenen (festen) Mitteln den größtmöglichen Erfolg erzielen. Minimalprinzip: Ein fest vorgegebenes Ziel mit dem geringstmöglichen Mitteleinsatz erreichen.",
+    "examHint": "Falsch wäre: 'Mit minimalen Mitteln maximalen Erfolg' (unmöglich!).",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-204",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Nenne die 3 Wirtschaftssektoren mit je einem E-Commerce-nahen Beispiel!",
+    "back": "Primärer Sektor (Urproduktion): Forstwirtschaft, Rohstoffe. Sekundärer Sektor (Verarbeitung/Industrie): Textil-Weberei, Fahrradhersteller. Tertiärer Sektor (Dienstleistung/Handel): Online-Shop, Spediteur, Lagerhalter.",
+    "examHint": "Winter 2025/26 WiSo 2!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-205",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wie erkennst du Käufermarkt vs. Verkäufermarkt im Angebots-/Nachfragediagramm?",
+    "back": "Preis über Gleichgewichtspreis → Angebot > Nachfrage (Angebotsüberhang) = Käufermarkt (Käufer hat Macht!). Preis unter Gleichgewichtspreis → Nachfrage > Angebot (Nachfrageüberhang) = Verkäufermarkt.",
+    "examHint": "Sommer 2026 WiSo 7–8!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-206",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Unterscheide Monopol, Oligopol und Polypol!",
+    "back": "Monopol: 1 Anbieter / viele Nachfrager. Oligopol: wenige große Anbieter (z. B. 5 Hersteller) / viele Nachfrager. Polypol: viele kleine Anbieter / viele Nachfrager.",
+    "examHint": "Sommer 2026 WiSo 9!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-207",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Welche 4 Konjunkturphasen gibt es und was sind Früh- vs. Spätindikatoren?",
+    "back": "Aufschwung (Expansion) → Boom (Hochkonjunktur) → Abschwung (Rezession, z. B. reales BIP sinkt!) → Tiefpunkt (Depression). Frühindikatoren: Auftragseingänge, Geschäftsklima. Spätindikatoren: Arbeitslosigkeit, Insolvenzen.",
+    "examHint": "Winter 2025/26 WiSo 10 & Sommer 2025 WiSo 10!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-208",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wie lange darf die Probezeit im Ausbildungsvertrag sein und welche Kündigungsregel gilt (§§ 20, 22 BBiG)?",
+    "back": "Mindestens 1 Monat, höchstens 4 Monate. Während der Probezeit können BEIDE Seiten jederzeit schriftlich ohne Einhaltung einer Kündigungsfrist und ohne Begründung kündigen.",
+    "examHint": "Sommer 2026 WiSo 12–13!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-209",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wie kann nach Ablauf der Probezeit ein Ausbildungsverhältnis gekündigt werden (§ 22 Abs. 2 BBiG)?",
+    "back": "Ausbildender (Betrieb): NUR noch fristlos aus wichtigem Grund (schriftlich + Angabe des Grundes, binnen 2 Wochen ab Kenntnis!). Azubi: fristlos aus wichtigem Grund ODER ordentlich mit 4 Wochen Frist bei Berufsaufgabe/-wechsel.",
+    "examHint": "Betrieb kann nach Probezeit nicht mehr ordentlich kündigen!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-210",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wann endet ein Ausbildungsverhältnis bei bestandener vs. nicht bestandener Abschlussprüfung (§ 21 BBiG)?",
+    "back": "Bei Bestehen: sofort am Tag der Bekanntgabe des Ergebnisses durch den Prüfungsausschuss (auch wenn der Vertrag länger läuft!). Bei Nichtbestehen: Verlängerung auf Verlangen des Azubis bis zur nächsten Wiederholungsprüfung (max. 1 Jahr).",
+    "examHint": "Sommer 2026 WiSo 11!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-211",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wann hat ein Azubi Anspruch auf Freistellung vor der schriftlichen Abschlussprüfung (§ 15 BBiG)?",
+    "back": "An dem Arbeitstag, der der schriftlichen Abschlussprüfung unmittelbar vorangeht (bei 28.04.2027 also am 27.04.2027!) — unter voller Fortzahlung der Ausbildungsvergütung (gilt auch für volljährige Azubis!).",
+    "examHint": "Direkt relevant für deinen 27.04.2027!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-212",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wer ist nach BBiG bei Streitigkeiten aus dem Ausbildungsverhältnis vor einer Arbeitsgerichtsklage anzurufen?",
+    "back": "Der Schlichtungsausschuss der zuständigen Stelle (IHK), sofern einer eingerichtet ist (§ 111 Abs. 2 ArbGG)!",
+    "examHint": "Einigung vor dem Schlichtungsausschuss ist Pflichtvoraussetzung.",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-213",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Welche wichtigen Regelungen gelten im Jugendarbeitsschutzgesetz (JArbSchG, unter 18 Jahre)?",
+    "back": "Max. 8 Std./Tag und 40 Std./Woche; Pause mind. 30 Min. (>4,5–6 Std.) bzw. 60 Min. (>6 Std.); Nachtruhe 20:00–06:00 Uhr; Akkordverbot; ärztl. Erstuntersuchung (<14 Monate alt) vor Beginn; Urlaub mind. 30/27/25 Werktage je Alter am 01.01.",
+    "examHint": "Sommer 2026 WiSo 17–19 & Sommer 2025 WiSo 11!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-214",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wie funktioniert die Rangfolge in der arbeitsrechtlichen Normenpyramide (inkl. Günstigkeitsprinzip)?",
+    "back": "EU-Recht / GG → Gesetze → Tarifvertrag → Betriebsvereinbarung → Arbeitsvertrag → Weisungsrecht. Niedrigere Norm darf nur abweichen, wenn sie für den Arbeitnehmer GÜNSTIGER ist (z. B. mehr Urlaub, kürzere Arbeitszeit).",
+    "examHint": "WiSo 0104 Standard!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-215",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Unterscheide Manteltarifvertrag und Entgelt-/Lohntarifvertrag!",
+    "back": "Manteltarifvertrag (langfristig): allgemeine Bedingungen wie Wochenarbeitszeit, Urlaubstage, Kündigungsfristen, Zuschläge. Entgelt-/Lohntarifvertrag (kurzfristig, oft 1–2 Jahre): konkrete Gehaltstabellen / Lohngruppen.",
+    "examHint": "Sommer 2026 WiSo 25!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-216",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wann gilt ein Tarifvertrag unmittelbar und zwingend (§ 3, § 4 TVG)?",
+    "back": "Grundsätzlich nur bei beiderseitiger Tarifbindung (Arbeitgeber im Arbeitgeberverband + Arbeitnehmer in der Gewerkschaft) — ODER bei Allgemeinverbindlicherklärung durch das Arbeitsministerium (bzw. einzelvertraglicher Bezugnahme).",
+    "examHint": "Sommer 2026 WiSo 23!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-217",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wie läuft ein rechtmäßiger Arbeitskampf (Streik vs. Aussperrung) ab?",
+    "back": "Ablauf nach Ende der Friedenspflicht: Scheitern der Verhandlungen → Schlichtungsverfahren → Urabstimmung unter Gewerkschaftsmitgliedern (i. d. R. ≥ 75 % Zustimmung) → Streik. Arbeitgeber-Gegenmittel: Aussperrung.",
+    "examHint": "Sommer 2026 WiSo 24!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-218",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Ab wann dürfen Betriebsrat und Jugend- und Auszubildendenvertretung (JAV) gewählt werden?",
+    "back": "Betriebsrat: ab 5 ständigen wahlberechtigten Arbeitnehmern (davon 3 wählbar). JAV: ab 5 Jugendlichen (<18) oder Azubis (<25 Jahre), sofern ein Betriebsrat besteht. Betriebsratsmitglieder können nicht in der JAV sein!",
+    "examHint": "Sommer 2026 WiSo 20–22!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-219",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Welches Recht hat der Betriebsrat bei jeder Kündigung (§ 102 BetrVG) vs. bei sozialen Angelegenheiten (§ 87 BetrVG)?",
+    "back": "Bei JEDER Kündigung hat der BR ein zwingendes Anhörungsrecht (ohne Anhörung ist die Kündigung unwirksam!). Bei Arbeitszeitbeginn/-ende, Urlaubsgrundsätzen, Überstunden & Zeiterfassung hat der BR echtes Mitbestimmungsrecht.",
+    "examHint": "Anhörung ≠ Zustimmung: bei Anhörung reicht ordentliche Info!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-220",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wie lauten die gesetzlichen Grundkündigungsfristen im Arbeitsverhältnis (§ 622 BGB) & Formpflicht?",
+    "back": "Kündigung immer schriftlich (§ 623 BGB — KEINE E-Mail/WhatsApp!). Grundfrist: 4 Wochen (28 Tage) zum 15. oder Monatsende. Probezeit (max. 6 Mon.): 2 Wochen zu jedem Tag. Verlängerte Fristen (2–20 Jahre Zugehörigkeit: 1–7 Mon. zum Monatsende) gelten für Kündigung durch Arbeitgeber.",
+    "examHint": "Klagefrist beim Arbeitsgericht: 3 Wochen (§ 4 KSchG)!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-221",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wann greift der allgemeine Kündigungsschutz nach dem KSchG und welche 3 Gründe erlaubt er?",
+    "back": "In Betrieben mit >10 Vollzeitkräften nach >6 Monaten Betriebszugehörigkeit. Kündigung muss sozial gerechtfertigt sein: (1) personenbedingt (z. B. Langzeiterkrankung ohne Besserung), (2) verhaltensbedingt (Pflichtverstoß, meist nach Abmahnung), (3) betriebsbedingt (Umsatzrückgang, Sozialauswahl!).",
+    "examHint": "Klage binnen 3 Wochen ab Zugang!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-222",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Welche Personengruppen genießen besonderen Kündigungsschutz?",
+    "back": "Schwangere & bis 4 Monate nach Entbindung (§ 17 MuSchG), Beschäftigte in Elternzeit (§ 18 BEEG), Schwerbehinderte ab GdB 50 (Zustimmung Integrationsamt!), Betriebsrat/JAV (§ 15 KSchG) und Auszubildende nach Probezeit.",
+    "examHint": "WiSo 0104 HK 03!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-223",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Wer trägt die Beiträge zu den 5 Zweigen der Sozialversicherung (KV, PV, RV, AV, UV)?",
+    "back": "Unfallversicherung (BG): 100 % Arbeitgeber allein! Kranken-, Pflege-, Renten- und Arbeitslosenversicherung: grundsätzlich paritätisch (50/50 AG & AN; bei Pflegeversicherung Kinderlosenzuschlag allein durch AN).",
+    "examHint": "Dauerbrenner: BG zahlt immer nur der Arbeitgeber!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-224",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Welche Grundregeln gelten für einen ergonomischen Bildschirmarbeitsplatz?",
+    "back": "Oberste Bildschirmzeile leicht unter Augenhöhe, Abstand ~50–70 cm, Blickrichtung parallel zum Fenster (keine Blendung/Spiegelung!), Unterarme und Oberschenkel waagerecht (~90°), verstellbarer Stuhl/Tisch.",
+    "examHint": "WiSo 0105 HK 01!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-225",
+    "category": "wiso",
+    "akaCode": "WiSo",
+    "front": "Welche Bedeutung haben die Sicherheitsfarben Rot, Gelb, Blau und Grün im Betrieb?",
+    "back": "Rot (Kreis = Verbot, Quadrat = Brandschutz/Feuerlöscher), Gelb (Dreieck = Warnung vor Gefahren), Blau (Kreis = Gebot, z. B. Schutzbrille), Grün (Rechteck = Rettungsweg / Notausgang / Erste Hilfe).",
+    "examHint": "Sommer 2026 WiSo 26!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-226",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Wo ist das Impressum (Anbieterkennzeichnung) seit Mai 2024 geregelt — und welche Angaben gehören hinein?",
+    "back": "In § 5 DDG (Digitale-Dienste-Gesetz — ersetzt das alte TMG!). Pflichtangaben u. a.: Name/Rechtsform, ladungsfähige Anschrift, Vertretungsberechtigte (GF), Kontakt (E-Mail + schneller zweiter Weg wie Tel.), Handelsregister + Nr., USt-IdNr.",
+    "examHint": "Prüfungs-Pluspunkt 2027: '§ 5 DDG' statt TMG!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-227",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Welches Gesetz regelt Cookie-Banner & Tracking-Pixel neben der DSGVO seit 2024?",
+    "back": "§ 25 TDDDG (Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz — ersetzt das frühere TTDSG!). Nicht technisch notwendige Cookies erfordern vorherige aktive Einwilligung (Opt-in).",
+    "examHint": "Ohne Consent dürfen nur technisch zwingende Cookies (z. B. Warenkorb) gesetzt werden!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-228",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Muss 2027 noch ein Link zur EU-OS-Plattform (Online-Streitbeilegung) ins Shop-Impressum?",
+    "back": "NEIN! Die europäische OS-Plattform (ODR) wurde am 20.07.2025 endgültig abgeschaltet. Die Linkpflicht ist entfallen. Weiterhin gültig bleibt die Informationspflicht nach § 36 VSBG zur nationalen Verbraucherschlichtungsstelle.",
+    "examHint": "Alte Prüfungen 2020–2024 nannten noch den OS-Link — Stand 2027 korrigieren!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-229",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Was schreibt die neue Preisangabenverordnung (§ 11 PAngV) bei Rabatt- und Streichpreisen vor?",
+    "back": "Bei jeder Ankündigung einer Preisermäßigung (z. B. '−30 %', 'statt 149 €') muss der niedrigste Gesamtpreis angegeben werden, den der Händler in den letzten 30 Tagen vor der Ermäßigung gefordert hat.",
+    "examHint": "Verhindert künstliche Preiserhöhungen kurz vor Sale-Aktionen!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-230",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Welche Einheiten gelten für die Grundpreisangabe nach der aktuellen PAngV?",
+    "back": "Einheitlich 1 kg, 1 Liter, 1 Kubikmeter, 1 Meter oder 1 Quadratmeter (unmissverständlich, gut lesbar und in unmittelbarer Nähe zum Gesamtpreis — die frühere 100g/100ml-Ausnahme gilt nicht mehr!).",
+    "examHint": "Auch bei Online-Anzeigen/Marktplätzen Pflicht!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-231",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Was fordert das Barrierefreiheitsstärkungsgesetz (BFSG) ab 28.06.2025 von Online-Shops?",
+    "back": "B2C-Shops (Ausnahme Kleinstunternehmen <10 MA & ≤2 Mio. € Umsatz/Bilanz) müssen wahrnehmbar, bedienbar, verständlich und robust sein (z. B. Kontraste, Alt-Texte, Tastaturbedienung, klare Fehlermeldungen, Barrierefreiheitserklärung).",
+    "examHint": "Relevant für UX in GP 01 & GP 03!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-232",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Wozu verpflichtet der elektronische Kündigungsbutton nach § 312k BGB?",
+    "back": "Bei online abschließbaren Dauerschuldverhältnissen (Abos, Mitgliedschaften, Verträge) müssen Händler/Anbieter einen leicht zugänglichen, zweistufigen Kündigungsbutton ohne Login-Hürde bereitstellen ('Verträge hier kündigen' → 'Jetzt kündigen').",
+    "examHint": "Rechtsstand 2027 bei Abo-/Mietmodellen!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-233",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Welche 6 Grundprinzipien für personenbezogene Daten legt Art. 5 DSGVO fest?",
+    "back": "Rechtmäßigkeit/Transparenz, Zweckbindung, Datenminimierung (Datensparsamkeit!), Richtigkeit, Speicherbegrenzung (Löschfristen!) und Integrität/Vertraulichkeit (Sicherheit durch TLS/Zugriffsschutz).",
+    "examHint": "Sommer 2026 KuKo 2.2!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-234",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Welche Pflichten bringt das Verpackungsgesetz (VerpackG) für Online-Händler?",
+    "back": "Registrierungspflicht bei der Zentralen Stelle Verpackungsregister (LUCID) vor dem ersten Versand + Beteiligung aller B2C-Versandverpackungen an einem Dualen System (Lizenzierung) zur Recyclingfinanzierung.",
+    "examHint": "Sommer 2026 WiSo 28!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-235",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Welche Pflichten regelt das ElektroG im E-Commerce?",
+    "back": "Registrierungspflicht bei der stiftung ear (WEEE-Nummer) vor Verkauf von Elektrogeräten + Rücknahmepflichten für Altgeräte (1:1-Rücknahme bei Neukauf sowie 0:1 für Kleingeräte bei großen Händlern ≥400 m² Elektro-Verkaufsfläche/Lagerfläche).",
+    "examHint": "AKA GP 01 HK 03!",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-236",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Was besagt das Urheberrecht (UrhG) bei Produktfotos, Videos und Texten Dritter?",
+    "back": "Werke sind automatisch ab Erstellung geschützt (kein ©-Symbol nötig!). Für die Shop-Nutzung braucht man explizite Nutzungsrechte des Urhebers (zeitlich, räumlich, kanalbezogen). Verstoß = Abmahnung/Schadensersatz.",
+    "examHint": "GP 01 HK 04!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-237",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Was gilt beim Jugendschutzgesetz (JuSchG) & Jugendmedienschutz im Online-Shop?",
+    "back": "Altersverifikationssysteme bei altersbeschränkten Waren (z. B. Messer, Alkohol, FSK-18-Medien) sowohl bei Bestellung (Altersprüfung) als auch bei Zustellung (z. B. DHL Alterssichtprüfung).",
+    "examHint": "AKA GP 01 HK 03!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-238",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Wodurch schützt das Produktsicherheitsgesetz / ProdHaftG Endkunden?",
+    "back": "Nur sichere Produkte mit korrekten Warnhinweisen, CE-Kennzeichnung (wo vorgeschrieben) und Hersteller-/Importeurangaben (EU-GPSR!) dürfen in Verkehr gebracht werden; bei Personenschäden durch Produktfehler greift verschuldensunabhängige Produkthaftung.",
+    "examHint": "Wichtig beim Eigenimport aus Nicht-EU-Ländern (Händler gilt als Hersteller!).",
+    "difficulty": 3
+  },
+  {
+    "id": "fc-239",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Welche 4 Kernpflichten hat man gegenüber Betroffenen nach DSGVO (Art. 15–21)?",
+    "back": "Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung/'Vergessenwerden' (Art. 17), Einschränkung/Datenübertragbarkeit (Art. 18/20) sowie Widerspruch gegen Direktwerbung (Art. 21).",
+    "examHint": "Im Kundenservice meist binnen 1 Monat zu beantworten!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-240",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Übersetze ins Englische: Auftragsbestätigung vs. Bestelleingangsbestätigung vs. Rechnung!",
+    "back": "Auftragsbestätigung = order confirmation; Bestelleingangsbestätigung = acknowledgement of receipt; Rechnung = invoice.",
+    "examHint": "Wichtig in englischen KuKo-Aufgaben!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-241",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Übersetze ins Englische: Rückerstattung, Gutschrift, Widerrufsrecht, Mahnung!",
+    "back": "Rückerstattung = refund; Gutschrift = credit note / store credit; Widerrufsrecht = right of withdrawal; Mahnung = payment reminder / dunning notice.",
+    "examHint": "Häufige Vokabeln in KuKo-Fällen!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-242",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Übersetze ins Englische: Gewährleistung vs. Garantie, Nachlieferung, Nachbesserung, Kulanz!",
+    "back": "Gewährleistung = statutory warranty; Garantie = voluntary guarantee; Nachlieferung = replacement delivery; Nachbesserung = repair; Kulanz = goodwill gesture.",
+    "examHint": "Begriffe in englischen Beschwerde-Mails!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-243",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Übersetze ins Englische: Deckungsbeitrag, Gewinnschwelle, Fixkosten, Warenkorbwert!",
+    "back": "Deckungsbeitrag = contribution margin; Gewinnschwelle = break-even point; Fixkosten = fixed costs; durchschnittlicher Warenkorbwert = average order value (AOV).",
+    "examHint": "Fachenglisch für GP-Grafiken & Texte!",
+    "difficulty": 2
+  },
+  {
+    "id": "fc-244",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Wie lautet eine professionelle englische Entschuldigung + Lösungszusage bei Lieferverzug?",
+    "back": "'We sincerely apologize for the delay in shipping your order. We have immediately dispatched a replacement via express delivery and attached a 10 € goodwill voucher.'",
+    "examHint": "Immer direkt für E-Mail-Aufgaben abrufbar!",
+    "difficulty": 1
+  },
+  {
+    "id": "fc-245",
+    "category": "recht-2027",
+    "akaCode": "Recht 2027 & EN",
+    "front": "Wie unterscheiden sich die 3 englischen Schlussformeln je nach Förmlichkeit?",
+    "back": "Very formal (unknown recipient): 'Yours faithfully'; Formal (known name, Dear Mr./Ms. X): 'Yours sincerely'; Modern customer service (warm & polite): 'Kind regards / Best regards'.",
+    "examHint": "Form-Punkte in KuKo-E-Mails sichern!",
+    "difficulty": 1
+  }
+]

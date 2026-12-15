@@ -1,0 +1,2066 @@
+[
+  {
+    "id": "ep01",
+    "number": 1,
+    "title": "Prüfungsstrategie 2027: Aufbau, Bestehen & die Globetrader GmbH",
+    "subtitle": "Gestreckte Abschlussprüfung, Punkte-Gewichtung, Ergänzungsprüfung und der rote Faden bis zum 28.04.2027",
+    "area": "Strategie & Struktur",
+    "akaCodes": [
+      "AP2 Struktur",
+      "Fachgespräch"
+    ],
+    "audioUrl": "./audio/ep01.mp3",
+    "durationSec": 384.9,
+    "fileSizeBytes": 3079341,
+    "keyTakeaways": [
+      "AP1 zählt 25 %, AP2 zählt 75 % (GP 30 %, KuKo 15 %, WiSo 10 %, Fachgespräch 20 %).",
+      "Bestehen: Gesamt ≥ 50, AP2 ≥ 50, mind. 3 von 4 AP2-Bereichen ≥ 50 und KEIN Bereich unter 30 Punkten!",
+      "Bei Bedarf Rettungsanker: Mündliche Ergänzungsprüfung (15 Min., Gewichtung 2:1) in einem schriftlichen AP2-Fach.",
+      "Modellunternehmen fast aller Aufgaben ist die Globetrader GmbH (Köln, 81 Mitarbeiter, Outdoor & Vermietung)."
+    ],
+    "chapters": [
+      {
+        "title": "1. Der Countdown zum 28. April 2027",
+        "startSec": 0.65
+      },
+      {
+        "title": "2. Aufgabenformate & der Notenschlüssel",
+        "startSec": 116.41
+      },
+      {
+        "title": "3. Die vier strengen Bestehensregeln & der Rettungsanker",
+        "startSec": 196.94
+      },
+      {
+        "title": "4. Modellfirma Globetrader GmbH & Fachgespräch-Ausblick",
+        "startSec": 273.82
+      },
+      {
+        "title": "5. Drei Goldene Prüfungstipps für den 28. April 2027",
+        "startSec": 339.12
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 0.65,
+        "endSec": 19.2,
+        "text": "Hallo und herzlich willkommen zu deinem IHK-Prüfungspodcast für Kaufleute im E-Commerce! Ich bin Tom, und mir gegenüber sitzt unsere Prüfungsexpertin Clara. Unser großes Ziel liegt klar vor uns: Mittwoch, der 28. April 2027."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 19.48,
+        "endSec": 46.6,
+        "text": "Hi Tom, und hallo an dich beim Zuhören! Über vier Monate Vorbereitungszeit bis zum 28. April 2027 sind absolut ideal. Wir haben alle echten IHK-Prüfungen von Sommer 2020 bis Sommer 2026 samt AKA-Katalog ausgewertet — und du wirst merken: Die Prüfung folgt einem extrem klaren Muster."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 46.88,
+        "endSec": 60.03,
+        "text": "Viele Azubis sind überrascht, wie sich Teil 1 und Teil 2 der gestreckten Abschlussprüfung zusammensetzen. Lass uns direkt die exakten Gewichte aus der offiziellen IHK-Prüfungsstruktur klarmachen."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 60.31,
+        "endSec": 80.83,
+        "text": "Sehr gerne. Teil 1 über Sortimentsbewirtschaftung und Vertragsanbahnung lief schon zur Mitte des zweiten Ausbildungsjahres und zählt 25 Prozent der Gesamtnote. Teil 2 am Ausbildungsende macht satte 75 Prozent aus — verteilt auf vier Prüfungsbereiche."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 81.11,
+        "endSec": 86.51,
+        "text": "Wie teilen sich diese 75 Prozent genau auf die vier Bereiche auf?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 86.79,
+        "endSec": 115.76,
+        "text": "Der dickste Brocken ist Geschäftsprozesse im E-Commerce, kurz GP, mit 120 Minuten Schreibzeit und 30 Prozent der Gesamtnote. Dann folgen Kundenkommunikation im E-Commerce, kurz KuKo, mit 60 Minuten und 15 Prozent, Wirtschafts- und Sozialkunde, also WiSo, mit 60 Minuten und 10 Prozent, sowie das mündliche Fachgespräch mit 20 Prozent."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 116.41,
+        "endSec": 124.48,
+        "text": "Schauen wir in die drei schriftlichen Prüfungen hinein: Wie unterscheiden sich GP, KuKo und WiSo beim Aufgabenaufbau?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 124.76,
+        "endSec": 143.36,
+        "text": "In Geschäftsprozesse bekommst du vier große ungebundene Handlungssituationen mit insgesamt 67 Punkten sowie zwölf gebundene Multiple-Choice- oder Rechenaufgaben für den Lösungsbogen mit zusammen 33 Punkten — genau 2,75 Punkte pro Aufgabe."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 143.64,
+        "endSec": 148.51,
+        "text": "Und Kundenkommunikation sowie Wirtschafts- und Sozialkunde?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 148.79,
+        "endSec": 172.31,
+        "text": "KuKo ist zu 100 Prozent offen und ungebunden: Aufgabe eins prüft Vertragsabwicklung für 40 Punkte, Aufgabe zwei Kundenkommunikation für 60 Punkte. WiSo besteht aus 30 gebundenen oder offenen Rechenaufgaben auf dem Lösungsbogen, je 3,33 Punkte, insgesamt wieder 100 Punkte."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 172.59,
+        "endSec": 177.39,
+        "text": "Und nach welchen Grenzen wird hinterher die IHK-Note berechnet?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 177.67,
+        "endSec": 196.29,
+        "text": "Für alle Bereiche gilt immer derselbe IHK-Schlüssel: ab 92 Punkten gibt es eine Eins, ab 81 eine Zwei, ab 67 eine Drei, ab 50 eine Vier — und unter 30 Punkten droht das berüchtigte Ungenügend, also Note Sechs."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 196.94,
+        "endSec": 206.01,
+        "text": "Apropos unter 30 Punkte: Beim Bestehen gibt es laut der Prüfungsstruktur-Präsentation gleich vier Hürden, die gleichzeitig erfüllt sein müssen."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 206.29,
+        "endSec": 239.49,
+        "text": "Ganz genau, die nennt man Sperrklauseln. Erstens: Gesamtergebnis aus Teil 1 und Teil 2 mindestens 50 Punkte. Zweitens: Gesamtergebnis in Teil 2 mindestens 50 Punkte. Drittens: In mindestens drei der vier Teil-2-Bereiche mindestens 50 Punkte. Und viertens — extrem wichtig: In keinem einzigen Bereich von Teil 2 unter 30 Punkte, sonst ist die gesamte Prüfung nicht bestanden!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 239.77,
+        "endSec": 248.05,
+        "text": "Was passiert, wenn am 28. April 2027 doch ein Fach knapp unter 50 Punkte rutscht?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 248.33,
+        "endSec": 273.17,
+        "text": "Dann greift die mündliche Ergänzungsprüfung. Du kannst sie beantragen, wenn ein schriftlicher Teil-2-Bereich unter 50 liegt und die Verbesserung rechnerisch fürs Bestehen entscheidend ist. Sie dauert etwa 15 Minuten ohne Vorbereitungszeit, und die Note zählt im Verhältnis zwei zu eins: zwei Teile schriftlich, ein Teil mündlich."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 273.82,
+        "endSec": 281.04,
+        "text": "Wie sollten wir beim Lernen die Inhalte rund um unser Modellunternehmen und das spätere Fachgespräch einordnen?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 281.32,
+        "endSec": 304.58,
+        "text": "Fast jede GP-, KuKo- und WiSo-Prüfung spielt bei der Globetrader GmbH in Köln-Mülheim: Fachhändler für Outdoor, Sport, Reisen und Vermietung, 81 Beschäftigte inklusive fünf Auszubildenden, Betriebsrat, JAV und Tarifbindung, Multichannel im B2C und B2B."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 304.86,
+        "endSec": 311.98,
+        "text": "Und beim fallbezogenen Fachgespräch nach dem schriftlichen Teil zählt die Praxis aus dem eigenen Ausbildungsbetrieb!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 312.26,
+        "endSec": 338.47,
+        "text": "Stimmt! Dafür schreibst du einen höchstens dreiseitigen Report plus bis zu fünf Seiten Anlagen zu einem von vier Wahlgebieten — etwa Online-Vertriebskanal, Nutzungsprozesse, Online-Marketing oder kaufmännisches Controlling. Benotet wird später ausschließlich das maximal 20-minütige Fachgespräch selbst, ohne Beamer, direkt anhand deiner Anlagen."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 339.12,
+        "endSec": 346.08,
+        "text": "Fassen wir noch drei echte Punkteretter für die Klausur zusammen! Was ist Regel Nummer eins?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 346.36,
+        "endSec": 384.83,
+        "text": "Erstens: Aufgabentext exakt lesen! Wenn die IHK genau drei Aspekte verlangt und du schreibst fünf hin, werden nur die ersten drei bewertet. Zweitens: Im Teil KuKo gilt dein Anspruch auf den freien Vortag nach Paragraf 15 BBiG — am 27. April 2027 bist du bezahlt freigestellt! Drittens: Stets das aktuelle Recht 2027 anwenden — also DDG, TDDDG, PAngV und BFSG. Damit legen wir direkt los!"
+      }
+    ]
+  },
+  {
+    "id": "ep02",
+    "number": 2,
+    "title": "GP 01: Online-Vertriebskanäle, Re-Commerce, UX & Funnel",
+    "subtitle": "Shop vs. Marktplatz, ERP vs. PIM vs. LVS, Scrum-Rollen, Micro-Conversions und ROPO",
+    "area": "Geschäftsprozesse (GP 01)",
+    "akaCodes": [
+      "GP 01"
+    ],
+    "audioUrl": "./audio/ep02.mp3",
+    "durationSec": 399.8,
+    "fileSizeBytes": 3198957,
+    "keyTakeaways": [
+      "Eigener Shop bietet Datenhoheit & Marge; Marktplätze bieten sofortige Reichweite gegen Provision.",
+      "Saubere Systemtrennung: ERP (Preise/Aufträge), PIM (Beschreibungen/Attribute/Medien), LVS (Bestände/Lagerplätze).",
+      "Conversion Funnel unterscheidet Macro-Conversion (Kauf) von Micro-Conversions (Produktklick, Warenkorb, Checkout).",
+      "Lastenheft (WAS der Auftraggeber will) vs. Pflichtenheft (WIE der Dienstleister umsetzt) sowie Scrum-Rollen."
+    ],
+    "chapters": [
+      {
+        "title": "1. Eigener Online-Shop, Marktplätze & Re-Commerce",
+        "startSec": 0.65
+      },
+      {
+        "title": "2. Systemlandschaft: ERP, PIM, LVS & B2B-Schnittstellen",
+        "startSec": 104.94
+      },
+      {
+        "title": "3. UX, Eye-Tracking, Micro-Conversions & Mobile Funnel",
+        "startSec": 178.21
+      },
+      {
+        "title": "4. Projekte mit Dienstleistern: Lastenheft, Make-or-Buy & Scrum",
+        "startSec": 270.45
+      },
+      {
+        "title": "5. Schnell-Check: Checkout-Abbrüche & Markenrecht bei Gebrauchtware",
+        "startSec": 337.05
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 0.65,
+        "endSec": 11.31,
+        "text": "Willkommen zu Episode 2! Wir starten mit GP 01, einem Viertel der gesamten GP-Prüfung: Online-Vertriebskanal auswählen und einsetzen."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 11.59,
+        "endSec": 27.95,
+        "text": "In 12 von 13 untersuchten Prüfungen taucht GP 01 massiv auf — besonders gerne als Vergleich zwischen dem eigenen Online-Shop, großen Marktplätzen, Spezialmarktplätzen, einer eigenen Shopping-App oder Social Commerce."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 28.23,
+        "endSec": 34.21,
+        "text": "Wie argumentiere ich in einer offenen GP-Aufgabe sauber für oder gegen einen Marktplatz?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 34.49,
+        "endSec": 60.12,
+        "text": "Immer aus zwei Perspektiven: Reichweite und Vertrauen gegen Marge und Datenhoheit. Auf einem Marktplatz profitierst du sofort von Millionen Käufern und schneller Internationalisierung. Aber du zahlst Verkaufsprovisionen von oft acht bis achtzehn Prozent, hast kaum Zugriff auf First-Party-Kundendaten und kämpfst im direkten Preisvergleich um die Buy-Box."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 60.4,
+        "endSec": 68.27,
+        "text": "Und was ist mit dem brandaktuellen Thema aus Sommer 2026: Re-Commerce und Vermiet-Plattformen?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 68.55,
+        "endSec": 104.29,
+        "text": "Da musst du die operativen Unterschiede zur Neuware kennen! Im Re-Commerce — wie bei preloved goods — ist jeder Artikel ein Unikat. Er muss einzeln auf Echtheit und Funktion geprüft, individuell fotografiert und bepreist werden. In Sommer 2026 zeigte die Retourenstatistik zudem: Bekleidung eignet sich perfekt, weil dort mit 640 aus 32.000 Retouren genug Sortimentstiefe anfällt, während Ausrüstung schlicht zu wenig Volumen hatte."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 104.94,
+        "endSec": 114.42,
+        "text": "Kommen wir zum beliebten Technik-Klassiker in GP 01: Welche Rolle spielen ERP, PIM und LVS beim Aufbau eines neuen Kanals?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 114.7,
+        "endSec": 142.61,
+        "text": "Trenne die Systeme haarscharf! Das ERP — Enterprise Resource Planning — ist das kaufmännische Gehirn: Einkaufspreise, Verkaufspreise, Aufträge, Kundenstammdaten und Buchhaltung. Das PIM — Product Information Management — verwaltet alle Marketingdaten: Beschreibungen, Attribute, Größentabellen, Übersetzungen und Bilder für Shop, Marktplatz und Print."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 142.89,
+        "endSec": 146.95,
+        "text": "Und wie verhindert das LVS teure Überbuchungen?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 147.23,
+        "endSec": 177.56,
+        "text": "Das Lagerverwaltungssystem weiß exakt, in welchem Regalfach wie viele Stück physisch liegen und steuert Picking und Packing. Echtzeit-APIs zwischen LVS, ERP und Shop verhindern, dass ausverkaufte Ware weiter bestellt wird. Im B2B-Geschäft solltest du außerdem EDI für elektronischen Belegaustausch sowie OCI- oder PunchOut-Kataloge kennen, mit denen Geschäftskunden direkt aus ihrem Einkaufssystem heraus bestellen."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 178.21,
+        "endSec": 189.95,
+        "text": "Wenn der Kanal steht, schauen Prüfer in GP 01 fast immer auf Analytics-Daten, Bounce Rates und den Conversion Funnel. Was ist in den Altklausuren aufgefallen?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 190.23,
+        "endSec": 214.47,
+        "text": "Ein Muster wiederholt sich in Winter 2021/22, Winter 2023/24 und Sommer 2026: Du bekommst Funnel-Zahlen, etwa von Landingpage zu Kategorie, Warenkorb und Abschluss, und sollst erklären, warum eine niedrige Gesamt-Conversion-Rate allein nichts verrät!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 214.75,
+        "endSec": 228.62,
+        "text": "Genau: Wenn wie in Winter 2023/24 ganze 80 Prozent von der Landingpage auf die Kategorie weiterklicken, ist nicht die Anzeige schuld, sondern die Produkt- oder Kategorieseite dahinter!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 228.9,
+        "endSec": 269.8,
+        "text": "Perfekt erkannt! Deshalb zerlegst du den Trichter in Micro-Conversions — also messbare Zwischenschritte wie Filter-Klick, Produktansicht, Add-to-Cart oder Newsletter-Anmeldung. Im Sommer 2026 lag die Abschlussrate aus dem Checkout im Outlet-Shop bei sagenhaften 73 Prozent gegenüber 28 Prozent im Hauptshop, obwohl weniger Besucher überhaupt in den Warenkorb klickten. Und vergiss nicht den Mobile-Effekt: Wenn Smartphone-Zugriffe auf 50 Prozent steigen, zieht ein schwacher Mobile Checkout mit Pflichtregistrierung die Gesamt-CR sofort nach unten!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 270.45,
+        "endSec": 278.22,
+        "text": "Kommen wir zu Handlungskomplex 06: Zusammenarbeit mit internen und externen Dienstleistern bei Shop-Projekten."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 278.5,
+        "endSec": 304.9,
+        "text": "Hier prüft die IHK zwei Klassiker. Erstens Wasserfall-Dokumente: Das Lastenheft schreibt der Auftraggeber — es beschreibt WAS wir brauchen. Das Pflichtenheft schreibt der Dienstleister — es beschreibt WIE er es technisch umsetzt. Und bei Make-or-Buy vergleichst du Eigenentwicklung gegen Agentur oder SaaS nach Kosten, Zeitdruck, internem Know-how und Unabhängigkeit."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 305.18,
+        "endSec": 309.17,
+        "text": "Und zweitens agile Software-Projekte mit Scrum?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 309.45,
+        "endSec": 336.4,
+        "text": "Ja! Merke dir die drei Rollen: Der Product Owner vertritt den Kundenwert und priorisiert das Product Backlog. Der Scrum Master achtet auf die Scrum-Regeln und beseitigt Hindernisse. Das Entwicklungsteam setzt die Sprints selbstorganisiert um. Im Sprint Review zeigt man das Ergebnis den Stakeholdern, in der Sprint Retrospective verbessert man die Team-Zusammenarbeit."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 337.05,
+        "endSec": 346.55,
+        "text": "Lass uns noch zwei typische Fangfragen aus GP 01 testen! Frage eins: Warum brechen Kunden kurz vor Kaufabschluss ab?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 346.83,
+        "endSec": 369.2,
+        "text": "Die Top-vier-Gründe sind unerwartete Versandkosten im letzten Schritt, fehlende Wunschzahlungsarten wie PayPal oder Rechnungskauf, Zwang zur Konto-Registrierung statt Gastbestellung und schlechte mobile Bedienbarkeit. Abhilfe schaffen Tunneling im Checkout, Fortschrittsbalken und transparente Gesamtkosten ab dem Warenkorb."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 369.48,
+        "endSec": 378.79,
+        "text": "Und Frage zwei aus Sommer 2026: Darf Globetrader gebrauchte Markenjacken ohne offizielle Herstellerlizenz verkaufen?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 379.07,
+        "endSec": 399.79,
+        "text": "Ja! Nach dem markenrechtlichen Erschöpfungsgrundsatz in Paragraf 24 Markengesetz darf rechtmäßig im EWR in Verkehr gebrachte Originalware auch ohne Vertriebslizenz gebraucht weiterverkauft werden. Ein absoluter Klassiker für volle 2,75 MC-Punkte!"
+      }
+    ]
+  },
+  {
+    "id": "ep03",
+    "number": 3,
+    "title": "E-Commerce-Recht 2027: DDG, TDDDG, DSGVO, UWG, PAngV & BFSG",
+    "subtitle": "Alle Pflichtgesetze auf aktuellem Stand April 2027 — und welche veralteten 2020er Paragrafen du streichen musst",
+    "area": "Recht & Compliance",
+    "akaCodes": [
+      "GP 01",
+      "GP 03",
+      "KuKo 01",
+      "KuKo 02"
+    ],
+    "audioUrl": "./audio/ep03.mp3",
+    "durationSec": 376.8,
+    "fileSizeBytes": 3014253,
+    "keyTakeaways": [
+      "§ 5 DDG ersetzt § 5 TMG beim Impressum; § 25 TDDDG ersetzt TTDSG beim Cookie-Consent.",
+      "EU-OS-Plattform (ODR) wurde am 20.07.2025 abgeschaltet — Verlinkungspflicht entfallen (§ 36 VSBG bleibt).",
+      "§ 11 PAngV verlangt bei Rabatten Angabe des niedrigsten Preises der letzten 30 Tage.",
+      "BFSG verpflichtet seit 28.06.2025 B2C-Shops zu Barrierefreiheit; § 312k BGB verlangt den Online-Kündigungsbutton."
+    ],
+    "chapters": [
+      {
+        "title": "1. Impressum (§ 5 DDG), Button-Lösung & Ende der OS-Plattform",
+        "startSec": 0.65
+      },
+      {
+        "title": "2. Cookies (§ 25 TDDDG), DSGVO-Einwilligung & Löschkonzepte",
+        "startSec": 95.52
+      },
+      {
+        "title": "3. UWG, Preisangabenverordnung (30-Tage-Regel) & Markenrecht",
+        "startSec": 181.83
+      },
+      {
+        "title": "4. Barrierefreiheit (BFSG), Kündigungsbutton & Sortimentsgesetze",
+        "startSec": 264.18
+      },
+      {
+        "title": "5. Schnell-Check: Urheberrecht, VerpackG & ElektroG",
+        "startSec": 336.15
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 0.65,
+        "endSec": 16.87,
+        "text": "Episode 3 ist deine juristische Lebensversicherung für den 28. April 2027! Clara, in älteren Klausuren von 2020 bis 2023 stehen Gesetze, die es so gar nicht mehr gibt."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 17.15,
+        "endSec": 51.47,
+        "text": "Richtig, und im AKA-Katalog steht ausdrücklich: Es gilt immer das zum Prüfungstermin aktuelle Recht! Update Nummer eins: Das alte Telemediengesetz TMG heißt seit Mai 2024 Digitale-Dienste-Gesetz, kurz DDG. Die Impressumspflicht — Name, Rechtsform, Anschrift, Vertretungsberechtigte, E-Mail plus zweiter schneller Kontaktweg, Handelsregister und USt-IdNr. — steht also jetzt in Paragraf 5 DDG!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 51.75,
+        "endSec": 58.62,
+        "text": "Und im Sommer 2026 GP kam sogar die Frage nach dem Impressum im Newsletter dran!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 58.9,
+        "endSec": 94.87,
+        "text": "Ja, Aufgabe 3.5: Jede geschäftsmäßige Marketing-E-Mail braucht ein vollständiges Impressum beziehungsweise einen klaren Link darauf — unabhängig davon, ob ein Double-Opt-In vorliegt! Update Nummer zwei: Die europäische OS-Plattform zur Online-Streitbeilegung wurde am 20. Juli 2025 endgültig eingestellt. Der alte ODR-Link muss aus dem Impressum raus; bestehen bleibt nur die Information nach Paragraf 36 VSBG zur Verbraucherschlichtungsstelle."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 95.52,
+        "endSec": 100.88,
+        "text": "Wie sieht es beim Thema Cookies, Tracking-Pixel und Newsletter-Daten aus?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 101.16,
+        "endSec": 132.38,
+        "text": "Update Nummer drei: Aus dem TTDSG wurde 2024 das TDDDG! Paragraf 25 TDDDG verlangt vor dem Setzen nicht technisch notwendiger Cookies oder Tracking-Pixel eine echte, aktive Einwilligung. Vorangekreuzte Kästchen oder versteckte Ablehnen-Buttons über Dark Patterns sind unzulässig! Technisch notwendige Cookies wie der Warenkorb dürfen dagegen ohne Einwilligung laufen."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 132.66,
+        "endSec": 142.0,
+        "text": "Im Sommer 2026 gab es in KuKo sogar 16 Punkte allein auf DSGVO-Einwilligung und Datenlöschung beim Mietgeschäft!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 142.28,
+        "endSec": 181.18,
+        "text": "Ja! Die vier Kernpunkte aus der Musterlösung solltest du auswendig kennen: Erstens aktive, freiwillige Einwilligung ohne vorangekreuzte Checkbox. Zweitens informierte Einwilligung mit Zweckbindung in der Datenschutzerklärung. Drittens einfacher Widerruf jederzeit per Link oder Support-Kontakt. Viertens automatisierte, sichere Löschung oder Anonymisierung nach Fristablauf — zum Beispiel 30 Tage nach Ende des Mietvorgangs — natürlich unter Beachtung steuerlicher Aufbewahrungspflichten nach HGB und Abgabenordnung für Rechnungsbelege!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 181.83,
+        "endSec": 188.65,
+        "text": "Kommen wir zu Rabatten, Werbung und Preisen im Shop: Worauf achtet das UWG und die neue PAngV?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 188.93,
+        "endSec": 221.33,
+        "text": "Update Nummer vier ist Paragraf 11 der Preisangabenverordnung: Wenn Globetrader einen Streichpreis oder Rabatt bewirbt — etwa 119 statt 169 Euro —, muss daneben der niedrigste Gesamtpreis der letzten 30 Tage vor der Preissenkung genannt werden! Das verhindert künstliche Preiserhöhungen kurz vorm Black Friday. Außerdem gelten bei Grundpreisen einheitlich Kilogramm, Liter oder Meter ohne alte 100-Gramm-Ausnahmen."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 221.61,
+        "endSec": 225.88,
+        "text": "Welche UWG-Fallen prüft die IHK noch regelmäßig?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 226.16,
+        "endSec": 263.53,
+        "text": "Vier Dauerbrenner: Erstens Schleichwerbung durch nicht markierte Influencer-Posts oder Fake-Bewertungen — bei Produktbewertungen muss offengelegt werden, ob deren Echtheit geprüft wird. Zweitens Fake-Countdowns wie künstliche Verknappung. Drittens E-Mail-Werbung ohne Double-Opt-In nach Paragraf 7 UWG — die Bestandskundenausnahme gilt nur für eigene ähnliche Waren mit klarem Hinweis bei Erhebung. Und viertens im SEA-Bereich: Beim Brand Bidding darf die fremde Marke nicht irreführend im Anzeigentext auftauchen!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 264.18,
+        "endSec": 272.62,
+        "text": "Welche neuen B2C-Pflichten rund um Barrierefreiheit und Verträge gelten bis April 2027?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 272.9,
+        "endSec": 304.99,
+        "text": "Update Nummer fünf: Seit dem 28. Juni 2025 verpflichtet das Barrierefreiheitsstärkungsgesetz, kurz BFSG, fast alle B2C-Online-Shops — ausgenommen nur Kleinstunternehmen unter zehn Mitarbeitern und höchstens zwei Millionen Euro Umsatz — zu barrierefreier UX: saubere Kontraste, Alt-Texte für Screenreader, Tastaturbedienbarkeit, klare Fehlermeldungen und eine Barrierefreiheitserklärung."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 305.27,
+        "endSec": 310.1,
+        "text": "Und bei Abos oder Dauermietverträgen sowie der Produkt-Compliance?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 310.38,
+        "endSec": 335.5,
+        "text": "Update Nummer sechs: Für online abschließbare Dauerschuldverhältnisse verlangt Paragraf 312k BGB einen leicht auffindbaren, zweistufigen Kündigungsbutton ohne Login-Hürde. Dazu kommen direkt über dem Kaufbutton die Button-Lösung nach Paragraf 312j BGB sowie die zwölfmonatige Beweislastumkehr bei Sachmängeln im B2C."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 336.15,
+        "endSec": 343.35,
+        "text": "Noch drei blitzschnelle Spezialgesetze aus dem AKA-Katalog: Urheberrecht, VerpackG und ElektroG!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 343.63,
+        "endSec": 376.68,
+        "text": "Beim Urheberrecht gilt: Produktfotos vom Hersteller oder aus Datenbanken brauchen immer explizite Nutzungsrechte — ein fehlendes Copyright-Symbol macht sie nicht frei! Beim Verpackungsgesetz sind Online-Händler verpflichtet, Versandverpackungen vor dem ersten Versand bei LUCID zu registrieren und über ein Duales System zu lizenzieren. Und beim ElektroG braucht jede Elektronik vor Verkauf eine WEEE-Registrierung bei der stiftung ear samt Rücknahmepflichten für Altgeräte."
+      }
+    ]
+  },
+  {
+    "id": "ep04",
+    "number": 4,
+    "title": "GP 02: Sortiment, SWOT-Strategien, Nutzwertanalyse & A/B-Tests",
+    "subtitle": "Wie die IHK strategische Entscheidungen bewertet — mit echten Fällen aus Sommer 2025 und Sommer 2026",
+    "area": "Geschäftsprozesse (GP 02)",
+    "akaCodes": [
+      "GP 02"
+    ],
+    "audioUrl": "./audio/ep04.mp3",
+    "durationSec": 326.9,
+    "fileSizeBytes": 2615277,
+    "keyTakeaways": [
+      "SWOT trennt intern (Strengths/Weaknesses) von extern (Opportunities/Threats) und bildet SO/WO/ST/WT-Strategien.",
+      "Marktpotenzial ≥ Marktvolumen ≥ eigener Umsatz (Marktanteil = Umsatz / Marktvolumen × 100).",
+      "Renner-Penner-Portfolio & Verbundeffekte prüfen vor jeder Produktelimination!",
+      "Saubere A/B-Tests: zeitgleich, zufällig, ein Parameter, bis zur statistischen Signifikanz."
+    ],
+    "chapters": [
+      {
+        "title": "1. SWOT-Analyse & die vier Normstrategien",
+        "startSec": 0.65
+      },
+      {
+        "title": "2. Marktpotenzial, Marktvolumen & Nutzwertanalyse",
+        "startSec": 68.24
+      },
+      {
+        "title": "3. Sortimentsstruktur, Diversifikation & Renner-Penner",
+        "startSec": 150.44
+      },
+      {
+        "title": "4. A/B-Testing, Multivariates Testen & Qualitätssicherung",
+        "startSec": 226.71
+      },
+      {
+        "title": "5. Schnell-Check: Diversifikation, Dropshipping & Bestellstruktur",
+        "startSec": 287.63
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 0.65,
+        "endSec": 10.54,
+        "text": "Hallo zu Episode 4! Heute knacken wir den ersten großen Block aus GP 02: Sortimentsstrategien, Marktanalysen und Tests."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 10.82,
+        "endSec": 27.16,
+        "text": "Wenn du dir die letzten Klausuren anschaust, stolperst du sofort über zwei Methoden: SWOT-Analyse in Sommer 2026 und Sommer 2022 sowie Nutzwertanalyse in Sommer 2025."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 27.44,
+        "endSec": 32.29,
+        "text": "Worauf ziehen Korrektoren bei der SWOT-Analyse sofort Punkte ab?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 32.57,
+        "endSec": 67.59,
+        "text": "Wenn Prüflinge interne und externe Faktoren verwechseln! Merke: Strengths und Weaknesses liegen immer IM eigenen Unternehmen — wie hohe Outdoor-Expertise oder fehlende Miet-Software bei Globetrader. Opportunities und Threats kommen von AUSSEN aus dem Markt — wie wachsender Nachhaltigkeitstrend oder neue Konkurrenzplattformen. Und bei den vier Strategien — SO offensiv, WO aufholen, ST abwehren, WT Risiko absichern — immer konkret auf das Fallbeispiel beziehen!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 68.24,
+        "endSec": 77.96,
+        "text": "Im Sommer 2026 sollten Prüflinge auch ein Schaubild zu Marktpotenzial, Marktvolumen und Marktanteil ergänzen und definieren."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 78.24,
+        "endSec": 112.8,
+        "text": "Genau, und diese Dreiteilung sitzt in zwei Minuten: Marktpotenzial ist das theoretische Maximum — alle Kunden, die das Produkt überhaupt nutzen könnten. Marktvolumen ist der realisierte Gesamtumsatz aller Anbieter am Markt zusammen. Und unser Marktanteil ist der eigene Anteil am Marktvolumen in Prozent. Um das Potenzial für neue Mietmodelle zu erforschen, nutzt du Primärforschung wie eigene Kundenumfragen oder Sekundärforschung wie Statista- und bevh-Studien."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 113.08,
+        "endSec": 120.11,
+        "text": "Wie punkte ich bei der Nutzwertanalyse, zum Beispiel wenn Globetrader zwischen drei Marktplätzen wählt?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 120.39,
+        "endSec": 149.79,
+        "text": "In fünf klaren Schritten: Kriterien definieren, prozentual gewichten auf insgesamt 100 Prozent, jedes Angebot von 1 bis 10 bepunkten, Teilnutzwerte durch Multiplikation berechnen und addieren. Wichtig für Diskussionsfragen: Die Nutzwertanalyse macht qualitative Kriterien wie Markenimage oder Supportqualität vergleichbar — ihr Nachteil bleibt die Subjektivität bei der Gewichtung und Punktevergabe."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 150.44,
+        "endSec": 157.18,
+        "text": "Schauen wir ins Sortiment selbst: Sortimentsbreite, Sortimentstiefe, NOS und Renner-Penner."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 157.46,
+        "endSec": 183.79,
+        "text": "Breite heißt: wie viele verschiedene Kategorien wir führen — im Winter 2025/26 nahm die Breite zu, weil die neue Kategorie E-Bike-Vermietung dazukam. Tiefe heißt: wie viele Varianten, Farben oder Größen wir innerhalb einer Kategorie haben. NOS steht für Never-Out-of-Stock, also ganzjährig lieferbare Standards."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 184.07,
+        "endSec": 191.53,
+        "text": "Und im Sommer 2025 kam das Portfolio mit Rennern, Gewinnern, Schläfern und Pennern dran!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 191.81,
+        "endSec": 226.06,
+        "text": "Richtig: Renner verkaufen sich oft bei schlankem Lagerbestand; Penner bringen kaum Umsatz und binden teures Lagerkapital. Aber Achtung vor der Prüfungsfalle Produktelimination: Bevor du einen Penner aus dem Sortiment wirfst, prüfst du immer Verbundeffekte! Manches Nischen-Zubehör hat zwar wenig eigenen Deckungsbeitrag, bringt aber Kunden für hochmargige Hauptartikel in den Shop. Lieber erst über Bundles oder outlet.globetrader.de abverkaufen!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 226.71,
+        "endSec": 233.6,
+        "text": "Einmal Sortiment optimieren, zweitens Shop testen: Wie baut man einen sauberen A/B-Test auf?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 233.88,
+        "endSec": 264.36,
+        "text": "Nach dem Ceteris-paribus-Prinzip: Genau ein Element verändern — zum Beispiel grüner gegen blauer Checkout-Button — Besucher zufällig und gleichzeitig auf A und B verteilen, vorher Hypothese und KPI definieren und abwarten, bis statistische Signifikanz von meist 95 Prozent erreicht ist. Willst du mehrere Elemente gleichzeitig kombinieren, brauchst du einen Multivariaten Test — der erfordert aber viel höheren Traffic."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 264.64,
+        "endSec": 269.08,
+        "text": "Und wie sichere ich im Alltag die Sortimentsqualität im Shop?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 269.36,
+        "endSec": 286.98,
+        "text": "Über zwei klassische Kennzahlen aus dem AKA-Katalog: Null-Treffer-Anzeigen in der Shopsuche senken durch Synonyme und Fehlertoleranz, und 404-Fehlerseiten regelmäßig monitoren sowie per 301-Weiterleitung auf passende Alternativen lenken."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 287.63,
+        "endSec": 296.41,
+        "text": "Noch drei Begriffe aus GP 02 zum Abrunden: Was unterscheidet horizontale, vertikale und laterale Diversifikation?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 296.69,
+        "endSec": 326.81,
+        "text": "Horizontal erweitert auf gleicher Stufe — Outdoorhändler nimmt E-Bikes auf. Vertikal geht vor- oder rückwärts in der Wertschöpfungskette — eigene Produktion oder Re-Commerce-Ankauf. Lateral erschließt ein völlig fremdes Geschäftsfeld. Und bei der Bestellstruktur im Lager kennst du noch Einpöster mit nur einem Artikel gegenüber Mehrpöstern — wobei Sendungsteilung immer doppelte Logistikkosten und CO2 verursacht!"
+      }
+    ]
+  },
+  {
+    "id": "ep05",
+    "number": 5,
+    "title": "GP 02 Rechnen: Vorwärts-, Rückwärts-, Differenzkalkulation & Dynamic Pricing",
+    "subtitle": "Das komplette Handelskalkulations-Schema inklusive Im-Hundert-Rechnung und dem E-Bike-Fall aus Winter 2025/26",
+    "area": "Geschäftsprozesse (GP 02)",
+    "akaCodes": [
+      "GP 02"
+    ],
+    "audioUrl": "./audio/ep05.mp3",
+    "durationSec": 337.7,
+    "fileSizeBytes": 2702061,
+    "keyTakeaways": [
+      "Bezugskalkulation: LEP − Rabatt = ZEP − Skonto = BEP + Bezugskosten = Bezugspreis.",
+      "Verkaufskalkulation: + HKZ = Selbstkosten + Gewinn = Barverkaufspreis (BVP).",
+      "Achtung IM Hundert bei Kundenskonto & Kundenrabatt: teilen durch (1 − p), nicht multiplizieren!",
+      "Kalkulationszuschlag (auf BP) vs. Handelsspanne (auf Netto-VK)."
+    ],
+    "chapters": [
+      {
+        "title": "1. Die Bezugskalkulation am E-Bike-Beispiel",
+        "startSec": 0.65
+      },
+      {
+        "title": "2. Vom Bezugspreis zum Bruttoverkaufspreis (Im-Hundert-Regel!)",
+        "startSec": 85.59
+      },
+      {
+        "title": "3. Rückwärtskalkulation, Differenzkalkulation & Handelsspanne",
+        "startSec": 157.97
+      },
+      {
+        "title": "4. Dynamic Pricing & rechtliche Grenzen",
+        "startSec": 231.1
+      },
+      {
+        "title": "5. Schnell-Check: Typisches Rechenbeispiel im Kopf durchgespielt",
+        "startSec": 270.7
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 0.65,
+        "endSec": 14.38,
+        "text": "Hand aufs Herz: Handelskalkulation taucht in 9 von 13 Prüfungsjahrgängen auf und bringt oft zehn oder mehr sichere Rechenpunkte — wenn man zwei Fallen vermeidet. Clara, starten wir von ganz oben!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 14.66,
+        "endSec": 43.94,
+        "text": "Los geht's mit der Bezugskalkulation, exakt wie in Winter 2025/26 mit den E-Bikes von Globetrader: Ausgangspunkt ist immer der Listeneinkaufspreis netto, kurz LEP, dort 6.200 Euro. Davon ziehst du zuerst den Lieferantenrabatt von 10 Prozent ab, also minus 620 Euro — ergibt den Zieleinkaufspreis von 5.580 Euro."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 44.22,
+        "endSec": 50.43,
+        "text": "Jetzt kommt Falle Nummer eins: Kommen die Bezugskosten vor oder nach dem Lieferantenskonto?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 50.71,
+        "endSec": 84.94,
+        "text": "Immer NACH dem Skonto! Vom Zieleinkaufspreis 5.580 Euro rechnest du zwei Prozent Lieferantenskonto ab — das sind 111,60 Euro — und landest beim Bareinkaufspreis von 5.468,40 Euro. Erst jetzt addierst du die Bezugskosten für Fracht und Transportversicherung von 26,60 Euro und erhältst den Bezugspreis oder Einstandspreis von genau 5.495,00 Euro."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 85.59,
+        "endSec": 92.04,
+        "text": "Wie geht die Vorwärtskalkulation vom Bezugspreis aus weiter bis zum Endpreis im Online-Shop?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 92.32,
+        "endSec": 105.09,
+        "text": "Auf den Bezugspreis schlägst du den Handlungskostenzuschlag auf — das ergibt den Selbstkostenpreis. Darauf kommt der gewünschte Gewinnzuschlag, und du stehst beim Barverkaufspreis netto."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 105.37,
+        "endSec": 114.08,
+        "text": "Und genau beim Übergang vom Barverkaufspreis zum Zielverkaufspreis und Listenverkaufspreis passiert in Klausuren der häufigste Fehler!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 114.36,
+        "endSec": 157.32,
+        "text": "Ja, das berühmte Rechnen IM Hundert! Wenn ein Kunde zwei Prozent Skonto oder zehn Prozent Rabatt bekommt, werden diese Prozentwerte vom späteren Ziel- beziehungsweise Listenverkaufspreis abgezogen. Deshalb darfst du auf den Barverkaufspreis NICHT einfach zwei Prozent aufschlagen! Du rechnest: Zielverkaufspreis = Barverkaufspreis geteilt durch 0,98. Und dann Listenverkaufspreis netto = Zielverkaufspreis geteilt durch 0,90! Ganz am Schluss kommen noch 19 Prozent Umsatzsteuer drauf — mal 1,19 — fertig ist der Bruttoverkaufspreis."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 157.97,
+        "endSec": 167.14,
+        "text": "Im E-Commerce ist der Verkaufspreis oft durch Marktplätze oder Konkurrenz vorgegeben. Welche Kalkulationsarten braucht man dann?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 167.42,
+        "endSec": 192.77,
+        "text": "Bei der Rückwärtskalkulation startest du unten beim vorgegebenen Brutto-Marktpreis, teilst zuerst durch 1,19 für Netto, ziehst Kundenrabatt und Kundenskonto normal VOM Hundert ab, ziehst dann Gewinn und Handlungskosten IM Hundert ab — geteilt durch 1,15 oder 1,30 — und ermittelst so den maximal bezahlbaren Einkaufspreis beim Lieferanten."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 193.05,
+        "endSec": 196.17,
+        "text": "Und bei der Differenzkalkulation?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 196.45,
+        "endSec": 230.45,
+        "text": "Dort sind Einkaufspreis oben UND Marktpreis unten fest vorgegeben. Du rechnest vorwärts bis zu den Selbstkosten und rückwärts bis zum Barverkaufspreis. Die Differenz dazwischen ist dein realer Gewinn in Euro — geteilt durch die Selbstkosten mal 100 ergibt den prozentualen Gewinn. Und denke noch an Sommer 2026 GP 1.3: Die Handelsspanne teilt den Rohgewinn durch den Netto-Verkaufspreis, nicht durch den Bezugspreis wie beim Kalkulationszuschlag!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 231.1,
+        "endSec": 237.03,
+        "text": "Wie verbindet der AKA-Katalog klassische Kalkulation mit modernem Dynamic Pricing?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 237.31,
+        "endSec": 270.05,
+        "text": "Dynamic Pricing passt Online-Preise automatisiert anhand von Nachfrage, Tageszeit, Lagerbestand, Saison oder Wettbewerberpreisen an. In der Prüfung solltest du drei Grenzen nennen: Erstens wirtschaftlich nicht unter die kurzfristige Preisuntergrenze fallen, zweitens bei Streichpreisen zwingend Paragraf 11 PAngV mit dem 30-Tage-Niedrigstpreis einhalten, und drittens keine übertriebene Preisdifferenzierung, die bei Stammkunden zu Reaktanz und Vertrauensverlust führt."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 270.7,
+        "endSec": 281.57,
+        "text": "Testen wir unsere Im-Hundert-Regel einmal an runden Zahlen zum Mitschreiben! Barverkaufspreis ist 147,00 Euro, Kundenskonto zwei Prozent."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 281.85,
+        "endSec": 311.2,
+        "text": "Sofort rechnen: 147,00 Euro entspricht 98 Prozent des Zielverkaufspreises. Also 147 geteilt durch 0,98 ergibt exakt 150,00 Euro Zielverkaufspreis! Würdest du falsch mal 1,02 rechnen, kämen 149,94 Euro heraus — und du hättest bei der Rückprobe zu wenig auf dem Konto."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 311.48,
+        "endSec": 318.18,
+        "text": "Genial! Und für die Angebotsbewertung zweier Lieferanten gilt noch eine Grundregel?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 318.46,
+        "endSec": 337.66,
+        "text": "Immer neben dem rechnerischen Bezugspreis auch qualitative Kriterien vergleichen — Lieferzeit, Mindestabnahmemenge, Zuverlässigkeit und Nachhaltigkeitszertifikate — und bei schriftlichen Kalkulationen jede Zeile sauber mit Fachbegriff beschriften, denn es gibt pro Zwischenzeile Punkte!"
+      }
+    ]
+  },
+  {
+    "id": "ep06",
+    "number": 6,
+    "title": "GP 03: Online-Marketing, Attribution & KPIs (CPC, CPM, CPO, ROAS, KUR)",
+    "subtitle": "Push & Pull, Customer Journey, Newsletter-Kennzahlen und der Max-CPC-Trick aus Sommer 2026",
+    "area": "Geschäftsprozesse (GP 03)",
+    "akaCodes": [
+      "GP 03"
+    ],
+    "audioUrl": "./audio/ep06.mp3",
+    "durationSec": 374.5,
+    "fileSizeBytes": 2996205,
+    "keyTakeaways": [
+      "Push (Social Ads, Display, Newsletter, Retargeting) vs. Pull (SEO, SEA-Suche, Content, Preisvergleich).",
+      "CTR = Klicks / Impressions; CPM = (Kosten / Impressions) × 1.000; ROAS = Umsatz / Kosten; KUR = Kosten / Umsatz.",
+      "Goldene Regel: Kampagne lohnt sich nur, solange KUR % kleiner als die Deckungsbeitragsmarge % ist!",
+      "Attributionsmodelle: Last-Click unterschätzt Awareness-Kanäle — Linear oder Badewanne verteilen fairer."
+    ],
+    "chapters": [
+      {
+        "title": "1. Push vs. Pull & Marketing über den Kundenlebenszyklus",
+        "startSec": 0.65
+      },
+      {
+        "title": "2. Alle Marketing-KPIs & die Sommer-2026-Max-CPC-Formel",
+        "startSec": 84.2
+      },
+      {
+        "title": "3. Customer Journey, Retargeting, Reaktanz & Attribution",
+        "startSec": 190.93
+      },
+      {
+        "title": "4. Newsletter-Kennzahlen, Brand Bidding & Wettbewerb",
+        "startSec": 260.91
+      },
+      {
+        "title": "5. Schnell-Check: Wann ein guter ROAS trotzdem Verlust bedeutet",
+        "startSec": 335.72
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 0.65,
+        "endSec": 11.95,
+        "text": "GP 03 — Online-Marketing entwickeln und umsetzen — tauchte in wirklich allen 13 Prüfungen auf! Clara, womit fängt der Prüfungskatalog dort an?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 12.23,
+        "endSec": 46.99,
+        "text": "Mit der Unterscheidung von Push- und Pull-Marketing, die in Winter 2024/25 auch direkt im GP-Teil abgefragt wurde. Beim Pull-Marketing hat der Kunde bereits ein Bedürfnis und sucht aktiv — etwa bei Google über SEO, bezahlte Suchanzeigen SEA, Ratgeber-Content oder Produktdatenfeeds auf Preisportalen. Beim Push-Marketing geht die Initiative vom Unternehmen aus, zum Beispiel über Social-Media-Ads, Display-Banner, Newsletter oder Retargeting."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 47.27,
+        "endSec": 54.51,
+        "text": "Und bei Kampagnen unterscheidet man drei Ziele: Neukundengewinnung, Bestandskundenbindung und Reaktivierung."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 54.79,
+        "endSec": 83.55,
+        "text": "Genau! Für Neukunden nutzt du Reichweite wie Social Ads, SEA oder Willkommensgutscheine. Für Bestandskunden personalisierte Newsletter, Cross-Selling-Anstoßketten und VIP-Angebote. Und zur Reaktivierung abgewanderter Kunden eignen sich automatisierte Trigger-Mails mit zeitlich befristetem Rabatt — vorausgesetzt, es liegt ein wirksames Double-Opt-In nach Paragraf 7 UWG vor!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 84.2,
+        "endSec": 91.06,
+        "text": "Jetzt zu den vier Abrechnungsmodellen und ihren Formeln — hier holt man sich extrem leichte Rechenpunkte."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 91.34,
+        "endSec": 121.77,
+        "text": "Gehen wir einmal glasklar durch: CPM oder TKP ist der Preis je tausend Sichtkontakte, also Werbekosten geteilt durch Impressions mal 1.000 — ideal für Markenbekanntheit. CPC ist der Preis je Klick, also Kosten durch Klicks — wie in Sommer 2026 GP 3.6 für interessierte Shop-Besucher. CPL bezahlt pro Kontakt/Lead, und CPO pro tatsächlicher Bestellung."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 122.05,
+        "endSec": 130.6,
+        "text": "Wie hängen ROAS und KUR zusammen, und wie ging die geniale Rechenaufgabe 3.7 aus Sommer 2026?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 130.88,
+        "endSec": 190.28,
+        "text": "ROAS — Return on Ad Spend — teilt Werbeumsatz durch Werbekosten. Ein ROAS von 6,0 heißt: ein Euro Werbung bringt sechs Euro Umsatz. Die KUR — Kosten-Umsatz-Relation — ist exakt der Kehrwert in Prozent: Werbekosten durch Umsatz mal 100, bei ROAS 6 also 16,67 Prozent! Und in Sommer 2026 war gefragt: Maximale KUR ist 20 Prozent, Warenkorb AOV ist 120 Euro und Conversion Rate liegt bei 4 Prozent — wie hoch darf der maximale CPC sein? Rechnung: 20 Prozent von 120 Euro sind 24 Euro maximaler CPO pro Kauf. Und da nur vier Prozent aller Klicks kaufen, darf ein Klick höchstens vier Prozent von 24 Euro kosten — exakt 0,96 Euro!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 190.93,
+        "endSec": 197.12,
+        "text": "Wie bewertet man eine Kampagne fair, wenn ein Kunde vorher drei Kanäle berührt hat?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 197.4,
+        "endSec": 232.1,
+        "text": "Über Attributionsmodelle entlang der Customer Journey! Die klassische Last-Click-Attribution gibt 100 Prozent des Umsatzes dem allerletzten Touchpoint vor dem Kauf — oft der Markensuche oder einem Gutscheinportal. Dadurch werden vorbereitende Inspiration-Kanäle wie YouTube, TikTok oder Blogbeiträge künstlich schlechtgerechnet. Besser sind lineare Attribution, Time-Decay oder das Badewannen-Modell mit je 40 Prozent für Erst- und Letztkontakt sowie 20 Prozent dazwischen."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 232.38,
+        "endSec": 237.21,
+        "text": "Und was war noch das Schlagwort 'Reaktanz' beim Retargeting?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 237.49,
+        "endSec": 260.26,
+        "text": "Wenn ein Kunde einen Rucksack angesehen hat und ihm derselbe Banner zwei Wochen lang auf jeder Website folgt — sogar noch nach dem Kauf — entsteht psychologische Abwehr, also Reaktanz! Lösung in der Prüfung: Frequency Capping setzen, also Einblendungen pro Nutzer begrenzen, und Käufer sofort aus dem Retargeting ausschließen."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 260.91,
+        "endSec": 273.3,
+        "text": "Schauen wir auf das E-Mail-Marketing aus Sommer 2026: 5.000 versendet, 4.500 zugestellt, 1.200 geöffnet, 180 Klicks."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 273.58,
+        "endSec": 302.09,
+        "text": "Achte auf die Basis! Die Klickrate CTR bezogen auf zugestellte E-Mails beträgt 180 durch 4.500 gleich 4,0 Prozent. Die Bounce Rate beschreibt die 500 unzustellbaren E-Mails, also 10 Prozent — aufgeteilt in Hard Bounces bei dauerhaft ungültigen Adressen, die sofort gelöscht werden müssen, und Soft Bounces bei vollem Postfach oder Serverstörung."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 302.37,
+        "endSec": 308.13,
+        "text": "Und worauf muss man beim Zielgruppen-Targeting und beim Wettbewerbs-Benchmarking achten?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 308.41,
+        "endSec": 335.07,
+        "text": "Im CRM wählst du für Spezialaktionen wie preloved goods gezielt nach Kaufhäufigkeit, Preissegment und Merklisten-Interessen aus. Beim Benchmarking sind Testbestellungen bei Wettbewerbern sinnvoll, um Lieferzeiten und E-Mail-Strecken zu analysieren — solange man nicht missbräuchlich stört. Und bei Brand Bidding darf eine fremde Marke niemals irreführend in der Anzeige stehen."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 335.72,
+        "endSec": 344.77,
+        "text": "Eine klassische IHK-Falle zum Schluss von GP 03: Eine Kampagne hat einen ROAS von 5,0 — ist sie automatisch rentabel?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 345.05,
+        "endSec": 374.43,
+        "text": "Aufpassen! ROAS 5,0 entspricht einer KUR von 20 Prozent. Liegt unsere Deckungsbeitragsmarge vor Werbung aber nur bei 15 Prozent, machen wir mit jeder Bestellung fünf Prozent Verlust! Deshalb immer merken: Eine Kampagne rechnet sich nur, solange die KUR unter der Deckungsbeitragsmarge liegt — oder der hohe Customer Lifetime Value die Einstiegskosten später wieder einspielt."
+      }
+    ]
+  },
+  {
+    "id": "ep07",
+    "number": 7,
+    "title": "GP 04 Teil 1: Deckungsbeitrag, Break-Even & Finanzkennzahlen",
+    "subtitle": "Teilkostenrechnung, kurz- vs. langfristige Preisuntergrenze, Fixkostendegression und Liquidität",
+    "area": "Geschäftsprozesse (GP 04)",
+    "akaCodes": [
+      "GP 04"
+    ],
+    "audioUrl": "./audio/ep07.mp3",
+    "durationSec": 368.0,
+    "fileSizeBytes": 2944173,
+    "keyTakeaways": [
+      "db = Netto-VK − variable Stückkosten; DB = db × Menge; Betriebsergebnis = DB − Fixkosten.",
+      "Break-Even-Menge = Fixkosten / db — IMMER auf ganze Stück aufrunden!",
+      "Immer zuerst Netto berechnen (/ 1,19) und Retourenmengen abziehen!",
+      "Liquidität 2. Grades = (Flüssige Mittel + Forderungen) / kurzfr. Verbindlichkeiten × 100 (ohne Vorräte!)."
+    ],
+    "chapters": [
+      {
+        "title": "1. Stückdeckungsbeitrag, Gesamt-DB & die Retourenfalle",
+        "startSec": 0.65
+      },
+      {
+        "title": "2. Break-Even-Point, Fixkostendeckung & Preisuntergrenzen",
+        "startSec": 101.96
+      },
+      {
+        "title": "3. Fixkostendegression, Preissenkung & Vollkostenrechnung",
+        "startSec": 194.21
+      },
+      {
+        "title": "4. Liquidität, Rentabilität & GuV-Konto",
+        "startSec": 277.66
+      },
+      {
+        "title": "5. Controlling-Regelkreis: Die 6 Schritte aus Sommer 2026",
+        "startSec": 325.15
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 0.65,
+        "endSec": 13.56,
+        "text": "Episode 7 widmen wir der wichtigsten Rechendisziplin im gesamten Prüfungsbereich GP: Deckungsbeitragsrechnung, Break-Even und Bilanzkennzahlen. In 11 von 13 Jahrgängen geprüft!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 13.84,
+        "endSec": 39.47,
+        "text": "Und wir machen sie jetzt unkaputtbar. Die Teilkostenrechnung teilt alle Kosten in zwei Töpfe: Fixkosten bleiben konstant unabhängig von der Verkaufsmenge — etwa Miete, Shop-Server, Grundgehälter. Variable Kosten fallen pro verkauftem Stück an — Einkaufspreis der Ware, Verpackung, Versandporto, Zahlungsgebühr oder Marktplatzprovision."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 39.75,
+        "endSec": 46.74,
+        "text": "Wie berechne ich den Deckungsbeitrag am Beispiel der Outdoor-Hosen aus Sommer 2023?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 47.02,
+        "endSec": 101.31,
+        "text": "Dort wurden 330 Hosen für 99 Euro brutto bestellt, aber 45 wurden retourniert! Schritt eins: Behaltene Absatzmenge sind nur 330 minus 45 gleich 285 Stück. Schritt zwei: Umsatzsteuer rausrechnen — 99 Euro durch 1,19 gleich 83,19 Euro Nettoverkaufspreis. Schritt drei: Variable Kosten abziehen — 54 Euro Bezugspreis und 13 Euro variable Handlungskosten ergeben 67 Euro. Bleibt ein Stückdeckungsbeitrag db von 16,19 Euro pro Hose — mal 285 Stück sind 4.614,15 Euro Gesamtdeckungsbeitrag!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 101.96,
+        "endSec": 108.39,
+        "text": "Wann hat das Unternehmen die Gewinnschwelle erreicht — und welche Fehler kosten am Break-Even-Point Punkte?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 108.67,
+        "endSec": 141.07,
+        "text": "Die Formel für die Break-Even-Menge lautet: Fixkosten geteilt durch Stückdeckungsbeitrag db. Angenommen die Fixkosten betragen 12.000 Euro und db ist 16,19 Euro — dann ergibt das 741,20 Stück. Ganz wichtig: Bei Stückzahlen IMMER auf die nächste ganze Zahl aufrunden, also 742 Hosen! Bei 741 Stück hättest du nämlich noch knapp drei Euro Verlust."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 141.35,
+        "endSec": 155.03,
+        "text": "Und bei Sommer 2026 GP 4.5 wurde nach dem prozentualen Fixkostendeckungsgrad gefragt: Mieterlöse 60.000, variable Kosten 30.000, Fixkosten 75.000."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 155.31,
+        "endSec": 193.56,
+        "text": "Genau: Gesamt-DB = 60.000 minus 30.000 gleich 30.000 Euro. Fixkostendeckung = 30.000 durch 75.000 mal 100 gleich 40 Prozent. Fehlt noch die Preisuntergrenze: Kurzfristig liegt sie genau bei den variablen Stückkosten — in Sommer 2023 bei 67 Euro, da deckt jeder Kauf zumindest Ware und Versand, ohne Verlust zu vergrößern. Langfristig müssen natürlich auch die anteiligen Fixkosten gedeckt werden, das entspricht den Selbstkosten."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 194.21,
+        "endSec": 208.25,
+        "text": "In Winter 2024/25 kam noch eine clevere Umkehraufgabe dran: Gewinn sinkt von 15.600 auf 5.000 Euro — wie weit darf der Preis von 400 Outdoor-Uhren fallen?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 208.53,
+        "endSec": 233.18,
+        "text": "Da Menge und Kosten konstant blieben, darf der gesamte Netto-Erlös genau um den Gewinnrückgang sinken: 15.600 minus 5.000 gleich 10.600 Euro. Geteilt durch 400 Uhren sind das 26,50 Euro Preissenkung pro Uhr — von 120 auf 93,50 Euro."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 233.46,
+        "endSec": 241.33,
+        "text": "Und im Sommer 2026 kam direkt die Fixkostendegression am Beispiel des Kleintransporters dran!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 241.61,
+        "endSec": 277.01,
+        "text": "Richtig! Fährt ein Transporter 45.000 statt 30.000 Kilometer im Jahr bei 9.600 Euro Fixkosten, sinkt der Fixkostenanteil von 32 Cent auf gut 21 Cent je Kilometer — die gesamten Kosten pro Kilometer fallen von 1,56 Euro auf 1,42 Euro. Wichtig daneben: Die klassische Vollkostenrechnung läuft über die drei Stufen Kostenarten, Kostenstellen im Betriebsabrechnungsbogen und Kostenträger."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 277.66,
+        "endSec": 287.26,
+        "text": "Kommen wir zu den externen Bilanz- und GuV-Kennzahlen aus Sommer 2026 und Winter 2024/25."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 287.54,
+        "endSec": 324.5,
+        "text": "Liquidität 1. Grades teilt flüssige Mittel durch kurzfristige Verbindlichkeiten mal 100. Liquidität 2. Grades addiert im Zähler die kurzfristigen Forderungen dazu — Richtwert mindestens 100 Prozent! Achtung: Vorräte bleiben bei Grad 2 draußen! Bei Rentabilität teilst du den Gewinn durch Eigenkapital für die Eigenkapitalrentabilität beziehungsweise durch Netto-Umsatz für die Umsatzrentabilität. Und im GuV-Konto zeigt die Position Eigenkapital auf der Soll-Seite unmittelbar den erzielten Reingewinn!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 325.15,
+        "endSec": 335.67,
+        "text": "Noch ein kleiner Drill zur Reihenfolgeaufgabe 4.3 aus Sommer 2026: Wie läuft eine Soll-Ist-Abweichungsanalyse Schritt für Schritt ab?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 335.95,
+        "endSec": 367.94,
+        "text": "Merke dir genau die sechs Takte: Erstens Sollwerte aus dem Budget zusammenstellen. Zweitens aktuelle Istwerte erfassen. Drittens Abweichungen zwischen Ist und Soll feststellen. Viertens Ursachen ermitteln. Fünftens für geeignete Korrekturmaßnahmen entscheiden. Und sechstens diese Maßnahmen operativ durchführen. Wenn du vorher noch relative Abweichungen berechnest, steht im Nenner immer der Sollwert!"
+      }
+    ]
+  },
+  {
+    "id": "ep08",
+    "number": 8,
+    "title": "GP 04 Teil 2: Kundenwert (RFM & CLV), EPK-Prozesse & Fulfillment",
+    "subtitle": "Kundensegmentierung, EPK-Konnektoren ohne Fehler, CSV-Import und Lager-Durchlaufzeiten",
+    "area": "Geschäftsprozesse (GP 04)",
+    "akaCodes": [
+      "GP 04"
+    ],
+    "audioUrl": "./audio/ep08.mp3",
+    "durationSec": 325.7,
+    "fileSizeBytes": 2605869,
+    "keyTakeaways": [
+      "RFM bewertet Recency (Aktualität), Frequency (Häufigkeit) und Monetary Value (Umsatz).",
+      "CLV misst den gesamten Deckungsbeitrag über die Kundenbeziehungsdauer abzgl. Akquisitionskosten.",
+      "EPK: Strenger Wechsel Ereignis (Sechseck) ↔ Funktion (abgerundetes Rechteck); nach Ereignis NIE ein XOR-/OR-Split!",
+      "CSV-Datenaufbereitung: UTF-8 Encoding, Trennzeichen, Dezimalkomma und Datumsformate prüfen."
+    ],
+    "chapters": [
+      {
+        "title": "1. RFM-Analyse & Customer Lifetime Value (CLV)",
+        "startSec": 0.65
+      },
+      {
+        "title": "2. Ereignisgesteuerte Prozesskette (EPK) fehlerfrei modellieren",
+        "startSec": 83.72
+      },
+      {
+        "title": "3. CSV-Datenaufbereitung & Tabellenkalkulation",
+        "startSec": 162.87
+      },
+      {
+        "title": "4. Logistik- & Fulfillment-KPIs (Picking, Packing, Shipping)",
+        "startSec": 221.91
+      },
+      {
+        "title": "5. Schnell-Check: Stornoquote, Widerrufsquote & Brutto- vs. Netto-Umsatz",
+        "startSec": 289.69
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 0.65,
+        "endSec": 9.65,
+        "text": "In Episode 8 schauen wir auf den zweiten Teil von GP 04: Kundenwertanalysen, Statistiken und Geschäftsprozesse mit EPK."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 9.93,
+        "endSec": 34.34,
+        "text": "Im Sommer 2026 GP 4.4 wurde direkt gefragt, wofür CLV steht und warum er wichtig ist. Customer Lifetime Value bezeichnet den gesamten Ertrag beziehungsweise Deckungsbeitrag, den ein Kunde über seine komplette Geschäftsbeziehung für das Unternehmen generiert — abzüglich Akquisitions- und Betreuungskosten."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 34.62,
+        "endSec": 41.41,
+        "text": "Wie rechnet man den einfachen CLV in einer Aufgabe aus, und wozu dient die RFM-Analyse?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 41.69,
+        "endSec": 83.07,
+        "text": "Der einfache CLV multipliziert den durchschnittlichen Deckungsbeitrag pro Kauf mit der Kaufhäufigkeit pro Jahr und der durchschnittlichen Bindungsdauer, minus einmalige Akquisitionskosten. Die RFM-Analyse ergänzt das perfekt zur Segmentierung: R steht für Recency, also Aktualität des letzten Kaufs, F für Frequency, also Kaufhäufigkeit, und M für Monetary Value, also Umsatzhöhe. Kunden mit Score 5-5-5 sind Top-VIPs; Kunden mit 1-5-5 haben früher oft und viel gekauft, waren aber lange nicht mehr aktiv — ideal für eine Reaktivierungskampagne!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 83.72,
+        "endSec": 90.51,
+        "text": "Kommen wir zur EPK — einem Thema, bei dem saubere Formalia sofort halbe und ganze Punkte retten."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 90.79,
+        "endSec": 123.31,
+        "text": "Eine EPK hat genau zwei Hauptbausteine, die sich IMMER abwechseln müssen: Das Ereignis — dargestellt als Sechseck — beschreibt einen passiven Zustand, zum Beispiel 'Bestellung eingegangen' oder 'Rechnung versendet'. Die Funktion — dargestellt als abgerundetes Rechteck — beschreibt eine aktive Aufgabe, zum Beispiel 'Lagerbestand prüfen' oder 'Paket verpacken'. Gestartet und beendet wird eine EPK stets mit einem Ereignis."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 123.59,
+        "endSec": 128.08,
+        "text": "Und wann baut man in der Prüfung eine Verzweigung falsch ein?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 128.36,
+        "endSec": 162.22,
+        "text": "Bei den drei logischen Konnektoren AND (parallel alles), OR (mindestens ein Zweig) und XOR (entweder-oder, genau ein Zweig): Ein Ereignis ist passiv und kann niemals entscheiden! Deshalb darf nach einem Ereignis NIEMALS ein aufspaltendes XOR oder OR stehen. Die Verzweigung kommt immer erst NACH einer prüfenden Funktion — etwa Funktion 'Bonität prüfen' → XOR-Split → Ereignis 'Bonität okay' oder Ereignis 'Bonität abgelehnt'."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 162.87,
+        "endSec": 173.84,
+        "text": "Im AKA-Katalog taucht unter GP 04 HK 03 ausdrücklich das Thema CSV-Dateien und Tabellenaufbereitung auf. Was kann dort gefragt werden?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 174.12,
+        "endSec": 197.47,
+        "text": "Typische Praxisfragen: Welche Probleme entstehen beim Import von Shop- oder Marktplatz-CSV-Daten in Excel? Antwort: Falsches Spaltentrennzeichen wie Komma statt Semikolon, falsche Zeichenkodierung statt UTF-8 wodurch Umlaute kaputtgehen, Punkt statt Komma bei Dezimalpreisen sowie abweichende Datumsformate."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 197.75,
+        "endSec": 204.18,
+        "text": "Und wie bereitet man unstrukturierte Daten in der Tabellenkalkulation für die Geschäftsführung auf?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 204.46,
+        "endSec": 221.26,
+        "text": "Zuerst bereinigst du Duplikate und Datentypen, vereinheitlichst Spaltennamen, wertest per Pivot-Tabelle, SUMMEWENN oder SVERWEIS nach Vertriebskanal oder Warengruppe aus und visualisierst Trends sauber als Balken- oder Liniendiagramm."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 221.91,
+        "endSec": 229.62,
+        "text": "Schauen wir auf die Prozess- und Lagerkennzahlen im Fulfillment: Durchlaufzeit, Picking, Packing und Pickfehler."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 229.9,
+        "endSec": 264.94,
+        "text": "Die interne Durchlaufzeit umfasst den Weg vom Bestelleingang bis zur Versandübergabe — unterteilt in Liegezeit, Kommissionierung alias Picking, Verpacken alias Packing und Übergabe an den Paketdienst alias Shipping. Die Pickfehlerquote teilt falsch kommissionierte Positionen durch alle kommissionierten Positionen mal 100. In Sommer 2024 KuKo lagen Pickfehler vier bis sechs Prozentpunkte über Branche — Gegenmittel waren Barcodescanner beim Picken und Kontrollwiegen am Packtisch!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 265.22,
+        "endSec": 269.44,
+        "text": "Und wie misst man, ob sich das Lager zu langsam dreht?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 269.72,
+        "endSec": 289.04,
+        "text": "Mit der Lagerumschlagshäufigkeit: Jahres-Wareneinsatz zu Einstandspreisen geteilt durch den durchschnittlichen Lagerbestand! Teilst du 360 Tage durch den Umschlag, bekommst du die durchschnittliche Lagerdauer in Tagen — je kürzer, desto weniger Kapital ist gebunden."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 289.69,
+        "endSec": 298.14,
+        "text": "Zum Schluss von GP 04 noch die oft verwechselten Rückabwicklungsquoten! Wo liegt der genaue Unterschied im Nenner?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 298.42,
+        "endSec": 325.63,
+        "text": "Goldene Regel: Die Stornoquote entsteht VOR Versand — sie teilt stornierte Aufträge durch alle Bestelleingänge mal 100. Die Retouren- oder Widerrufsquote entsteht NACH Versand — sie teilt Rücksendungen durch die tatsächlich versendeten Bestellungen mal 100. Und erst wenn du von der Brutto-Nachfrage erst die Stornos und dann die Retouren abziehst, landest du beim echten Netto-Umsatz!"
+      }
+    ]
+  },
+  {
+    "id": "ep09",
+    "number": 9,
+    "title": "KuKo 01: Verträge, Leistungsstörungen, Mahnverfahren, Verjährung & Widerruf",
+    "subtitle": "40 Punkte der KuKo-Prüfung sicher abräumen — vom Vertragsschluss über § 377 HGB bis zum 31.12.2027",
+    "area": "Kundenkommunikation (KuKo 01)",
+    "akaCodes": [
+      "KuKo 01"
+    ],
+    "audioUrl": "./audio/ep09.mp3",
+    "durationSec": 417.3,
+    "fileSizeBytes": 3338733,
+    "keyTakeaways": [
+      "Online-Vertragsschluss: Invitatio ad offerendum → Antrag (Bestellbutton) → Annahme (Auftragsbestätigung/Versand).",
+      "Schlechtleistung: Vorrang der Nacherfüllung (§ 439 BGB); B2B unverzügliche Mängelrüge nach § 377 HGB!",
+      "Verzugszinsen: B2C Basiszins + 5 Prozentpunkte, B2B + 9 Prozentpunkte (zzgl. 40 € Pauschale).",
+      "Regelmäßige Verjährung: 3 Jahre ab Jahresende der Entstehung; nur gerichtlicher Mahnbescheid/Klage hemmt!"
+    ],
+    "chapters": [
+      {
+        "title": "1. Vertragsschluss & Vertragsarten (Kauf, Miete, Leihe)",
+        "startSec": 0.65
+      },
+      {
+        "title": "2. Schlechtleistung, Nacherfüllung, 12 Monate Beweislastumkehr & § 377 HGB",
+        "startSec": 98.43
+      },
+      {
+        "title": "3. Zahlungsverzug, Mahnverfahren, Verzugszinsen & Verjährung",
+        "startSec": 189.89
+      },
+      {
+        "title": "4. Fernabsatz-Widerruf, Gutschrift vs. Erstattung & grüne Retouren",
+        "startSec": 297.3
+      },
+      {
+        "title": "5. Schnell-Check: Rechnungskorrektur, Annahmeverzug & Eigentumsvorbehalt",
+        "startSec": 370.79
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 0.65,
+        "endSec": 12.84,
+        "text": "Ab jetzt sind wir im Prüfungsbereich Kundenkommunikation! Aufgabe eins — Verträge abwickeln — bringt genau 40 von 100 Punkten und dreht sich um BGB und HGB."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 13.12,
+        "endSec": 60.11,
+        "text": "Der Klassiker zum Einstieg kommt aus Sommer 2021: Ein Preisfehler zeigt ein Produkt für 34 statt 349 Euro, der Kunde bestellt und bekommt eine automatische E-Mail. Muss Globetrader liefern? Nein! Die Produktseite ist rechtlich nur eine invitatio ad offerendum, also eine unverbindliche Aufforderung. Der Klick des Kunden auf 'Zahlungspflichtig bestellen' ist das Angebot. Und die gesetzliche Eingangsbestätigung nach Paragraf 312i BGB ist noch keine Vertragsannahme — der Kaufvertrag kommt erst mit ausdrücklicher Auftragsbestätigung oder Versand zustande!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 60.39,
+        "endSec": 67.52,
+        "text": "Und im Sommer 2026 musste man sofort Kauf-, Miet- und Leihvertrag sauber unterscheiden."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 67.8,
+        "endSec": 97.78,
+        "text": "Ganz kurz und treffsicher: Kaufvertrag nach Paragraf 433 BGB bedeutet dauerhafte Eigentumsübertragung gegen Bezahlung. Mietvertrag nach 535 BGB ist zeitlich begrenzte Gebrauchsüberlassung gegen Entgelt. Und Leihvertrag nach 598 BGB ist eine zeitlich begrenzte, völlig unentgeltliche Überlassung — im Rechtssinne ist Leihe also immer kostenlos!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 98.43,
+        "endSec": 109.8,
+        "text": "Was gilt, wenn beschädigte Ware ankommt — im B2C gegenüber Verbrauchern und im B2B wie bei Sportsunited in Winter 2025/26?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 110.08,
+        "endSec": 155.56,
+        "text": "Schreibe in deiner Lösung NIEMALS, der Käufer dürfe sofort vom Vertrag zurücktreten! Bei einem Sachmangel gilt zwingend der Vorrang der Nacherfüllung nach Paragraf 439 BGB. Beim B2C-Verbrauchsgüterkauf wählt der Kunde zwischen Nachbesserung, also Reparatur, und Nachlieferung eines neuen Artikels; die Kosten trägt der Verkäufer. Erst nach Scheitern oder erfolgloser angemessener Fristsetzung darf er zurücktreten oder mindern. Und ganz wichtig für 2027: Die Beweislastumkehr nach Paragraf 477 BGB beträgt zwölf Monate, nicht mehr sechs!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 155.84,
+        "endSec": 159.49,
+        "text": "Und bei B2B zwischen zwei Kaufleuten?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 159.77,
+        "endSec": 189.24,
+        "text": "Da greift Paragraf 377 HGB: Globetrader muss die gelieferten Räder unverzüglich untersuchen und entdeckte Mängel sofort rügen — sonst gilt die Lieferung als genehmigt und Gewährleistungsrechte gehen verloren! Außerdem nicht verwechseln: Gewährleistung ist zwei Jahre gesetzliche Pflicht des Verkäufers, Garantie ist freiwillig meist vom Hersteller, und Kulanz ist freiwilliges Entgegenkommen ohne Rechtspflicht."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 189.89,
+        "endSec": 201.99,
+        "text": "Jetzt zum großen Dreiklang aus Winter 2024/25 und Winter 2025/26: Mahnverfahren, Verzugszinsen und Verjährung."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 202.27,
+        "endSec": 238.49,
+        "text": "Wenn ein Kunde trotz Fälligkeit nicht zahlt, folgt meist das dreistufige kaufmännische Mahnverfahren: Erste Stufe höfliche Zahlungserinnerung mit Rechnungskopie, zweite Stufe ausdrückliche Mahnung mit konkreter Frist, dritte Stufe verschärfte Mahnung mit Androhung rechtlicher Schritte. Zahlt er weiter nicht, folgt das gerichtliche Mahnverfahren: Antrag auf Mahnbescheid beim Mahngericht, zwei Wochen Widerspruchsfrist, dann Vollstreckungsbescheid — Voraussetzung ist eine fällige, unstreitige Geldforderung im Verzug ohne offene Gegenleistung."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 238.77,
+        "endSec": 245.13,
+        "text": "Wie rechnet man die Verzugszinsen aus Winter 2025/26?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 245.41,
+        "endSec": 296.65,
+        "text": "Nach Paragraf 288 BGB gilt B2C Basiszins plus fünf Prozentpunkte, B2B Basiszins plus neun Prozentpunkte — plus 40 Euro Pauschale im B2B! Formel: Betrag mal Verzugszinssatz mal Verzugstage geteilt durch 100 mal 365 — wobei in manchen Aufgaben 360 Tage stehen, also immer Text prüfen! Und bei der Verjährung: Regelmäßig drei Jahre ab Schluss des Entstehungsjahres. Rechnung aus 2024 verjährt also am 31. Dezember 2027 um 24 Uhr. Und ganz wichtig: Private Mahnungen hemmen diese Uhr NICHT — erst die Zustellung eines gerichtlichen Mahnbescheids!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 297.3,
+        "endSec": 303.27,
+        "text": "Wie sieht es beim Widerruf und nachhaltigen Retourenprozessen in KuKo 01 aus?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 303.55,
+        "endSec": 333.67,
+        "text": "Verbraucher — niemals Geschäftskunden! — haben beim Online-Kauf 14 Tage Widerrufsrecht ab Warenerhalt nach Paragraf 312g und 355 BGB. Ausgenommen sind unter anderem Sonderanfertigungen nach Kundenwunsch, verderbliche Waren und entsiegelte Hygieneartikel. Rücksendekosten darf der Händler dem Kunden nur auferlegen, wenn er ihn vor Kaufabschluss darauf hingewiesen hat."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 333.95,
+        "endSec": 341.68,
+        "text": "Und im Sommer 2026 kam zusätzlich der Vergleich zwischen Gutschrift, Rückerstattung und Kaution!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 341.96,
+        "endSec": 370.14,
+        "text": "Richtig! Bei einer Gutschrift bleibt das Geld als Guthaben auf dem Kundenkonto und fördert einen Folgeauftrag; bei der Rückerstattung fließt Geld ab. Eine Kaution im Mietgeschäft motiviert zum pfleglichen Umgang und sichert Schäden ab. Und ökologisch punktet Globetrader durch digitale Retourenscheine statt Papier, Mehrwegverpackungen für Hin- und Rückweg sowie weniger Leerraum im Karton."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 370.79,
+        "endSec": 382.26,
+        "text": "Noch drei punkteträchtige Kurzfälle für KuKo 01! Was passiert, wenn eine Rechnung fehlerhaft war, der Kunde ein Paket verweigert oder nicht bezahlt hat?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 382.54,
+        "endSec": 417.24,
+        "text": "Erstens: Eine verbuchte Rechnung wird nach GoBD nie überschrieben, sondern storniert über eine Rechnungskorrektur plus neue Rechnung! Zweitens: Verweigert ein Kunde die Annahme einer mangelfreien Lieferung, gerät er in Annahmeverzug — die Preisgefahr geht auf ihn über und wir können Mehraufwand verlangen. Drittens: Beim Eigentumsvorbehalt nach Paragraf 449 BGB hat der Kunde zwar den Besitz, das Eigentum bleibt aber bis zur vollständigen Bezahlung bei Globetrader!"
+      }
+    ]
+  },
+  {
+    "id": "ep10",
+    "number": 10,
+    "title": "KuKo 02: 4-Ohren-Modell, Watzlawick, Service-KPIs & Fachenglisch",
+    "subtitle": "60 Punkte Kundenkommunikation — von offene/geschlossene Kanäle bis zur perfekten deutschen & englischen Beschwerde-Mail",
+    "area": "Kundenkommunikation (KuKo 02)",
+    "akaCodes": [
+      "KuKo 02",
+      "Integrativ"
+    ],
+    "audioUrl": "./audio/ep10.mp3",
+    "durationSec": 348.6,
+    "fileSizeBytes": 2788653,
+    "keyTakeaways": [
+      "Offene Kanäle (Social/Forum) vs. geschlossene Kanäle (E-Mail/Hotline): Beschwerden öffentlich empathisch aufgreifen, Klärung in geschlossenen Kanal holen!",
+      "4-Ohren-Modell (Sachinhalt, Selbstkundgabe, Beziehung, Appell) & Watzlawicks Axiome sauber auf den Fall anwenden.",
+      "Service-KPIs (W25/26): NPS = % Promotoren − % Kritiker (ohne Passive 7–8), CSAT (1–5) und Erstlöser-Quote (FCR).",
+      "Englische Service-E-Mails strukturieren: Dank/Entschuldigung, klare Lösung, Goodwill-Geste, freundlicher Abschluss."
+    ],
+    "chapters": [
+      {
+        "title": "1. Kommunikationskanäle: Offen vs. Geschlossen, Forum vs. Blog & Push/Pull",
+        "startSec": 0.65
+      },
+      {
+        "title": "2. Die zwei Klassiker: 4-Ohren-Modell & Watzlawick",
+        "startSec": 96.68
+      },
+      {
+        "title": "3. Beschwerde vs. Reklamation, Leitfaden & Service-KPIs (NPS, CSAT, FCR)",
+        "startSec": 163.59
+      },
+      {
+        "title": "4. Englisches Business-Wording für Kunden-E-Mails",
+        "startSec": 244.81
+      },
+      {
+        "title": "5. Schnell-Check: Kanalanpassung, Beleidigungen & ABC-Service",
+        "startSec": 293.4
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 0.65,
+        "endSec": 9.89,
+        "text": "Willkommen zu Episode 10! Aufgabe zwei in Kundenkommunikation ist mit satten 60 Punkten der größte Block dieser Prüfung."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 10.17,
+        "endSec": 51.43,
+        "text": "Und er belohnt strukturiertes Denken! Beginnen wir bei den Kanälen: Offene Kanäle wie Instagram-Kommentare, Bewertungsportale oder Kundenforen sieht jeder — perfekt für Reichweite und Community, aber kritisch bei Datenschutz oder eskalierenden Beschwerden. Geschlossene Kanäle wie E-Mail, Telefonhotline oder privater Live-Chat schützen Kundendaten. Merke die goldene Regel für Social Media: Öffentliche Kritik niemals stumm löschen, sondern schnell empathisch öffentlich reagieren und zur Klärung der Bestelldaten in einen geschlossenen Kanal wie Direktnachricht oder E-Mail einladen!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 51.71,
+        "endSec": 61.19,
+        "text": "In Winter 2025/26 kamen gleich zwei spannende Fragen dran: Forum gegen Blog und Push gegen Pull im Service."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 61.47,
+        "endSec": 96.03,
+        "text": "Genau! Ein Kundenforum lebt vom Community-Dialog zwischen Kunden und Mitarbeitern. Ein Blog ist eine redaktionelle Sammlung von Fachartikeln, die weniger interaktiv ist. Und bei der Servicekommunikation gilt wieder: Pull heißt, der Kunde sucht aktiv Hilfe — etwa über SEO-FAQ-Seiten oder Aufbau-Tutorials. Push heißt, wir senden aktiv Service-Infos ohne Kaufwerbung — wie Pflegehinweise nach Schuhkauf oder wichtige Sicherheitsupdates per E-Mail."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 96.68,
+        "endSec": 104.52,
+        "text": "Wie wendet man das Kommunikationsquadrat nach Schulz von Thun und Paul Watzlawicks Axiome in der Klausur punktgenau an?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 104.8,
+        "endSec": 129.09,
+        "text": "Beim 4-Ohren-Modell trägst du alle vier Seiten ausdrücklich ein: Sachinhalt sind die reinen Fakten, Selbstkundgabe zeigt das Gefühl des Senders, Beziehungshinweis spiegelt die Haltung zum Gegenüber, und der Appell ist der gewünschte Handlungsaufruf. Konflikte entstehen, wenn ein Kunde sachlich gemeinte Infos auf dem Beziehungsohr als Abwertung hört!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 129.37,
+        "endSec": 131.77,
+        "text": "Und Paul Watzlawick?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 132.05,
+        "endSec": 162.94,
+        "text": "Axiom eins: 'Man kann nicht nicht kommunizieren!' Auch keine Antwort auf eine E-Mail oder ein kaputter Shop-Link kommuniziert Desinteresse. Axiom zwei: Jede Nachricht hat einen Inhalts- und einen Beziehungsaspekt — der Beziehungsaspekt bestimmt den Ton. Und Axiom vier: Im Text-Chat fehlen analoge Signale wie Mimik und Stimmlage, deshalb können Ironie oder zu knappe Textbausteine extrem unhöflich wirken!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 163.59,
+        "endSec": 170.02,
+        "text": "Was unterscheidet Reklamation von Beschwerde, und welche Kennzahlen steuern das Service-Center?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 170.3,
+        "endSec": 203.4,
+        "text": "Eine Reklamation stützt sich auf einen objektiven Sach- oder Rechtsmangel mit Gewährleistungsanspruch; eine Beschwerde äußert subjektive Unzufriedenheit, etwa über lange Lieferzeiten oder unfreundliche Mitarbeiter. Im Gespräch oder per Mail nutzt du immer fünf Schritte: Dank und Begrüßung, Empathie zeigen, Sachverhalt kurz prüfen inklusive Kundenverifizierung mit zwei bis drei Merkmalen wie Name, Bestellnummer und PLZ, konkrete Lösung anbieten und positiv abschließen."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 203.68,
+        "endSec": 209.63,
+        "text": "Und die Kennzahlen aus Winter 2025/26 KuKo?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 209.91,
+        "endSec": 244.16,
+        "text": "Top drei: Erstens Net Promoter Score, kurz NPS — Frage auf Skala null bis zehn zur Weiterempfehlung: Prozent Promotoren 9–10 minus Prozent Kritiker 0–6; die Passiven 7–8 fallen aus der Subtraktion raus! Zweitens CSAT — Customer Satisfaction Score auf Skala eins bis fünf nach jedem Ticket. Drittens die Erstlöser-Quote, also First Contact Resolution: Wie viel Prozent der Fälle werden beim allerersten Kontakt gelöst, ohne teure Rückfragen?"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 244.81,
+        "endSec": 253.42,
+        "text": "In mehreren Prüfungen war auch eine englische Kunden-E-Mail oder Übersetzung gefragt. Welche Phrasen sollte man parat haben?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 253.7,
+        "endSec": 292.75,
+        "text": "Die Top-Vokabeln sind invoice für Rechnung, refund für Rückerstattung, credit note oder store credit für Gutschrift, right of withdrawal für Widerrufsrecht, replacement delivery für Ersatzlieferung und goodwill gesture für Kulanz. Baue englische Mails ganz sauber auf: 'Dear Ms. Bennett, thank you for contacting us. We sincerely apologize for the inconvenience.' Dann klare Lösung mit 'free express replacement' und 'prepaid return label attached', plus freundlicher Abschluss 'Kind regards'."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 293.4,
+        "endSec": 307.15,
+        "text": "Zum Schluss von KuKo 02 noch drei schnelle Situationen aus 2025 und 2026! Erstens: Wie reagiert man auf strafbare Beleidigungen im Forum?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 307.43,
+        "endSec": 348.5,
+        "text": "Anders als bei sachlicher Kritik greifst du nach Paragraf 185 StGB und dem Hausrecht hart durch: sofort verbergen oder löschen, Beweis-Screenshot sichern, Nutzer gegebenenfalls sperren! Zweitens im Sommer 2026: Wie passt du E-Mail und Hotline für Mietkunden an? E-Mail bekommt automatische Miet- und Rückgabebestätigungen plus Live-Chat-Link; die Hotline bekommt Rückrufservice, IVR-Menü und erweiterte Wochenendzeiten. Und drittens differenzierst du A-Kunden mit VIP-Hotline von C-Kunden mit Self-Service und Chatbot!"
+      }
+    ]
+  },
+  {
+    "id": "ep11",
+    "number": 11,
+    "title": "WiSo Teil 1: Rechtsformen (KG, GmbH), Organigramme, Markt & Konjunktur",
+    "subtitle": "WiSo 0101 und 0102 — 40 % des WiSo-Teils mit echten Fällen aus 2025 & 2026",
+    "area": "Wirtschafts- und Sozialkunde (WiSo)",
+    "akaCodes": [
+      "WiSo 0101",
+      "WiSo 0102"
+    ],
+    "audioUrl": "./audio/ep11.mp3",
+    "durationSec": 334.3,
+    "fileSizeBytes": 2674605,
+    "keyTakeaways": [
+      "Personengesellschaften (e.K., OHG, KG Vollhafter) haften privat; bei GmbH/UG/AG haftet nur das Gesellschaftsvermögen.",
+      "Stabstellen im Organigramm (z. B. Hausjurist, Nachhaltigkeit) beraten nur — KEINE Weisungsbefugnis nach unten!",
+      "Prokura (§ 49 HGB, Handelsregister) erlaubt fast alles außer Grundstücksverkauf, Bilanzunterschrift & Firmenlöschung.",
+      "Angebotsüberhang = Käufermarkt; Marktumsatz = min(Angebot, Nachfrage) × Preis."
+    ],
+    "chapters": [
+      {
+        "title": "1. Rechtsformen & Haftung: e. K., OHG, KG, GmbH, UG & AG",
+        "startSec": 0.65
+      },
+      {
+        "title": "2. Geschäftsführung, Prokura (§ 49 HGB) & Handlungsvollmacht",
+        "startSec": 91.01
+      },
+      {
+        "title": "3. Organigramme lesen: Instanzen, Stabstellen & Leitungssysteme",
+        "startSec": 155.05
+      },
+      {
+        "title": "4. Ökonomisches Prinzip, Zielkonflikte & Wirtschaftssektoren",
+        "startSec": 209.02
+      },
+      {
+        "title": "5. Marktformen, Angebots-/Nachfragekurve & Konjunktur",
+        "startSec": 264.84
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 0.65,
+        "endSec": 14.52,
+        "text": "Willkommen zur ersten WiSo-Folge! Wirtschafts- und Sozialkunde zählt zwar nur zehn Prozent der Gesamtnote, aber 30 kompakte Aufgaben sind in 60 Minuten perfekt machbar — wenn die Begriffe sitzen."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 14.8,
+        "endSec": 44.75,
+        "text": "Starten wir mit dem Dauerbrenner Rechtsformen aus WiSo 0101: Bei Einzelunternehmen und OHG haften die Inhaber unbeschränkt, unmittelbar und gesamtschuldnerisch mit ihrem gesamten Privatvermögen. Bei der KG gibt es zwei Rollen: Der Komplementär haftet voll und führt die Geschäfte; der Kommanditist haftet nur bis zu seiner eingetragenen Einlage und ist grundsätzlich von Geschäftsführung und Vertretung ausgeschlossen."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 45.03,
+        "endSec": 53.99,
+        "text": "Und bei der GmbH — wie der Fehmarn Watersports GmbH aus Winter 2025/26 — oder der UG?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 54.27,
+        "endSec": 90.36,
+        "text": "Die GmbH ist eine eigene juristische Person mit mindestens 25.000 Euro Stammkapital und notariellem Gesellschaftsvertrag. Haben die Gesellschafter ihre Einlage voll gezahlt, haben Gläubiger keinen Zugriff auf ihr Privatvermögen! Die UG ist die kleine Schwester ab einem Euro Stammkapital, muss aber jährlich 25 Prozent des Gewinns als Rücklage ansparen bis 25.000 Euro erreicht sind. Bei der AG liegt das Grundkapital bei mindestens 50.000 Euro."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 91.01,
+        "endSec": 102.75,
+        "text": "In Winter 2025/26 WiSo wurde genau abgefragt, wer Verträge für die GmbH abschließen darf — Geschäftsführerin versus Prokurist versus Gesellschafter."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 103.03,
+        "endSec": 136.12,
+        "text": "Merke die klare Rangfolge: Nur der Geschäftsführer mit Einzelvertretungsbefugnis vertritt die GmbH unbeschränkt allein — bloße Gesellschafter ohne Geschäftsführungsamt dürfen gar nichts unterschreiben! Der Prokurist braucht eine ausdrückliche Erteilung und den Eintrag ins Handelsregister. Er darf fast alle gewöhnlichen und außergewöhnlichen Geschäfte abschließen, aber NICHT Grundstücke verkaufen ohne Sondervollmacht, keine Bilanzen unterschreiben und keine weitere Prokura erteilen."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 136.4,
+        "endSec": 141.37,
+        "text": "Und die Handlungsvollmacht nach Paragraf 54 HGB?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 141.65,
+        "endSec": 154.4,
+        "text": "Die kann sogar ein Prokurist formlos erteilen, sie wird nicht ins Handelsregister eingetragen und umfasst ausschließlich die gewöhnlichen, branchentypischen Geschäfte des Handelsgewerbes."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 155.05,
+        "endSec": 166.16,
+        "text": "Sowohl im Winter 2025/26 als auch im Sommer 2026 gleich auf Platz 1 und 2 in WiSo: Organigramme auswerten!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 166.44,
+        "endSec": 208.37,
+        "text": "Schau auf zwei Dinge: Erstens die Stabstellen wie Nachhaltigkeitsmanagement oder Hausjurist, die seitlich unter der Geschäftsführung hängen — sie beraten die Geschäftsführung, haben aber KEIN Weisungsrecht nach unten gegenüber Abteilungen! Zweitens das Leitungssystem: Beim Einliniensystem hat jeder genau einen Vorgesetzten. Kommen beratende Stabstellen dazu, heißt es Stabliniensystem — genau das war die Lösung in Sommer 2026 WiSo Aufgabe 1! Bei der Matrixorganisation kreuzen sich dagegen zwei Vorgesetzte nach Funktion und Produkt — kurze Wege, aber Konfliktgefahr."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 209.02,
+        "endSec": 215.04,
+        "text": "Schauen wir auf die betriebswirtschaftlichen Grundlagen rund um Ökologie und Wirtschaftskreislauf."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 215.32,
+        "endSec": 241.17,
+        "text": "Das ökonomische Prinzip unterscheidet Maximalprinzip — mit gegebenen Mitteln maximalen Ertrag erreichen — und Minimalprinzip — ein festes Ziel mit minimalem Aufwand erreichen. Kosten sparen und Umwelt schützen ergänzen sich manchmal als Zielkomplementarität bei Stromspar-Bewegungsmeldern, stehen aber auch im Zielkonflikt bei teurer Bio-Verpackung trotz kostenlosem Versand."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 241.45,
+        "endSec": 245.53,
+        "text": "Und bei den drei Wirtschaftssektoren und Subventionen?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 245.81,
+        "endSec": 264.19,
+        "text": "Forstwirtschaft und Rohstoffe sind primär, produzierende Betriebe wie eine Textil-Weberei sind sekundär, Handel und Spedition sind tertiär. Staatliche Geldzahlungen oder Steuervorteile an Unternehmen ohne direkte Gegenleistung heißen Subventionen!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 264.84,
+        "endSec": 270.84,
+        "text": "Was musst du beim Markt- und Konjunkturblock in WiSo 0102 sicher beherrschen?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 271.12,
+        "endSec": 309.5,
+        "text": "Im Preis-Mengen-Diagramm schneiden sich Angebots- und Nachfragekurve im Gleichgewichtspreis. Liegt ein Preis darüber, wird mehr angeboten als nachgefragt — Angebotsüberhang, also Käufermarkt! In Winter 2025/26 lag die Tücke darin, den realisierbaren Umsatz zu berechnen: Bei 145 Euro wurden 8.000 Hosen angeboten, aber nur 4.400 nachgefragt — verkauft werden nur die kleineren 4.400 Stück, also 638.000 Euro Umsatz!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 309.78,
+        "endSec": 313.83,
+        "text": "Und die drei Marktformen sowie Konjunkturindikatoren?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 314.11,
+        "endSec": 334.23,
+        "text": "Ein Anbieter gleich Monopol, wenige große Anbieter gleich Oligopol, viele gleich Polypol. Steigende Auftragseingänge sind Frühindikator für Aufschwung; sinkendes reales BIP deutet auf eine Rezession hin — dann senkt man zuerst Kosten statt blind Lager aufzustocken."
+      }
+    ]
+  },
+  {
+    "id": "ep12",
+    "number": 12,
+    "title": "WiSo Teil 2: BBiG, Tarifrecht, Betriebsrat, Kündigungsschutz & Arbeitsschutz",
+    "subtitle": "WiSo 0103, 0104 und 0105 — die restlichen 60 % des WiSo-Teils komplett prüfungsfest",
+    "area": "Wirtschafts- und Sozialkunde (WiSo)",
+    "akaCodes": [
+      "WiSo 0103",
+      "WiSo 0104",
+      "WiSo 0105"
+    ],
+    "audioUrl": "./audio/ep12.mp3",
+    "durationSec": 369.0,
+    "fileSizeBytes": 2952621,
+    "keyTakeaways": [
+      "BBiG: Probezeit 1–4 Monate (jederzeit fristlos kündbar); Ausbildung endet mit Bestehens-Bekanntgabe durch IHK-Ausschuss!",
+      "JArbSchG (<18): ärztl. Erstuntersuchung (<14 Mon.), max. 8h/40h, Akkordverbot, Urlaub gestaffelt 30/27/25 Werktage.",
+      "Betriebsrat ab 5 Wahlberechtigten; Anhörung vor JEDER Kündigung (§ 102 BetrVG); JAV ab 5 Azubis/Jugendlichen.",
+      "Kündigung schriftlich (§ 623 BGB); Grundfrist 4 Wochen (28 Tage) zum 15./Monatsende; BG zahlt zu 100 % der Arbeitgeber!"
+    ],
+    "chapters": [
+      {
+        "title": "1. Berufsbildungsgesetz (BBiG) & Jugendarbeitsschutz (JArbSchG)",
+        "startSec": 0.65
+      },
+      {
+        "title": "2. Tarifrecht, Arbeitskampf & Betriebsrat / JAV (BetrVG)",
+        "startSec": 94.76
+      },
+      {
+        "title": "3. Kündigungsfristen (§ 622 BGB) & Kündigungsschutz (KSchG / MuSchG)",
+        "startSec": 186.25
+      },
+      {
+        "title": "4. Arbeitssicherheit, Berufsgenossenschaft & Ergonomie",
+        "startSec": 259.52
+      },
+      {
+        "title": "5. Schnell-Check: Umweltschutz & Sozialversicherung",
+        "startSec": 320.34
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 0.65,
+        "endSec": 10.25,
+        "text": "In unserer zwölften und letzten Episode holen wir uns die restlichen 60 Prozent der WiSo-Prüfung: Berufsbildung, Arbeitsrecht und Arbeitsschutz!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 10.53,
+        "endSec": 43.41,
+        "text": "Im BBiG gibt es vier Fragen, die fast jedes Jahr wiederkehren. Erstens: Probezeit beträgt mindestens einen und höchstens vier Monate — im Sommer 2026 bei Beginn am 1. August also Ablauf am 30. November. Währenddessen können beide Seiten jederzeit ohne Frist schriftlich kündigen. Danach kann der Betrieb nur noch fristlos aus wichtigem Grund kündigen; der Azubi zusätzlich mit vier Wochen Frist bei Berufswechsel."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 43.69,
+        "endSec": 51.01,
+        "text": "Zweitens: Wann genau endet das Ausbildungsverhältnis bei bestandener Prüfung, und wer lässt vorzeitig zu?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 51.29,
+        "endSec": 94.11,
+        "text": "Es endet am Tag der Bekanntgabe des Bestehens durch den Prüfungsausschuss — im Sommer-2026-Fall also bereits am 20. Januar statt am 31. Januar laut Vertrag! Über vorzeitige Zulassung entscheidet immer die IHK. Und beim Jugendarbeitsschutzgesetz für alle unter 18 merke: vor Start ärztliche Erstuntersuchungs-Bescheinigung maximal 14 Monate alt, maximal 8 Stunden täglich bei 40 Wochenstunden, Akkordverbot, und gestaffelter Urlaub je nach Alter am 1. Januar — in Sommer 2025 anteilig für 4 Monate exakt 10 Werktage!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 94.76,
+        "endSec": 100.04,
+        "text": "Schauen wir auf das Kollektivarbeitsrecht: Tarifverträge und Mitbestimmung."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 100.32,
+        "endSec": 140.9,
+        "text": "Tarifverträge werden in Tarifautonomie ohne Staat zwischen Arbeitgeberverbänden und Gewerkschaften geschlossen: Manteltarifverträge regeln Rahmenbedingungen wie Arbeitszeit und Urlaub längerfristig, Entgelttarifverträge die Gehälter kurzfristiger. Unmittelbar zwingend gilt ein Tarifvertrag nur bei beiderseitiger Tarifbindung — also Firma im Verband UND Mitarbeiter in der Gewerkschaft — oder bei Allgemeinverbindlichkeit. Nach Ende der Friedenspflicht, gescheiterter Verhandlung, Schlichtung und Urabstimmung mit meist 75 Prozent Ja-Stimmen dürfen Gewerkschaften streiken; Arbeitgeber können aussperren."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 141.18,
+        "endSec": 147.68,
+        "text": "Welche Rolle spielen Betriebsrat und Jugend- und Auszubildendenvertretung, kurz JAV?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 147.96,
+        "endSec": 185.6,
+        "text": "Der Betriebsrat ist ab fünf wahlberechtigten Beschäftigten wählbar, die JAV ab fünf Jugendlichen oder Azubis unter 25. Wichtig für Sommer 2026 Aufgabe 20–21: Betriebsratsmitglieder können nicht zugleich in die JAV gewählt werden! Die JAV stellt ihre Anträge — etwa Deutsch-Förderunterricht — beim Betriebsrat. Und der Betriebsrat selbst muss vor JEDER Kündigung angehört werden nach Paragraf 102 BetrVG — sonst ist die Kündigung unwirksam!"
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 186.25,
+        "endSec": 191.14,
+        "text": "Welche Zahlen sitzen bei der Kündigung von normalen Arbeitsverträgen?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 191.42,
+        "endSec": 221.85,
+        "text": "Erstens: Kündigungen bedürfen zwingend der Schriftform auf Papier mit Unterschrift — E-Mail oder Messenger machen sie sofort nichtig! Zweitens: Grundkündigungsfrist ist vier Wochen — exakt 28 Kalendertage — zum 15. oder zum Monatsende; in der Probezeit bis sechs Monate zwei Wochen zu jedem Tag. Verlängerte Fristen bis sieben Monate gelten für Kündigungen durch den Arbeitgeber je nach Betriebszugehörigkeit."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 222.13,
+        "endSec": 226.57,
+        "text": "Und wann greift allgemeiner sowie besonderer Kündigungsschutz?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 226.85,
+        "endSec": 258.87,
+        "text": "Allgemeiner Kündigungsschutz nach KSchG gilt in Betrieben mit mehr als zehn Vollzeitkräften nach über sechs Monaten Zugehörigkeit — Kündigung muss personen-, verhaltens- oder betriebsbedingt sozial gerechtfertigt sein; Klagefrist beim Arbeitsgericht sind exakt drei Wochen! Besonderen Kündigungsschutz genießen Schwangere bis vier Monate nach Entbindung, Beschäftigte in Elternzeit, Schwerbehinderte mit Zustimmung des Integrationsamts sowie Betriebsrat und JAV."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 259.52,
+        "endSec": 266.86,
+        "text": "Kommen wir zu WiSo 0105: Arbeitsschutz, Berufsgenossenschaft und Ergonomie am Büroarbeitsplatz."
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 267.14,
+        "endSec": 295.49,
+        "text": "Für Sicherheit und Gesundheitsschutz bestellen Betriebe Fachkräfte für Arbeitssicherheit nach dem ASiG. Die gesetzliche Unfallversicherung bei Arbeits- und direkten Wegeunfällen tragen die Berufsgenossenschaften — finanziert zu 100 Prozent vom Arbeitgeber allein! Denke an die Ergonomie am Bildschirm mit 50 bis 70 Zentimetern Sehabstand und paralleler Blickrichtung zum Fenster ohne Blendung."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 295.77,
+        "endSec": 302.13,
+        "text": "Und die Sicherheitszeichen aus Sommer 2026 Aufgabe 26?"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 302.41,
+        "endSec": 319.69,
+        "text": "Grün-weiß steht immer für Rettungsweg, Notausgang, Rettungsausstieg und Erste Hilfe. Rot-weiß steht für Brandschutz wie Feuerlöscher, Löschschlauch oder Verbote. Gelb warnt vor Gefahren, und Blau gibt Gebote vor."
+      },
+      {
+        "speaker": "Tom",
+        "voiceName": "de-DE-ConradNeural",
+        "startSec": 320.34,
+        "endSec": 330.9,
+        "text": "Allerletzter Schnell-Check aus Sommer 2026 WiSo Aufgaben 28 bis 30: Verpackungsgesetz, Kreislaufwirtschaft und Ökolabels!"
+      },
+      {
+        "speaker": "Clara",
+        "voiceName": "de-DE-KatjaNeural",
+        "startSec": 331.18,
+        "endSec": 368.98,
+        "text": "Das VerpackG bezweckt Abfallvermeidung und Recyclingquoten. Das Kreislaufwirtschaftsgesetz verlangt im Retourenmanagement möglichst Aufbereitung und Wiederverkauf statt Verbrennung. Und aufpassen bei Aufgabe 30: Blauer Engel, EU Ecolabel, Bio-Siegel und FSC sind Produkt-Umweltsiegel — ISO 14000 hingegen ist eine Umweltmanagement-Normenfamilie und der Ökologische Fußabdruck eine reine Kennzahl. Viel Erfolg für den 28. April 2027 — du schaffst das mit Bestnote!"
+      }
+    ]
+  }
+]

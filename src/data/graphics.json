@@ -1,0 +1,137 @@
+[
+  {
+    "id": "gfx01",
+    "title": "IHK-Prüfungsstruktur & Bestehensregeln",
+    "area": "Strategie",
+    "akaCodes": [
+      "AP2",
+      "Fachgespräch"
+    ],
+    "imageUrl": "./graphics/gfx01_pruefungsstruktur.png",
+    "description": "Gewichtung AP1/AP2, alle 4 Sperrklauseln, Notenschlüssel & Fachgespräch-Leitfaden.",
+    "keyTakeaways": [
+      "GP zählt 30 %, Fachgespräch 20 %, KuKo 15 %, WiSo 10 %",
+      "Kein Teil-2-Bereich darf unter 30 Punkten liegen",
+      "27.04.2027 ist gesetzlich freigestellter Lerntag nach § 15 BBiG"
+    ],
+    "examRelevance": "Unverzichtbar für Zielplanung & Bestehensrechnung"
+  },
+  {
+    "id": "gfx02",
+    "title": "Handelskalkulation Komplettschema",
+    "area": "GP 02",
+    "akaCodes": [
+      "GP 02"
+    ],
+    "imageUrl": "./graphics/gfx02_handelskalkulation.png",
+    "description": "Bezugs-, Vorwärts-, Rückwärts- und Differenzkalkulation inkl. Im-Hundert-Regel.",
+    "keyTakeaways": [
+      "Bezugskosten kommen immer NACH Rabatt und Skonto",
+      "Kundenskonto & -rabatt immer IM Hundert (/ (1 - p)) rechnen",
+      "Handelsspanne bezieht auf Netto-VK, Zuschlag auf Bezugspreis"
+    ],
+    "examRelevance": "9/13 Prüfungsjahrgängen"
+  },
+  {
+    "id": "gfx03",
+    "title": "Deckungsbeitrag & Break-Even-Chart",
+    "area": "GP 04",
+    "akaCodes": [
+      "GP 04"
+    ],
+    "imageUrl": "./graphics/gfx03_breakeven.png",
+    "description": "Break-Even-Schnittpunkt, kurz-/langfristige Preisuntergrenzen, Liquidität 1./2. Grades & Rentabilität.",
+    "keyTakeaways": [
+      "Retourenmenge immer vor Berechnung des DB abziehen",
+      "BEP-Menge immer auf das nächste ganze Stück aufrunden",
+      "Vorräte niemals in die Liquidität 2. Grades einrechnen"
+    ],
+    "examRelevance": "11/13 Prüfungsjahrgängen — Top-Rechenfeld!"
+  },
+  {
+    "id": "gfx04",
+    "title": "Conversion Funnel & Marketing-KPI-Baum",
+    "area": "GP 01 / GP 03",
+    "akaCodes": [
+      "GP 01",
+      "GP 03"
+    ],
+    "imageUrl": "./graphics/gfx04_funnel_kpis.png",
+    "description": "Funnel-Analyse, Micro-Conversions, Attributionsmodelle und alle Marketing-Formeln.",
+    "keyTakeaways": [
+      "Max. CPC = Max. KUR × AOV × CR",
+      "KUR ist Kehrwert vom ROAS und muss unter der DB-Marge liegen",
+      "Last-Click unterschätzt vorbereitende Awareness-Kanäle"
+    ],
+    "examRelevance": "13/13 Prüfungsjahrgängen"
+  },
+  {
+    "id": "gfx05",
+    "title": "EPK-Notation, RFM & Logistik-Prozesse",
+    "area": "GP 04",
+    "akaCodes": [
+      "GP 04"
+    ],
+    "imageUrl": "./graphics/gfx05_epk_logistik.png",
+    "description": "EPK-Ablaufregeln, RFM-Kundensegmentierung, CLV und Fulfillment-Durchlaufzeiten.",
+    "keyTakeaways": [
+      "Nach einem Ereignis darf nie ein XOR/OR-Split stehen",
+      "RFM = Recency, Frequency, Monetary Value",
+      "Pick-by-Scan & Kontrollwiegen senken Pickfehler"
+    ],
+    "examRelevance": "Regelmäßig in GP 04 & KuKo"
+  },
+  {
+    "id": "gfx06",
+    "title": "Leistungsstörungen, Mahnverfahren & Verjährung",
+    "area": "KuKo 01",
+    "akaCodes": [
+      "KuKo 01"
+    ],
+    "imageUrl": "./graphics/gfx06_leistungsstoerungen.png",
+    "description": "Vertragsschluss, Nacherfüllung, § 377 HGB, Verzugszinsen, 3-Jahres-Verjährung und Widerruf.",
+    "keyTakeaways": [
+      "Private Mahnungen hemmen die Verjährung NICHT!",
+      "Beweislastumkehr beträgt 12 Monate (nicht mehr 6 Monate)",
+      "Gutschrift statt Rückerstattung stärkt die Kundenbindung"
+    ],
+    "examRelevance": "40 % der KuKo-Prüfung"
+  },
+  {
+    "id": "gfx07",
+    "title": "4-Ohren-Modell, Watzlawick & Service-KPIs",
+    "area": "KuKo 02",
+    "akaCodes": [
+      "KuKo 02",
+      "Integrativ"
+    ],
+    "imageUrl": "./graphics/gfx07_kommunikation.png",
+    "description": "Kommunikationsquadrat, Axiome, Kanalwahl, NPS/CSAT/FCR und englisches Service-Wording.",
+    "keyTakeaways": [
+      "Im Schriftverkehr fehlen analoge Signale (Tonfall/Mimik)",
+      "NPS = % Promotoren (9–10) − % Kritiker (0–6)",
+      "Kundendaten vor Auskunft stets verifizieren (DSGVO)"
+    ],
+    "examRelevance": "60 % der KuKo-Prüfung"
+  },
+  {
+    "id": "gfx08",
+    "title": "WiSo-Masterplan: Rechtsformen, Markt & Arbeitsrecht",
+    "area": "WiSo",
+    "akaCodes": [
+      "WiSo 0101",
+      "WiSo 0102",
+      "WiSo 0103",
+      "WiSo 0104",
+      "WiSo 0105"
+    ],
+    "imageUrl": "./graphics/gfx08_wiso_matrix.png",
+    "description": "GmbH/KG/Prokura, Marktgleichgewicht, BBiG-Fristen, Betriebsrat/JAV, § 622 BGB und BG-Schutz.",
+    "keyTakeaways": [
+      "Stabstellen haben im Organigramm kein Weisungsrecht",
+      "Ausbildungsende = Bekanntgabe des Bestehens durch IHK-Ausschuss",
+      "Unfallversicherung (BG) zahlt zu 100 % allein der Arbeitgeber"
+    ],
+    "examRelevance": "100 % des WiSo-Prüfungsstoffs"
+  }
+]

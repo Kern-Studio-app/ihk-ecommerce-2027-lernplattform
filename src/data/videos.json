@@ -1,0 +1,418 @@
+[
+  {
+    "id": "vid01",
+    "number": 1,
+    "title": "Deckungsbeitragsrechnung & Break-Even-Point",
+    "subtitle": "Teilkostenrechnung am Originalfall Sommer 2023 & Sommer 2026 — inklusive Break-Even-Grafik",
+    "area": "GP 04 · Controlling",
+    "akaCodes": [
+      "GP 04"
+    ],
+    "videoUrl": "./videos/vid01.mp4",
+    "posterUrl": "./videos/posters/vid01.png",
+    "durationSec": 206.8,
+    "fileSizeBytes": 2497152,
+    "chapters": [
+      {
+        "title": "1. Fixe vs. variable Kosten verstehen",
+        "startSec": 0.0,
+        "summary": "Teilkostenrechnung: Fixkosten vs. variable Kosten"
+      },
+      {
+        "title": "2. Die zwei klassischen IHK-Fallen (Netto & Retouren)",
+        "startSec": 30.66,
+        "summary": "Originalfall Sommer 2023: Outdoor-Hosen (Globetrader GmbH)"
+      },
+      {
+        "title": "3. Break-Even-Point (Gewinnschwelle) grafisch",
+        "startSec": 71.72,
+        "summary": "Break-Even-Chart: Wann entsteht Gewinn?"
+      },
+      {
+        "title": "4. Fixkostendeckung (Sommer 2026) & Preissenkung (Winter 2024/25)",
+        "startSec": 108.65,
+        "summary": "Aktuelle Varianten aus 2025 und 2026"
+      },
+      {
+        "title": "5. Kurzfristige vs. langfristige Preisuntergrenze",
+        "startSec": 149.78,
+        "summary": "Preisuntergrenzen sicher unterscheiden"
+      },
+      {
+        "title": "6. Checkliste für volle Rechenpunkte in GP",
+        "startSec": 180.1,
+        "summary": "Dein 4-Punkte-Rezept in der Klausur"
+      }
+    ],
+    "keyFormulas": [
+      "db = Netto-VK − kv",
+      "BEP = Kf ÷ db (aufrunden!)",
+      "PUG_kurz = kv",
+      "Fixkostendeckung % = (DB ÷ Kf) × 100"
+    ]
+  },
+  {
+    "id": "vid02",
+    "number": 2,
+    "title": "Vorwärts-, Rückwärts- & Differenzkalkulation",
+    "subtitle": "Das Handelskalkulations-Schema Schritt für Schritt inklusive Im-Hundert-Regel & Handelsspanne",
+    "area": "GP 02 · Kalkulation",
+    "akaCodes": [
+      "GP 02"
+    ],
+    "videoUrl": "./videos/vid02.mp4",
+    "posterUrl": "./videos/posters/vid02.png",
+    "durationSec": 182.5,
+    "fileSizeBytes": 2207904,
+    "chapters": [
+      {
+        "title": "1. Übersicht der drei Kalkulationsrichtungen",
+        "startSec": 0.0,
+        "summary": "Welche Kalkulation braucht man wann?"
+      },
+      {
+        "title": "2. Bezugskalkulation (Originalfall Winter 2025/26 E-Bikes)",
+        "startSec": 29.34,
+        "summary": "Bezugskalkulation: Von LEP bis Bezugspreis"
+      },
+      {
+        "title": "3. Vom Bezugspreis zum Barverkaufspreis",
+        "startSec": 68.12,
+        "summary": "Handlungskosten & Gewinn (AUF Hundert)"
+      },
+      {
+        "title": "4. Die Im-Hundert-Regel bei Kundenskonto & -rabatt",
+        "startSec": 93.74,
+        "summary": "Achtung Falle: Kundenskonto & -rabatt IM Hundert!"
+      },
+      {
+        "title": "5. Rückwärts-, Differenzkalkulation & Handelsspanne",
+        "startSec": 128.58,
+        "summary": "Rückwärts rechnen & Handelsspanne (Sommer 2026)"
+      },
+      {
+        "title": "6. Zusammenfassung & Dynamic Pricing Check",
+        "startSec": 156.49,
+        "summary": "Die 4 Merksätze für volle Kalkulationspunkte"
+      }
+    ],
+    "keyFormulas": [
+      "LEP − Rabatt = ZEP − Skonto = BEP + Bezugskosten = BP",
+      "ZVP = BVP ÷ (1 − Skonto%)",
+      "Handelsspanne = (Netto-VK − BP) ÷ Netto-VK × 100"
+    ]
+  },
+  {
+    "id": "vid03",
+    "number": 3,
+    "title": "E-Commerce & Marketing KPIs (CR, ROAS, KUR, CPC, CPM, CPO)",
+    "subtitle": "Alle Kennzahlen-Formeln verstehen, sicher umformen und Kampagnen rentabel steuern",
+    "area": "GP 01 & GP 03 · Marketing",
+    "akaCodes": [
+      "GP 01",
+      "GP 03"
+    ],
+    "videoUrl": "./videos/vid03.mp4",
+    "posterUrl": "./videos/posters/vid03.png",
+    "durationSec": 198.7,
+    "fileSizeBytes": 2395998,
+    "chapters": [
+      {
+        "title": "1. Der vollständige Performance-Marketing-Trichter",
+        "startSec": 0.0,
+        "summary": "Von Ad Impressions bis zur Bestellung (CPO)"
+      },
+      {
+        "title": "2. Abrechnungsmodelle: CPM vs. CPC vs. CPL vs. CPO",
+        "startSec": 29.3,
+        "summary": "Wer trägt das Risiko bei welchem Abrechnungsmodell?"
+      },
+      {
+        "title": "3. ROAS vs. KUR & wann Werbung Verlust macht",
+        "startSec": 60.73,
+        "summary": "ROAS und Kosten-Umsatz-Relation (KUR)"
+      },
+      {
+        "title": "4. Der geniale Sommer-2026-Trick: Max. CPC rückwärts berechnen",
+        "startSec": 95.62,
+        "summary": "Originalaufgabe Sommer 2026 GP 3.7 (Lösung: 0,96 €)"
+      },
+      {
+        "title": "5. Newsletter-CTR, Bounce Rate & Funnel-Vergleich",
+        "startSec": 136.53,
+        "summary": "E-Mail-KPIs & Shop-Funnel aus Sommer 2026"
+      },
+      {
+        "title": "6. Attribution, Push/Pull & Reaktanz im Rückblick",
+        "startSec": 175.14,
+        "summary": "Marketing-Steuerung komplett verstanden"
+      }
+    ],
+    "keyFormulas": [
+      "CTR = Klicks ÷ Impressions × 100",
+      "CPM = Kosten ÷ Impressions × 1.000",
+      "ROAS = Umsatz ÷ Kosten",
+      "Max. CPC = KUR × AOV × CR"
+    ]
+  },
+  {
+    "id": "vid04",
+    "number": 4,
+    "title": "Conversion Funnel, A/B-Testing & RFM/CLV-Kundenwert",
+    "subtitle": "Shop-Schwachstellen diagnostizieren, signifikant testen und Top-Kunden mit RFM und CLV steuern",
+    "area": "GP 01 / GP 02 / GP 04",
+    "akaCodes": [
+      "GP 01",
+      "GP 02",
+      "GP 04"
+    ],
+    "videoUrl": "./videos/vid04.mp4",
+    "posterUrl": "./videos/posters/vid04.png",
+    "durationSec": 166.1,
+    "fileSizeBytes": 2083029,
+    "chapters": [
+      {
+        "title": "1. Macro- vs. Micro-Conversions & Funnel-Diagnose",
+        "startSec": 0.0,
+        "summary": "Wo genau springen Kunden im Shop ab?"
+      },
+      {
+        "title": "2. UX-Optimierung & Checkliste gegen Kaufabbrüche",
+        "startSec": 30.23,
+        "summary": "Mobile Checkout, Eye-Tracking & Barrierefreiheit (BFSG)"
+      },
+      {
+        "title": "3. A/B-Testing & Multivariate Tests sauber aufsetzen",
+        "startSec": 57.39,
+        "summary": "Testverfahren richtig anwenden (GP 02 HK 02)"
+      },
+      {
+        "title": "4. RFM-Analyse: Kundendatenbank gezielt segmentieren",
+        "startSec": 83.28,
+        "summary": "RFM-Matrix: Recency · Frequency · Monetary Value"
+      },
+      {
+        "title": "5. Customer Lifetime Value (CLV) & Churn-Rate berechnen",
+        "startSec": 118.79,
+        "summary": "CLV-Rechnung (Sommer 2026) & App-Churn (Winter 2023/24)"
+      },
+      {
+        "title": "6. Zusammenfassung: Datengetriebenes Wachstum",
+        "startSec": 149.7,
+        "summary": "Von der Klickanalyse zur Kundenbindung"
+      }
+    ],
+    "keyFormulas": [
+      "CR = Abschlüsse ÷ Sessions × 100",
+      "CLV = (Ø DB × Käufe/Jahr × Jahre) − CAC",
+      "Churn = Abgänge ÷ Ø Bestand × 100"
+    ]
+  },
+  {
+    "id": "vid05",
+    "number": 5,
+    "title": "EPK-Prozessmodellierung & Logistik-Durchlaufzeiten",
+    "subtitle": "Ereignisse, Funktionen, logische Konnektoren ohne Fehler — plus Picking, Packing, Shipping & CSV",
+    "area": "GP 04 · Prozesse",
+    "akaCodes": [
+      "GP 04"
+    ],
+    "videoUrl": "./videos/vid05.mp4",
+    "posterUrl": "./videos/posters/vid05.png",
+    "durationSec": 171.5,
+    "fileSizeBytes": 2088593,
+    "chapters": [
+      {
+        "title": "1. Wozu braucht man EPKs in der E-Commerce-Prüfung?",
+        "startSec": 0.0,
+        "summary": "Prozesse analysieren & darstellen (GP 04 HK 05)"
+      },
+      {
+        "title": "2. Beispiel einer sauberen EPK & die 4 goldenen Regeln",
+        "startSec": 29.34,
+        "summary": "Saubere EPK-Kette im Online-Bestellprozess"
+      },
+      {
+        "title": "3. Die 3 Konnektoren (AND / OR / XOR) & verbotene Muster",
+        "startSec": 61.83,
+        "summary": "Konnektoren & häufigster Fehler in Klausuren"
+      },
+      {
+        "title": "4. Fulfillment-Prozess: Picking, Packing, Shipping & Pickfehler",
+        "startSec": 91.06,
+        "summary": "Durchlaufzeit & Qualität in der Logistik (Sommer 2024)"
+      },
+      {
+        "title": "5. CSV-Datenaufbereitung im Controlling (GP 04 HK 03)",
+        "startSec": 124.74,
+        "summary": "Typische Fehler beim CSV-Daten-Import/Export"
+      },
+      {
+        "title": "6. Checkliste EPK & Prozessoptimierung",
+        "startSec": 154.45,
+        "summary": "5-Punkte-Check vor der Abgabe"
+      }
+    ],
+    "keyFormulas": [
+      "Durchlaufzeit = Liege + Picking + Packing + Shipping",
+      "Pickfehlerquote = Pickfehler ÷ Positionen × 100",
+      "Lagerumschlag = Wareneinsatz ÷ Ø Bestand"
+    ]
+  },
+  {
+    "id": "vid06",
+    "number": 6,
+    "title": "Leistungsstörungen, Gewährleistung, Mahnverfahren & Verjährung",
+    "subtitle": "Alle Vertragsstörungen für die 40-Punkte-Aufgabe 1 in KuKo — mit Rechtsstand 2027",
+    "area": "KuKo 01 · Vertragsabwicklung",
+    "akaCodes": [
+      "KuKo 01"
+    ],
+    "videoUrl": "./videos/vid06.mp4",
+    "posterUrl": "./videos/posters/vid06.png",
+    "durationSec": 179.4,
+    "fileSizeBytes": 2193632,
+    "chapters": [
+      {
+        "title": "1. Vertragsschluss & Vertragsarten (Sommer 2021 & Sommer 2026)",
+        "startSec": 0.0,
+        "summary": "Wie kommt ein Online-Kaufvertrag zustande?"
+      },
+      {
+        "title": "2. Schlechtleistung, Nacherfüllung & B2B-Rügepflicht",
+        "startSec": 31.1,
+        "summary": "Mangelhafte Lieferung: Vorrang der Nacherfüllung!"
+      },
+      {
+        "title": "3. Zahlungsverzug & das 3-stufige Mahnverfahren",
+        "startSec": 63.37,
+        "summary": "Vom kaufmännischen zum gerichtlichen Mahnverfahren"
+      },
+      {
+        "title": "4. Verzugszinsen berechnen (B2C +5 % vs. B2B +9 %)",
+        "startSec": 91.58,
+        "summary": "Taggenaue Verzugszins-Rechnung (§ 288 BGB)"
+      },
+      {
+        "title": "5. Verjährung sicher berechnen (Zeitstrahl)",
+        "startSec": 122.51,
+        "summary": "Regelmäßige Verjährungsfrist (§§ 195, 199 BGB)"
+      },
+      {
+        "title": "6. Widerruf, Gutschrift vs. Erstattung & nachhaltige Retouren",
+        "startSec": 155.72,
+        "summary": "Rückabwicklung im Online-Shop optimal lösen"
+      }
+    ],
+    "keyFormulas": [
+      "B2C Verzugszins = Basiszins + 5 %-Pkt.",
+      "B2B Verzugszins = Basiszins + 9 %-Pkt. + 40 €",
+      "Verzugszinsen = (Betrag × p × Tage) ÷ (100 × 365)"
+    ]
+  },
+  {
+    "id": "vid07",
+    "number": 7,
+    "title": "Kommunikationsmodelle: 4-Ohren-Modell & Watzlawick in der Prüfung",
+    "subtitle": "Kommunikationsquadrat, Axiome, Kanalwahl, NPS/CSAT & Beschwerdemanagement für 60 KuKo-Punkte",
+    "area": "KuKo 02 · Kommunikation",
+    "akaCodes": [
+      "KuKo 02"
+    ],
+    "videoUrl": "./videos/vid07.mp4",
+    "posterUrl": "./videos/posters/vid07.png",
+    "durationSec": 175.0,
+    "fileSizeBytes": 2138129,
+    "chapters": [
+      {
+        "title": "1. Das Kommunikationsquadrat (4-Ohren-Modell)",
+        "startSec": 0.0,
+        "summary": "Jede Nachricht hat vier Seiten (Schulz von Thun)"
+      },
+      {
+        "title": "2. Paul Watzlawicks Axiome in digitalen Kanälen",
+        "startSec": 33.09,
+        "summary": "Warum E-Mails & Chats schnell missverstanden werden"
+      },
+      {
+        "title": "3. Offene vs. geschlossene Kanäle & Forum vs. Blog",
+        "startSec": 65.31,
+        "summary": "Social Media, Kundenforum, Blog, E-Mail & Hotline"
+      },
+      {
+        "title": "4. Beschwerde vs. Reklamation & 5-Schritte-Leitfaden",
+        "startSec": 93.14,
+        "summary": "Perfekte Kundenantwort (Deutsch & Englisch)"
+      },
+      {
+        "title": "5. Service-KPIs (NPS, CSAT, FCR) & ABC-Kunden",
+        "startSec": 121.14,
+        "summary": "Kundenservice messen & steuern (Winter 2025/26)"
+      },
+      {
+        "title": "6. Zusammenfassung für KuKo Aufgabe 2",
+        "startSec": 154.45,
+        "summary": "In 60 Minuten sicher bestehen"
+      }
+    ],
+    "keyFormulas": [
+      "NPS = % Promotoren (9–10) − % Kritiker (0–6)",
+      "Antwortrate = beantwortet in SLA ÷ Gesamt × 100"
+    ]
+  },
+  {
+    "id": "vid08",
+    "number": 8,
+    "title": "WiSo-Klassiker: Rechtsformen, Organigramme & Kündigungsfristen",
+    "subtitle": "30 WiSo-Aufgaben in 60 Minuten knacken — mit Fällen aus Sommer 2026 & Winter 2025/26",
+    "area": "WiSo · Komplett-Überblick",
+    "akaCodes": [
+      "WiSo 0101",
+      "WiSo 0102",
+      "WiSo 0103",
+      "WiSo 0104",
+      "WiSo 0105"
+    ],
+    "videoUrl": "./videos/vid08.mp4",
+    "posterUrl": "./videos/posters/vid08.png",
+    "durationSec": 185.5,
+    "fileSizeBytes": 2390936,
+    "chapters": [
+      {
+        "title": "1. Rechtsformen & Vertretungsbefugnis (WiSo 0101)",
+        "startSec": 0.0,
+        "summary": "Personen- vs. Kapitalgesellschaft & Prokura"
+      },
+      {
+        "title": "2. Organigramme & Leitungssysteme (Sommer 2026 WiSo 1–2)",
+        "startSec": 30.26,
+        "summary": "Stabliniensystem & Weisungsbefugnis im Organigramm"
+      },
+      {
+        "title": "3. Markt, Sektoren & Angebots-/Nachfragekurve (WiSo 0102)",
+        "startSec": 60.37,
+        "summary": "Marktgleichgewicht, Käufermarkt & Konjunktur"
+      },
+      {
+        "title": "4. BBiG & JArbSchG: Probezeit, Prüfungsende & Urlaub (WiSo 0103)",
+        "startSec": 95.52,
+        "summary": "Die wichtigsten Zahlen für Auszubildende"
+      },
+      {
+        "title": "5. Arbeitsrecht, Tarif, Betriebsrat & Kündigung (WiSo 0104)",
+        "startSec": 123.59,
+        "summary": "Schriftform, Fristen, BetrVG & Besonderer Schutz"
+      },
+      {
+        "title": "6. Arbeitsschutz, Berufsgenossenschaft & Umweltschutz (WiSo 0105)",
+        "startSec": 154.83,
+        "summary": "Sicherheitszeichen, Unfallversicherung & VerpackG"
+      }
+    ],
+    "keyFormulas": [
+      "Probezeit BBiG: 1–4 Monate",
+      "Kündigungsfrist § 622 I: 4 Wochen (28 Tage) zum 15./Monatsende",
+      "BG-Beitrag: 100 % Arbeitgeber"
+    ]
+  }
+]

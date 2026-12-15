@@ -1,0 +1,253 @@
+{
+  "suites": [
+    {
+      "id": "kalkulation",
+      "title": "1. Handelskalkulation (Vorwärts, Rückwärts & Differenz)",
+      "akaCode": "GP 02",
+      "description": "Vollständiges Kalkulationsschema vom Listeneinkaufspreis bis zum Bruttoverkaufspreis — inkl. Im-Hundert-Rechnung bei Kundenskonto & Kundenrabatt.",
+      "calculatorType": "kalkulation",
+      "defaults": {
+        "lep": 1000,
+        "lieferRabatt": 10,
+        "lieferSkonto": 2,
+        "bezugskosten": 25,
+        "hkz": 30,
+        "gewinn": 15,
+        "kundenSkonto": 2,
+        "kundenRabatt": 10,
+        "ust": 19
+      },
+      "formulas": [
+        {
+          "id": "bezugspreis",
+          "name": "Bezugskalkulation (Einstandspreis)",
+          "formula": "LEP − Lieferrabatt = ZEP − Lieferskonto = BEP + Bezugskosten = Bezugspreis",
+          "variables": [
+            "LEP = Listeneinkaufspreis (netto)",
+            "ZEP = Zieleinkaufspreis",
+            "BEP = Bareinkaufspreis"
+          ],
+          "workedExample": "Winter 2025/26 GP (E-Bikes): LEP 6.200 € − 10 % (620 €) = 5.580 € − 2 % (111,60 €) = 5.468,40 € + 26,60 € Fracht = 5.495,00 € Bezugspreis.",
+          "examTrap": "Bezugskosten (Fracht/Rollgeld) dürfen NIEMALS vor Rabatt/Skonto addiert werden — Skonto berechnet sich immer vom Zieleinkaufspreis!"
+        },
+        {
+          "id": "verkaufspreis",
+          "name": "Verkaufskalkulation (Im-Hundert-Regel!)",
+          "formula": "ZVP = BVP / (1 − Kundenskonto) | LVP_netto = ZVP / (1 − Kundenrabatt) | BVP_brutto = LVP_netto × 1,19",
+          "variables": [
+            "BVP = Barverkaufspreis (Selbstkosten + Gewinn)",
+            "ZVP = Zielverkaufspreis",
+            "LVP = Listenverkaufspreis"
+          ],
+          "workedExample": "Bei BVP = 100 €, Kundenskonto 2 % und Kundenrabatt 10 %: ZVP = 100 / 0,98 = 102,04 € → LVP netto = 102,04 / 0,90 = 113,38 € → Brutto (19 %) = 134,92 €.",
+          "examTrap": "Kundenskonto und Kundenrabatt werden IM Hundert gerechnet (durch 0,98 bzw. 0,90 teilen, NICHT × 1,02)!"
+        },
+        {
+          "id": "differenzkalkulation",
+          "name": "Differenzkalkulation (Marktpreis vorgegeben)",
+          "formula": "Gewinn (€) = erzielbarer Barverkaufspreis (von unten) − Selbstkostenpreis (von oben)",
+          "variables": [
+            "Gewinn % = (Gewinn € / Selbstkostenpreis) × 100"
+          ],
+          "workedExample": "Liegt der Brutto-Marktpreis bei 119 € (netto 100 €) ohne Rabatt/Skonto und betragen die Selbstkosten 85 €, liegt der Gewinn bei 15 € (= 17,65 %).",
+          "examTrap": "Bei vorgegebenem Brutto-Marktpreis zuerst die USt. herausrechnen (/ 1,19 bzw. / 1,07), bevor man weiter rückwärts rechnet!"
+        }
+      ]
+    },
+    {
+      "id": "deckungsbeitrag",
+      "title": "2. Deckungsbeitragsrechnung, Break-Even & Preisuntergrenzen",
+      "akaCode": "GP 04",
+      "description": "Das häufigste Rechenfeld in der GP-Prüfung (11/13 Jahrgänge) — inkl. Retouren-Abzug und Aufrundungsregel.",
+      "calculatorType": "breakeven",
+      "defaults": {
+        "preisNetto": 83.19,
+        "kv": 67.0,
+        "fixkosten": 12000,
+        "menge": 1000
+      },
+      "formulas": [
+        {
+          "id": "db_stueck",
+          "name": "Stückdeckungsbeitrag (db) & Gesamtdeckungsbeitrag (DB)",
+          "formula": "db = Nettoverkaufspreis (p) − variable Stückkosten (kv) | DB = db × Absatzmenge (x) | Betriebsergebnis = DB − Fixkosten (Kf)",
+          "variables": [
+            "p = Netto-Stückerlös",
+            "kv = Wareneinsatz + var. Versand/Zahlung/Provision",
+            "Kf = Periodenfixkosten"
+          ],
+          "workedExample": "Sommer 2023 GP: 83,19 € netto − 54,00 € Wareneinsatz − 13,00 € var. HK = db 16,19 € pro verkaufter Hose (bei 285 behaltenen Hosen: DB = 4.614,15 €).",
+          "examTrap": "Retouren vorher von der Brutto-Absatzmenge abziehen! Und bei Bruttopreisen stets erst / 1,19 rechnen."
+        },
+        {
+          "id": "bep",
+          "name": "Gewinnschwelle (Break-Even-Point)",
+          "formula": "BEP (Menge) = Fixkosten (Kf) / Stückdeckungsbeitrag (db) | BEP (Umsatz) = BEP (Menge) × p",
+          "variables": [
+            "Immer auf das nächste ganze Stück AUFRUNDEN!"
+          ],
+          "workedExample": "Kf = 12.000 €, db = 16,19 € → 12.000 / 16,19 = 741,20 → Ab 742 verkauften Stück wird Gewinn erzielt.",
+          "examTrap": "741,20 niemals abrunden! Bei 741 Stück wären die Fixkosten noch um ca. 3 € unterdeckt (Verlust)."
+        },
+        {
+          "id": "pug",
+          "name": "Kurzfristige & langfristige Preisuntergrenze",
+          "formula": "PUG_kurz = variable Stückkosten (kv) | PUG_lang = volle Stückkosten (kv + Kf / x)",
+          "variables": [
+            "PUG_kurz deckt nur noch die variablen Kosten (db = 0)"
+          ],
+          "workedExample": "Sommer 2023 GP: Bezugspreis 54,00 € + variable Handlungskosten 13,00 € = 67,00 € kurzfristige Preisuntergrenze.",
+          "examTrap": "Kurzfristige PUG gilt nur bei freien Kapazitäten und vorübergehend (sonst droht Verlust durch ungedeckte Fixkosten)."
+        }
+      ]
+    },
+    {
+      "id": "marketing_shop",
+      "title": "3. Online-Marketing & Shop-Funnel KPIs",
+      "akaCode": "GP 01 / GP 03",
+      "description": "Klicks, Conversion Rate, Bounce Rate, ROAS, KUR, CPC, CPM und CPO in einer durchgängigen Funnel-Rechnung.",
+      "calculatorType": "marketing",
+      "defaults": {
+        "impressions": 200000,
+        "clicks": 4000,
+        "orders": 120,
+        "aovNetto": 80,
+        "adSpend": 2000,
+        "bounces": 1600
+      },
+      "formulas": [
+        {
+          "id": "ctr_cr_bounce",
+          "name": "CTR, Conversion Rate (CR) & Bounce Rate",
+          "formula": "CTR (%) = (Klicks / Impressions) × 100 | CR (%) = (Bestellungen / Besuche) × 100 | Bounce Rate (%) = (Sofortabsprünge / Einstiege) × 100",
+          "variables": [
+            "Sofortabsprünge = Besucher mit nur 1 Seitenaufruf ohne weitere Interaktion"
+          ],
+          "workedExample": "4.000 Klicks / 200.000 Impressions = 2,0 % CTR; 120 Käufe / 4.000 Besuche = 3,0 % Conversion Rate.",
+          "examTrap": "CTR bezieht sich auf Impressions → Klicks; CR bezieht sich auf Besuche/Klicks → Bestellungen!"
+        },
+        {
+          "id": "cpc_cpm_cpo",
+          "name": "Abrechnungsmodelle: CPM (TKP), CPC & CPO",
+          "formula": "CPM (€) = (Werbekosten / Impressions) × 1.000 | CPC (€) = Werbekosten / Klicks | CPO (€) = Werbekosten / Bestellungen",
+          "variables": [
+            "TKP = Tausenderkontaktpreis (identisch mit CPM)"
+          ],
+          "workedExample": "2.000 € Budget / 4.000 Klicks = 0,50 € CPC; 2.000 € / 120 Bestellungen = 16,67 € CPO.",
+          "examTrap": "Beim CPM immer × 1.000 rechnen (Kosten pro TAUSEND Einblendungen)!"
+        },
+        {
+          "id": "roas_kur",
+          "name": "ROAS & Kosten-Umsatz-Relation (KUR)",
+          "formula": "ROAS = Werbeumsatz / Werbekosten | KUR (%) = (Werbekosten / Werbeumsatz) × 100",
+          "variables": [
+            "KUR = 1 / ROAS (als Prozentwert)",
+            "Je niedriger die KUR (und höher der ROAS), desto rentabler die Kampagne"
+          ],
+          "workedExample": "9.600 € Umsatz / 2.000 € Kosten = ROAS 4,8 (480 %); KUR = (2.000 / 9.600) × 100 = 20,83 %.",
+          "examTrap": "KUR von 20 % ist nur gut, wenn der Deckungsbeitrag vor Marketing > 20 % liegt!"
+        }
+      ]
+    },
+    {
+      "id": "clv_logistik",
+      "title": "4. Kundenwert (CLV / RFM), Retouren & Lagerkennzahlen",
+      "akaCode": "GP 02 / GP 04",
+      "description": "Vom Brutto- zum Netto-Umsatz, Retouren-/Storno-/Widerrufsquoten, Customer Lifetime Value und Lagerumschlag.",
+      "calculatorType": "clv_retouren",
+      "defaults": {
+        "bruttoUmsatz": 50000,
+        "storno": 2500,
+        "retouren": 7500,
+        "orders": 500,
+        "retourenQty": 75,
+        "avgOrderMargin": 28,
+        "freqPerYear": 2.5,
+        "years": 4,
+        "cac": 35
+      },
+      "formulas": [
+        {
+          "id": "retouren_umsatz",
+          "name": "Brutto- vs. Netto-Umsatz, Retouren-, Storno- & Widerrufsquote",
+          "formula": "Netto-Umsatz = Brutto-Nachfrage − Stornos − Retouren/Widerrufe | Retourenquote (%) = (Retouren / versendete Bestellungen) × 100",
+          "variables": [
+            "Storno = Abbruch VOR Versand; Retoure/Widerruf = Rücksendung NACH Versand"
+          ],
+          "workedExample": "50.000 € Brutto-Nachfrage − 2.500 € Stornos − 7.500 € Retouren = 40.000 € Netto-Umsatz.",
+          "examTrap": "Stornoquote bezieht sich auf die Brutto-Nachfrage (vor Versand), die Retourenquote dagegen auf die tatsächlich versendeten Bestellungen!"
+        },
+        {
+          "id": "clv_simple",
+          "name": "Customer Lifetime Value (CLV)",
+          "formula": "CLV = (Ø Deckungsbeitrag pro Kauf × Kaufhäufigkeit/Jahr × Kundenbindungsdauer) − Akquisitionskosten (CAC)",
+          "variables": [
+            "Bei gegebener Abwanderungsrate (Churn c) alternativ: Jahres-DB / c − CAC"
+          ],
+          "workedExample": "28 € DB × 2,5 Käufe/Jahr × 4 Jahre − 35 € CAC = 245,00 € CLV je Kunde.",
+          "examTrap": "CLV immer auf Basis des Deckungsbeitrags/Rohertrags rechnen, nicht nur auf Umsatz!"
+        },
+        {
+          "id": "lager_umschlag",
+          "name": "Lagerumschlagshäufigkeit & Ø Lagerdauer",
+          "formula": "Lagerumschlag = Jahres-Wareneinsatz / Ø Lagerbestand | Ø Lagerdauer (Tage) = 360 / Lagerumschlag",
+          "variables": [
+            "Ø Lagerbestand = (Anfangsbestand + Endbestand) / 2"
+          ],
+          "workedExample": "Wareneinsatz 360.000 € / Ø Bestand 60.000 € = 6× Umschlag/Jahr → Ø Lagerdauer = 360 / 6 = 60 Tage.",
+          "examTrap": "Im Zähler steht der Wareneinsatz zu Einstandspreisen (nicht der Verkaufsumsatz)!"
+        }
+      ]
+    },
+    {
+      "id": "finanz_verzug",
+      "title": "5. Liquidität, Rentabilität & Verzugszinsen (§ 288 BGB)",
+      "akaCode": "GP 04 / KuKo 01",
+      "description": "Externe Kennzahlen und taggenaue Verzugszinsberechnung für B2C & B2B.",
+      "calculatorType": "finanz_verzug",
+      "defaults": {
+        "fluessig": 45000,
+        "forderungen": 75000,
+        "kurzVerb": 100000,
+        "gewinn": 48000,
+        "eigenkapital": 400000,
+        "rechnungsbetrag": 2400,
+        "basiszins": 1.27,
+        "tage": 35,
+        "isB2B": true
+      },
+      "formulas": [
+        {
+          "id": "liq_1_2",
+          "name": "Liquidität 1. und 2. Grades",
+          "formula": "Liq. 1 (%) = (Flüssige Mittel / kurzfr. Verbindlichkeiten) × 100 | Liq. 2 (%) = ((Flüssige Mittel + kurzfr. Forderungen) / kurzfr. Verb.) × 100",
+          "variables": [
+            "Zielwert Liquidität 2. Grades ≥ 100 %"
+          ],
+          "workedExample": "(45.000 + 75.000) / 100.000 × 100 = 120 % Liquidität 2. Grades (kurzfristige Zahlungsfähigkeit gesichert).",
+          "examTrap": "Vorräte gehören erst in Liquidität 3. Grades — niemals in Liquidität 2. Grades aufnehmen!"
+        },
+        {
+          "id": "ek_rent",
+          "name": "Eigenkapital- & Umsatzrentabilität",
+          "formula": "EK-Rentabilität (%) = (Gewinn / Eigenkapital) × 100 | Umsatzrentabilität (%) = (Gewinn / Netto-Umsatz) × 100",
+          "variables": [
+            "EK-Rentabilität zeigt die Verzinsung des eingesetzten Unternehmerkapitals"
+          ],
+          "workedExample": "Winter 2024/25 GP: 5.000 € Gewinn bei sinkendem Ergebnis → Rückgang der EK-Rentabilität direkt berechnen & begründen.",
+          "examTrap": "Im Nenner der Umsatzrentabilität steht stets der Netto-Umsatz (ohne USt.)!"
+        },
+        {
+          "id": "verzugszins",
+          "name": "Verzugszinsen (§ 288 BGB)",
+          "formula": "Zinssatz = Basiszins + 5 Prozentpunkte (B2C) bzw. + 9 Prozentpunkte (B2B) | Zinsen = (Betrag × Zinssatz × Tage) / (100 × 365)",
+          "variables": [
+            "Hinweis: Manche IHK-Aufgaben geben explizit 360 oder 365 Tage vor — Angabe in der Aufgabe genau lesen!"
+          ],
+          "workedExample": "Winter 2025/26 KuKo (B2B Michael Kruse e. K., 35 Tage Verzug): Zinssatz = Basiszins + 9 Prozentpunkte; Zinsen taggenau berechnen.",
+          "examTrap": "B2C (+5 Prozentpunkte) vs. B2B (+9 Prozentpunkte) unterscheiden! Im B2B zudem Anspruch auf 40 € Verzugspauschale (§ 288 Abs. 5 BGB)."
+        }
+      ]
+    }
+  ]
+}
