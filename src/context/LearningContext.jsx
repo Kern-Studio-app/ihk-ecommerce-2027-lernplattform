@@ -1,7 +1,11 @@
-import React, { createContext, useContext, useEffect, useState, useCallback } from 'react';
+import React, { createContext, useContext, useEffect, useState, useCallback, useRef } from 'react';
 import { rateCard } from '../utils/sm2';
+import { useAuth } from './AuthContext';
+import { supabase } from '../lib/supabase';
 
-const STORAGE_KEY = 'ecomprepp_2027_v1';
+const LEGACY_STORAGE_KEY = 'ecomprepp_2027_v1';
+const USER_STORAGE_PREFIX = 'ecomprepp_2027_v1_';
+const GUEST_STORAGE_KEY = 'ecomprepp_2027_v1_guest';
 
 const DEFAULT_STATE = {
   theme: 'light',
@@ -16,37 +20,159 @@ const DEFAULT_STATE = {
   gradeInputs: { ap1: 78, gp: 76, kuko: 80, wiso: 82, fg: 84 },
 };
 
-function loadInitialState() {
+function mergeWithDefaults(parsed) {
+  if (!parsed || typeof parsed !== 'object') return DEFAULT_STATE;
+  return {
+    ...DEFAULT_STATE,
+    ...parsed,
+    gradeInputs: { ...DEFAULT_STATE.gradeInputs, ...(parsed.gradeInputs || {}) },
+  };
+}
+
+function readLocalState(key, fallbackKey = null) {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = localStorage.getItem(key) || (fallbackKey ? localStorage.getItem(fallbackKey) : null);
     if (!raw) return DEFAULT_STATE;
-    const parsed = JSON.parse(raw);
-    return {
-      ...DEFAULT_STATE,
-      ...parsed,
-      gradeInputs: { ...DEFAULT_STATE.gradeInputs, ...(parsed.gradeInputs || {}) },
-    };
+    return mergeWithDefaults(JSON.parse(raw));
   } catch {
     return DEFAULT_STATE;
+  }
+}
+
+function writeLocalState(key, data) {
+  try {
+    localStorage.setItem(key, JSON.stringify(data));
+  } catch {
+    // Ignore quota errors cleanly
   }
 }
 
 const LearningContext = createContext(null);
 
 export function LearningProvider({ children }) {
-  const [state, setState] = useState(loadInitialState);
+  const { user, isGuest, displayName } = useAuth();
+  const [state, setState] = useState(() => readLocalState(GUEST_STORAGE_KEY, LEGACY_STORAGE_KEY));
+  const [syncStatus, setSyncStatus] = useState('idle');
+
+  const hydratedUserRef = useRef(null);
+  const syncTimerRef = useRef(null);
+  const stateRef = useRef(state);
+  stateRef.current = state;
+
+  const pushToCloud = useCallback(async (uid, name, payloadState) => {
+    setSyncStatus('syncing');
+    const { error } = await supabase.from('user_progress').upsert(
+      {
+        user_id: uid,
+        display_name: name || '',
+        progress_data: payloadState,
+        updated_at: new Date().toISOString(),
+      },
+      { onConflict: 'user_id' }
+    );
+    if (error) {
+      setSyncStatus('error');
+      return false;
+    }
+    setSyncStatus('saved');
+    return true;
+  }, []);
 
   useEffect(() => {
     document.documentElement.dataset.theme = state.theme === 'dark' ? 'dark' : 'light';
   }, [state.theme]);
 
   useEffect(() => {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-    } catch {
-      // Ignore quota errors cleanly
+    if (syncTimerRef.current) {
+      clearTimeout(syncTimerRef.current);
+      syncTimerRef.current = null;
     }
-  }, [state]);
+
+    if (!user?.id) {
+      hydratedUserRef.current = null;
+      setSyncStatus('idle');
+      if (isGuest) {
+        setState(readLocalState(GUEST_STORAGE_KEY, LEGACY_STORAGE_KEY));
+      } else {
+        setState(readLocalState(GUEST_STORAGE_KEY, LEGACY_STORAGE_KEY));
+      }
+      return;
+    }
+
+    let cancelled = false;
+    const userKey = `${USER_STORAGE_PREFIX}${user.id}`;
+    const localInitial = readLocalState(userKey);
+    hydratedUserRef.current = null;
+    setState(localInitial);
+    setSyncStatus('loading');
+
+    supabase
+      .from('user_progress')
+      .select('progress_data, updated_at')
+      .eq('user_id', user.id)
+      .maybeSingle()
+      .then(async ({ data, error }) => {
+        if (cancelled) return;
+        if (error) {
+          hydratedUserRef.current = user.id;
+          setSyncStatus('error');
+          return;
+        }
+
+        const remoteData = data?.progress_data;
+        if (remoteData && typeof remoteData === 'object' && Object.keys(remoteData).length > 0) {
+          const merged = mergeWithDefaults(remoteData);
+          setState(merged);
+          writeLocalState(userKey, merged);
+          hydratedUserRef.current = user.id;
+          setSyncStatus('saved');
+        } else {
+          hydratedUserRef.current = user.id;
+          await pushToCloud(user.id, displayName, localInitial);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [user?.id, isGuest, displayName, pushToCloud]);
+
+  useEffect(() => {
+    if (user?.id) {
+      const userKey = `${USER_STORAGE_PREFIX}${user.id}`;
+      writeLocalState(userKey, state);
+
+      if (hydratedUserRef.current !== user.id) return;
+
+      if (syncTimerRef.current) clearTimeout(syncTimerRef.current);
+      setSyncStatus('syncing');
+      syncTimerRef.current = setTimeout(() => {
+        syncTimerRef.current = null;
+        pushToCloud(user.id, displayName, stateRef.current);
+      }, 700);
+
+      return () => {
+        if (syncTimerRef.current) {
+          clearTimeout(syncTimerRef.current);
+          syncTimerRef.current = null;
+        }
+      };
+    }
+
+    if (isGuest) {
+      writeLocalState(GUEST_STORAGE_KEY, state);
+    }
+  }, [state, user?.id, isGuest, displayName, pushToCloud]);
+
+  const flushSync = useCallback(async () => {
+    if (syncTimerRef.current) {
+      clearTimeout(syncTimerRef.current);
+      syncTimerRef.current = null;
+    }
+    if (user?.id && hydratedUserRef.current === user.id) {
+      await pushToCloud(user.id, displayName, stateRef.current);
+    }
+  }, [user?.id, displayName, pushToCloud]);
 
   const toggleTheme = useCallback(() => {
     setState((prev) => ({ ...prev, theme: prev.theme === 'dark' ? 'light' : 'dark' }));
@@ -192,11 +318,7 @@ export function LearningProvider({ children }) {
       const parsed = JSON.parse(jsonText);
       const next = parsed.state || parsed;
       if (!next || typeof next !== 'object') return false;
-      setState({
-        ...DEFAULT_STATE,
-        ...next,
-        gradeInputs: { ...DEFAULT_STATE.gradeInputs, ...(next.gradeInputs || {}) },
-      });
+      setState(mergeWithDefaults(next));
       return true;
     } catch {
       return false;
@@ -211,6 +333,8 @@ export function LearningProvider({ children }) {
     <LearningContext.Provider
       value={{
         state,
+        syncStatus,
+        flushSync,
         toggleTheme,
         setAkaMastery,
         toggleTask,

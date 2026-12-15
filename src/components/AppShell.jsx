@@ -13,15 +13,49 @@ import {
   HardDriveDownload,
   Menu,
   X,
+  LogOut,
+  LogIn,
 } from 'lucide-react';
+import { useAuth } from '../context/AuthContext';
 import { useLearning } from '../context/LearningContext';
 import { useAudio } from '../context/AudioContext';
 import GlobalAudioBar from './GlobalAudioBar';
 
+function getInitials(name) {
+  const parts = String(name || '')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  if (parts.length === 0) return 'U';
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return `${parts[0][0]}${parts[1][0]}`.toUpperCase();
+}
+
+function getSyncLabel(user, syncStatus) {
+  if (!user) return 'Gastmodus (lokal)';
+  if (syncStatus === 'loading') return 'Lade Stand…';
+  if (syncStatus === 'syncing') return 'Synchronisiert…';
+  if (syncStatus === 'error') return 'Sync-Fehler';
+  return 'Cloud-Sync aktiv';
+}
+
 export default function AppShell({ activeView, navigateTo, dueCardCount, onOpenSearch, onOpenBackup, children }) {
-  const { state, toggleTheme } = useLearning();
+  const { user, isGuest, displayName, signOut, exitGuestMode } = useAuth();
+  const { state, syncStatus, flushSync, toggleTheme } = useLearning();
   const { currentEpisode } = useAudio();
   const [mobileMediaOpen, setMobileMediaOpen] = useState(false);
+
+  const initials = getInitials(displayName);
+  const syncLabel = getSyncLabel(user, syncStatus);
+
+  const handleAccountAction = async () => {
+    if (user) {
+      await flushSync();
+      await signOut();
+    } else if (isGuest) {
+      exitGuestMode();
+    }
+  };
 
   const navItems = [
     { id: 'dashboard', label: 'Start & Lernplan', icon: LayoutDashboard, badge: null },
@@ -67,6 +101,27 @@ export default function AppShell({ activeView, navigateTo, dueCardCount, onOpenS
         </nav>
 
         <div className="sidebar-footer">
+          <div className="account-box">
+            <div className="account-avatar" aria-hidden="true">
+              {initials}
+            </div>
+            <div className="account-meta">
+              <div className="account-name" title={displayName}>
+                {displayName}
+              </div>
+              <div className={`account-status ${syncStatus === 'error' ? 'is-error' : ''}`}>{syncLabel}</div>
+            </div>
+            <button
+              id="sidebar-account-btn"
+              type="button"
+              className="btn btn-icon btn-sm"
+              onClick={handleAccountAction}
+              title={user ? 'Abmelden' : 'Anmelden'}
+              aria-label={user ? 'Abmelden' : 'Anmelden'}
+            >
+              {user ? <LogOut size={15} /> : <LogIn size={15} />}
+            </button>
+          </div>
           <div className="sidebar-meta-row">
             <span>Rechtsstand 2027</span>
             <span className="mono">AP1 25% · AP2 75%</span>
@@ -178,6 +233,27 @@ export default function AppShell({ activeView, navigateTo, dueCardCount, onOpenS
               <HardDriveDownload size={18} />
               <span>Lernstand Export / Import</span>
             </button>
+            <div className="account-box" style={{ marginTop: 4 }}>
+              <div className="account-avatar" aria-hidden="true">
+                {initials}
+              </div>
+              <div className="account-meta">
+                <div className="account-name">{displayName}</div>
+                <div className={`account-status ${syncStatus === 'error' ? 'is-error' : ''}`}>{syncLabel}</div>
+              </div>
+              <button
+                id="mobile-drawer-account-btn"
+                type="button"
+                className="btn btn-sm"
+                onClick={() => {
+                  setMobileMediaOpen(false);
+                  handleAccountAction();
+                }}
+              >
+                {user ? <LogOut size={15} /> : <LogIn size={15} />}
+                {user ? 'Abmelden' : 'Anmelden'}
+              </button>
+            </div>
           </div>
         </div>
       )}

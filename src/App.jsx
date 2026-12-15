@@ -1,7 +1,9 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { AuthProvider, useAuth } from './context/AuthContext';
 import { LearningProvider, useLearning } from './context/LearningContext';
 import { AudioProvider } from './context/AudioContext';
 import AppShell from './components/AppShell';
+import AuthScreen from './components/AuthScreen';
 import SearchModal from './components/SearchModal';
 import BackupModal from './components/BackupModal';
 import DashboardView from './views/DashboardView';
@@ -67,12 +69,34 @@ function AppRoot() {
   );
 }
 
+function AppGate() {
+  const { user, isGuest, loading } = useAuth();
+
+  if (loading) {
+    return (
+      <div className="auth-page">
+        <div className="auth-card" style={{ textAlign: 'center', padding: '32px 24px' }}>
+          <div style={{ color: 'var(--ink-secondary)', fontSize: '0.94rem' }}>Lade Lernplattform…</div>
+        </div>
+      </div>
+    );
+  }
+
+  if (!user && !isGuest) {
+    return <AuthScreen />;
+  }
+
+  return <AppRoot />;
+}
+
 export default function App() {
   return (
-    <LearningProvider>
-      <AudioProvider>
-        <AppRoot />
-      </AudioProvider>
-    </LearningProvider>
+    <AuthProvider>
+      <LearningProvider>
+        <AudioProvider>
+          <AppGate />
+        </AudioProvider>
+      </LearningProvider>
+    </AuthProvider>
   );
 }
