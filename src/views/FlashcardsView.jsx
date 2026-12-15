@@ -3,6 +3,7 @@ import { RotateCw, Download, CheckCircle2, Info, Keyboard, XCircle } from 'lucid
 import flashcardsData from '../data/flashcards.json';
 import { useLearning } from '../context/LearningContext';
 import { BOX_CONFIG, formatIntervalLabel, getCardBox, isDue } from '../utils/sm2';
+import LeitnerBoxVisual from '../components/LeitnerBoxVisual';
 
 const CATEGORY_LABELS = {
   all: 'Alle Kategorien',
@@ -24,6 +25,7 @@ export default function FlashcardsView({ initialPayload }) {
   const [cursorIdx, setCursorIdx] = useState(0);
   const [deferredIds, setDeferredIds] = useState([]);
   const [feedback, setFeedback] = useState(null);
+  const [lastMove, setLastMove] = useState(null);
 
   useEffect(() => {
     if (initialPayload?.category) {
@@ -128,6 +130,12 @@ export default function FlashcardsView({ initialPayload }) {
       const isWrong = outcome === 'wrong';
       reviewFlashcard(activeCard.id, outcome);
       setFlipped(false);
+      setLastMove({
+        from: currentBox,
+        to: isWrong ? 1 : nextBox,
+        type: isWrong ? 'wrong' : 'ok',
+        ts: Date.now(),
+      });
 
       if (isWrong) {
         setDeferredIds((prev) => [...prev.filter((id) => id !== activeCard.id), activeCard.id]);
@@ -270,38 +278,12 @@ export default function FlashcardsView({ initialPayload }) {
           </span>
         </div>
 
-        <div className="leitner-grid" role="tablist" aria-label="Fächer 1 bis 5">
-          {BOX_CONFIG.map((cfg) => {
-            const count = boxStats.counts[cfg.box];
-            const dueInBox = boxStats.dueByBox[cfg.box];
-            const pct = boxStats.total > 0 ? Math.round((count / boxStats.total) * 100) : 0;
-            const isSelected = activeBox === cfg.box;
-            return (
-              <button
-                key={cfg.box}
-                id={`flashcard-box-${cfg.box}`}
-                type="button"
-                role="tab"
-                aria-selected={isSelected}
-                className={`leitner-box ${isSelected ? 'active' : ''}`}
-                onClick={() => selectBoxMode(cfg.box)}
-              >
-                <div className="leitner-box-top">
-                  <span style={{ fontWeight: 600, fontSize: '0.86rem' }}>{cfg.label}</span>
-                  <span style={{ fontSize: '0.73rem', color: 'var(--ink-muted)' }}>{cfg.short}</span>
-                </div>
-                <div className="leitner-box-count mono">{count}</div>
-                <div className="progress-track">
-                  <div className="progress-fill" style={{ width: `${pct}%` }} />
-                </div>
-                <div className="leitner-box-sub">
-                  <span>{cfg.intervalLabel}</span>
-                  {dueInBox > 0 && <span className="mono">{dueInBox} fällig</span>}
-                </div>
-              </button>
-            );
-          })}
-        </div>
+        <LeitnerBoxVisual
+          boxStats={boxStats}
+          activeBox={activeBox}
+          onSelectBox={selectBoxMode}
+          lastMove={lastMove}
+        />
       </section>
 
       {feedback && (
