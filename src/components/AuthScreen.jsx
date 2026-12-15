@@ -61,12 +61,12 @@ export default function AuthScreen() {
       </button>
 
       <div className="auth-card">
-        <div className="auth-brand">
-          <div className="brand-mark">EC</div>
-          <div>
-            <div className="brand-title">EComPrep 2027</div>
-            <div className="brand-sub">IHK Abschlussprüfung E-Commerce 2027 · Persönlicher Lernstand auf Handy &amp; PC</div>
+        <div className="auth-brand" style={{ flexDirection: 'column', gap: 4 }}>
+          <div className="brand-wordmark">
+            <span className="brand-title" style={{ fontSize: '1.15rem' }}>EComPrep</span>
+            <span className="brand-year">2027</span>
           </div>
+          <div className="brand-sub">IHK Abschlussprüfung E-Commerce 2027 · Persönlicher Lernstand auf Handy &amp; PC</div>
         </div>
 
         <div className="tab-bar" role="tablist" aria-label="Anmeldung oder Registrierung">

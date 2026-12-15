@@ -13,10 +13,12 @@ import {
   Search,
   Play,
   RotateCcw,
+  ClipboardCheck,
 } from 'lucide-react';
 import examData from '../data/examArchive.json';
 import { useLearning } from '../context/LearningContext';
 import { pointsToGrade } from '../utils/ihkGrading';
+import ExamSimulator from '../components/ExamSimulator';
 
 function formatClock(sec) {
   const s = Math.max(0, Math.floor(sec || 0));
@@ -41,7 +43,7 @@ function isMcCorrect(q, ans) {
 
 export default function ExamTrainerView({ initialPayload }) {
   const { state, recordMcAnswer, addQuizSession, updateOpenCaseAnswer, toggleOpenCaseRubric } = useLearning();
-  const [subTab, setSubTab] = useState(initialPayload?.tab || 'mc');
+  const [subTab, setSubTab] = useState(initialPayload?.tab || 'simulations');
 
   // 1. Archive state
   const [archiveQuery, setArchiveQuery] = useState('');
@@ -245,17 +247,20 @@ export default function ExamTrainerView({ initialPayload }) {
     <div className="view-stack">
       <div className="view-header">
         <div>
-          <h1>Altklausuren-Trainer (2020–2026) &amp; Englisch</h1>
+          <h1>Prüfungen &amp; Klausur-Training</h1>
           <p className="view-subtitle">
-            Alle {examData.periods.length} Originalprüfungs-Jahrgänge von Sommer 2020 bis Sommer 2026: 78 MC- &amp; Rechenaufgaben,
-            26 offene Handlungssituationen mit Musterlösung und E-Commerce-Englisch.
+            10 komplette IHK-Abschlussprüfungen mit Zeitlimit, 78 Einzelaufgaben (2020–2026), 26 offene Fälle mit Musterlösung und E-Commerce-Englisch.
           </p>
         </div>
 
         <div className="tab-bar" role="tablist">
+          <button id="exam-tab-simulations" type="button" role="tab" aria-selected={subTab === 'simulations'} className={`tab-btn ${subTab === 'simulations' ? 'active' : ''}`} onClick={() => setSubTab('simulations')}>
+            <ClipboardCheck size={15} />
+            10 Prüfungen
+          </button>
           <button id="exam-tab-mc" type="button" role="tab" aria-selected={subTab === 'mc'} className={`tab-btn ${subTab === 'mc' ? 'active' : ''}`} onClick={() => setSubTab('mc')}>
             <Play size={15} />
-            MC- &amp; Rechen-Simulator ({examData.mcQuestions.length})
+            MC-Training ({examData.mcQuestions.length})
           </button>
           <button id="exam-tab-open" type="button" role="tab" aria-selected={subTab === 'open'} className={`tab-btn ${subTab === 'open' ? 'active' : ''}`} onClick={() => setSubTab('open')}>
             <FileText size={15} />
@@ -267,10 +272,13 @@ export default function ExamTrainerView({ initialPayload }) {
           </button>
           <button id="exam-tab-english" type="button" role="tab" aria-selected={subTab === 'english'} className={`tab-btn ${subTab === 'english' ? 'active' : ''}`} onClick={() => setSubTab('english')}>
             <Globe size={15} />
-            Englisch-Trainer
+            Englisch
           </button>
         </div>
       </div>
+
+      {/* 0. 10 TIMED EXAM SIMULATIONS */}
+      {subTab === 'simulations' && <ExamSimulator />}
 
       {/* 1. MC & NUMERIC SIMULATOR */}
       {subTab === 'mc' && (

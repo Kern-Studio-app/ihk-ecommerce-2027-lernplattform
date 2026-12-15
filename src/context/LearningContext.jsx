@@ -17,6 +17,7 @@ const DEFAULT_STATE = {
   openCaseProgress: {},
   podcastProgress: {},
   videoProgress: {},
+  mockExamResults: {},
   gradeInputs: { ap1: 78, gp: 76, kuko: 80, wiso: 82, fg: 84 },
 };
 
@@ -25,6 +26,7 @@ function mergeWithDefaults(parsed) {
   return {
     ...DEFAULT_STATE,
     ...parsed,
+    mockExamResults: { ...(parsed.mockExamResults || {}) },
     gradeInputs: { ...DEFAULT_STATE.gradeInputs, ...(parsed.gradeInputs || {}) },
   };
 }
@@ -228,6 +230,44 @@ export function LearningProvider({ children }) {
     }));
   }, []);
 
+  const recordMockExamResult = useCallback((examId, result) => {
+    setState((prev) => {
+      const prevMap = prev.mockExamResults || {};
+      const cur = prevMap[examId];
+      const historyEntry = {
+        percent: result.percent,
+        grade: result.grade,
+        passed: result.passed,
+        mcEarned: result.mcEarned,
+        mcMax: result.mcMax,
+        openEarned: result.openEarned,
+        openMax: result.openMax,
+        durationUsedSec: result.durationUsedSec,
+        date: result.date,
+      };
+      const bestPercent = cur ? Math.max(cur.bestPercent ?? 0, result.percent) : result.percent;
+      const bestGrade = cur ? Math.min(cur.bestGrade ?? 6, result.grade) : result.grade;
+      const passed = Boolean(cur?.passed || result.passed);
+      return {
+        ...prev,
+        mockExamResults: {
+          ...prevMap,
+          [examId]: {
+            bestPercent,
+            bestGrade,
+            passed,
+            attempts: (cur?.attempts || 0) + 1,
+            lastPercent: result.percent,
+            lastGrade: result.grade,
+            lastDate: result.date,
+            lastDurationUsedSec: result.durationUsedSec,
+            history: [historyEntry, ...(cur?.history || [])].slice(0, 10),
+          },
+        },
+      };
+    });
+  }, []);
+
   const updateOpenCaseAnswer = useCallback((caseId, subCode, text) => {
     setState((prev) => {
       const cur = prev.openCaseProgress[caseId] || { answers: {}, rubrics: {} };
@@ -341,6 +381,7 @@ export function LearningProvider({ children }) {
         reviewFlashcard,
         recordMcAnswer,
         addQuizSession,
+        recordMockExamResult,
         updateOpenCaseAnswer,
         toggleOpenCaseRubric,
         updatePodcastProgress,

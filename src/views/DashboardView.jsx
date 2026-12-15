@@ -17,6 +17,7 @@ import akaData from '../data/akaKatalog.json';
 import flashcardsData from '../data/flashcards.json';
 import podcastsData from '../data/podcasts.json';
 import videosData from '../data/videos.json';
+import mockExamsData from '../data/mockExams.json';
 import { useLearning } from '../context/LearningContext';
 import { evaluateExam, pointsToGrade } from '../utils/ihkGrading';
 import { isDue, isMastered } from '../utils/sm2';
@@ -66,6 +67,8 @@ export default function DashboardView({ navigateTo, initialTab }) {
 
     const podsDone = podcastsData.filter((p) => state.podcastProgress?.[p.id]?.completed).length;
     const vidsDone = videosData.filter((v) => state.videoProgress?.[v.id]?.watched).length;
+    const totalMocks = (mockExamsData.exams || []).length;
+    const passedMocks = (mockExamsData.exams || []).filter((e) => state.mockExamResults?.[e.id]?.passed).length;
 
     return {
       totalGebiete: allGebiete.length,
@@ -79,6 +82,8 @@ export default function DashboardView({ navigateTo, initialTab }) {
       doneTasks,
       podsDone,
       vidsDone,
+      totalMocks,
+      passedMocks,
     };
   }, [state]);
 
@@ -109,71 +114,75 @@ export default function DashboardView({ navigateTo, initialTab }) {
         <div>
           <h1>IHK Abschlussprüfung E-Commerce 2027</h1>
           <p className="view-subtitle">
-            Dein zentrales Cockpit für die Prüfung am <strong>{studyPlan.meta.examDateLabel}</strong> — alle Themen nach AKA-Katalog,
+            Prüfungstermin am <strong>{studyPlan.meta.examDateLabel}</strong> — alle Themen nach AKA-Katalog,
             13 Originalprüfungen (2020–2026) mit {studyPlan.meta.modelCompany} &amp; Rechtsstand April 2027.
           </p>
         </div>
       </div>
 
-      {/* Countdown & Quick Actions Hero */}
-      <section className="countdown-banner" aria-label="Prüfungscountdown und Schnellstart">
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-          <div style={{ fontSize: '0.82rem', fontWeight: 500, color: 'var(--ink-muted)' }}>
-            Prüfungstermin Teil 2 · 28.04.2027, 08:00 Uhr
+      {/* Calm Overview & Countdown Strip */}
+      <section className="overview-strip" aria-label="Prüfungscountdown und Schnellstart">
+        <div className="overview-strip-main">
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', gap: '8px 16px' }}>
+            <span className="overview-countdown mono">
+              Noch {countdown.days} Tage · {String(countdown.hours).padStart(2, '0')} Std. · {String(countdown.mins).padStart(2, '0')} Min.
+            </span>
+            <span style={{ fontSize: '0.82rem', color: 'var(--ink-muted)' }}>
+              bis 28.04.2027, 08:00 Uhr
+            </span>
           </div>
-          <p style={{ fontSize: '0.94rem', color: 'var(--ink-secondary)' }}>
-            Denk an deinen gesetzlich bezahlten freien Lerntag am Vortag (<strong>27.04.2027</strong> nach § 15 BBiG).
+          <p style={{ fontSize: '0.88rem', color: 'var(--ink-secondary)', marginTop: 4 }}>
+            Gesetzlich bezahlter freier Lerntag am Vortag (<strong>27.04.2027</strong> nach § 15 BBiG).
           </p>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 2 }}>
-            <button
-              id="dash-quick-flashcards"
-              type="button"
-              className="btn btn-primary btn-sm"
-              onClick={() => navigateTo('flashcards')}
-            >
-              <Layers size={15} />
-              Fällige Karten ({stats.dueCount})
-            </button>
-            <button
-              id="dash-quick-podcast"
-              type="button"
-              className="btn btn-sm"
-              onClick={() => navigateTo('podcasts', { podcastId: 'ep01', autoplay: false })}
-            >
-              <Headphones size={15} />
-              Podcasts (72 Min.)
-            </button>
-            <button
-              id="dash-quick-quiz"
-              type="button"
-              className="btn btn-sm"
-              onClick={() => navigateTo('exams', { tab: 'mc' })}
-            >
-              <FileCheck size={15} />
-              78 Prüfungsfragen
-            </button>
-          </div>
         </div>
 
-        <div className="countdown-clock" aria-label="Restzeit bis zur Prüfung">
-          <div className="clock-unit">
-            <div className="clock-val">{countdown.days}</div>
-            <div className="clock-lbl">Tage</div>
-          </div>
-          <div className="clock-unit">
-            <div className="clock-val">{String(countdown.hours).padStart(2, '0')}</div>
-            <div className="clock-lbl">Stunden</div>
-          </div>
-          <div className="clock-unit">
-            <div className="clock-val">{String(countdown.mins).padStart(2, '0')}</div>
-            <div className="clock-lbl">Minuten</div>
-          </div>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+          <button
+            id="dash-quick-exams"
+            type="button"
+            className="btn btn-primary btn-sm"
+            onClick={() => navigateTo('exams', { tab: 'simulations' })}
+          >
+            <FileCheck size={15} />
+            10 Prüfungssimulationen
+          </button>
+          <button
+            id="dash-quick-flashcards"
+            type="button"
+            className="btn btn-sm"
+            onClick={() => navigateTo('flashcards')}
+          >
+            <Layers size={15} />
+            Fällige Karten ({stats.dueCount})
+          </button>
+          <button
+            id="dash-quick-podcast"
+            type="button"
+            className="btn btn-sm"
+            onClick={() => navigateTo('podcasts', { podcastId: 'ep01', autoplay: false })}
+          >
+            <Headphones size={15} />
+            Podcasts (72 Min.)
+          </button>
         </div>
       </section>
 
-      {/* Progress KPI Tiles */}
-      <section className="grid-4" aria-label="Lernfortschritt">
-        <div className="stat-tile">
+      {/* Unified Flat Metric Strip */}
+      <section className="metric-strip" aria-label="Lernfortschritt">
+        <div className="metric-cell">
+          <span className="stat-label">Prüfungen bestanden</span>
+          <span className="stat-value">
+            {stats.passedMocks} / {stats.totalMocks}
+          </span>
+          <div className="progress-track">
+            <div
+              className="progress-fill"
+              style={{ width: `${Math.round((stats.passedMocks / Math.max(1, stats.totalMocks)) * 100)}%` }}
+            />
+          </div>
+        </div>
+
+        <div className="metric-cell">
           <span className="stat-label">AKA-Gebiete sicher</span>
           <span className="stat-value">
             {stats.masteredGebiete} / {stats.totalGebiete}
@@ -186,7 +195,7 @@ export default function DashboardView({ navigateTo, initialTab }) {
           </div>
         </div>
 
-        <div className="stat-tile">
+        <div className="metric-cell">
           <span className="stat-label">Karteikarten gemeistert</span>
           <span className="stat-value">
             {stats.masteredCards} / {stats.totalCards}
@@ -199,26 +208,14 @@ export default function DashboardView({ navigateTo, initialTab }) {
           </div>
         </div>
 
-        <div className="stat-tile">
-          <span className="stat-label">Wochenplan-Aufgaben</span>
+        <div className="metric-cell">
+          <span className="stat-label">Wochenplan &amp; Medien</span>
           <span className="stat-value">
             {stats.doneTasks} / {stats.totalTasks}
           </span>
-          <div className="progress-track">
-            <div
-              className="progress-fill"
-              style={{ width: `${Math.round((stats.doneTasks / Math.max(1, stats.totalTasks)) * 100)}%` }}
-            />
-          </div>
-        </div>
-
-        <div className="stat-tile">
-          <span className="stat-label">Medien &amp; Quiz</span>
-          <span className="stat-value">
-            {stats.podsDone}/12 · {stats.vidsDone}/8
-          </span>
           <span style={{ fontSize: '0.78rem', color: 'var(--ink-muted)' }}>
-            {stats.mcAccuracy !== null ? `MC-Quote: ${stats.mcAccuracy} % (${stats.mcAnswered} Fr.)` : 'Noch kein Quiz gestartet'}
+            Audio {stats.podsDone}/12 · Video {stats.vidsDone}/8
+            {stats.mcAccuracy !== null ? ` · MC ${stats.mcAccuracy}%` : ''}
           </span>
         </div>
       </section>
@@ -253,14 +250,14 @@ export default function DashboardView({ navigateTo, initialTab }) {
         </div>
 
         <div className="grid-2" style={{ alignItems: 'start' }}>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+          <div className="grade-rows">
             {gradeFields.map((gf) => {
               const val = state.gradeInputs[gf.key];
               const info = pointsToGrade(val);
               return (
-                <div key={gf.key} className="card-subtle" style={{ padding: '10px 14px' }}>
+                <div key={gf.key} className="grade-row">
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 6 }}>
-                    <label htmlFor={`grade-input-${gf.key}`} style={{ fontWeight: 600, fontSize: '0.88rem' }}>
+                    <label htmlFor={`grade-input-${gf.key}`} style={{ fontWeight: 500, fontSize: '0.88rem' }}>
                       {gf.label}{' '}
                       <span style={{ color: 'var(--ink-muted)', fontWeight: 400, fontSize: '0.78rem' }}>({gf.weight})</span>
                     </label>
@@ -274,7 +271,7 @@ export default function DashboardView({ navigateTo, initialTab }) {
                         min={0}
                         max={100}
                         className="input mono"
-                        style={{ width: 72, minHeight: 34, padding: '4px 8px', textAlign: 'right' }}
+                        style={{ width: 68, minHeight: 32, padding: '3px 8px', textAlign: 'right' }}
                         value={val}
                         onChange={(e) => updateGradeInput(gf.key, e.target.value)}
                       />

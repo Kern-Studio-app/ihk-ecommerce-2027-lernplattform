@@ -1,45 +1,48 @@
-/* Design tokens for EComPrep 2027 — Clean Modern Minimal UI */
+/* Design tokens for EComPrep 2027 — Calm Editorial Learning Interface */
 
 :root {
   /* Surfaces */
-  --bg-canvas: #fafafa;
+  --bg-canvas: #ffffff;
+  --bg-sidebar: #f6f6f4;
   --bg-surface: #ffffff;
-  --bg-subtle: #f3f4f6;
-  --bg-elevated: #f9fafb;
-  --bg-overlay: rgba(17, 24, 39, 0.45);
+  --bg-subtle: #f4f4f2;
+  --bg-elevated: #fafaf9;
+  --bg-overlay: rgba(24, 24, 27, 0.42);
 
   /* Ink */
-  --ink: #111827;
-  --ink-secondary: #4b5563;
-  --ink-muted: #6b7280;
+  --ink: #18181b;
+  --ink-secondary: #52525b;
+  --ink-muted: #71717a;
   --ink-inverse: #ffffff;
 
   /* Hairline borders */
-  --border: #e5e7eb;
-  --border-strong: #d1d5db;
+  --border: #e8e6e1;
+  --border-strong: #d4d1ca;
 
-  /* Semantic accents */
-  --accent-primary: #2563eb;
-  --accent-primary-hover: #1d4ed8;
-  --accent-primary-soft: #eff6ff;
-  --accent-primary-ink: #1d4ed8;
+  /* Primary Charcoal Accent + Muted Status Tokens */
+  --accent-primary: #18181b;
+  --accent-primary-hover: #27272a;
+  --accent-primary-fg: #ffffff;
+  --accent-primary-soft: rgba(24, 24, 27, 0.06);
+  --accent-primary-ink: #18181b;
+  --accent-link: #1d4ed8;
 
-  --accent-teal: #059669;
-  --accent-teal-hover: #047857;
-  --accent-teal-soft: #ecfdf5;
-  --accent-teal-ink: #047857;
+  --accent-teal: #15803d;
+  --accent-teal-hover: #166534;
+  --accent-teal-soft: #f0fdf4;
+  --accent-teal-ink: #166534;
 
-  --accent-amber: #d97706;
-  --accent-amber-hover: #b45309;
-  --accent-amber-soft: #fffbeb;
-  --accent-amber-ink: #b45309;
+  --accent-amber: #b45309;
+  --accent-amber-hover: #92400e;
+  --accent-amber-soft: #fefce8;
+  --accent-amber-ink: #92400e;
 
-  --accent-danger: #dc2626;
+  --accent-danger: #b91c1c;
   --accent-danger-soft: #fef2f2;
-  --accent-danger-ink: #b91c1c;
+  --accent-danger-ink: #991b1b;
 
-  --accent-slate: #4b5563;
-  --accent-slate-soft: #f3f4f6;
+  --accent-slate: #52525b;
+  --accent-slate-soft: #f4f4f2;
 
   /* Typography */
   --font-display: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
@@ -49,19 +52,19 @@
   /* Spacing & Radii */
   --radius-xs: 6px;
   --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 14px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
   --radius-pill: 999px;
 
-  /* Subtle shadows */
-  --shadow-xs: 0 1px 2px rgba(17, 24, 39, 0.03);
-  --shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.04);
-  --shadow-md: 0 4px 16px rgba(17, 24, 39, 0.06);
-  --shadow-lg: 0 16px 40px rgba(17, 24, 39, 0.14);
+  /* Minimal Shadows */
+  --shadow-xs: 0 1px 2px rgba(24, 24, 27, 0.03);
+  --shadow-sm: 0 1px 3px rgba(24, 24, 27, 0.04);
+  --shadow-md: 0 4px 14px rgba(24, 24, 27, 0.06);
+  --shadow-lg: 0 14px 36px rgba(24, 24, 27, 0.12);
 
   /* Layout metrics */
-  --sidebar-w: 248px;
-  --topbar-h: 60px;
+  --sidebar-w: 244px;
+  --topbar-h: 56px;
   --bottom-nav-h: 66px;
   --audio-bar-h: 72px;
 
@@ -71,29 +74,32 @@
 }
 
 [data-theme='dark'] {
-  --bg-canvas: #09090b;
-  --bg-surface: #111113;
-  --bg-subtle: #18181b;
-  --bg-elevated: #141417;
-  --bg-overlay: rgba(0, 0, 0, 0.7);
+  --bg-canvas: #111111;
+  --bg-sidebar: #161616;
+  --bg-surface: #171717;
+  --bg-subtle: #202020;
+  --bg-elevated: #1c1c1c;
+  --bg-overlay: rgba(0, 0, 0, 0.72);
 
-  --ink: #f4f4f5;
-  --ink-secondary: #a1a1aa;
-  --ink-muted: #71717a;
-  --ink-inverse: #09090b;
+  --ink: #f2f2f2;
+  --ink-secondary: #a3a3a3;
+  --ink-muted: #737373;
+  --ink-inverse: #111111;
 
-  --border: #27272a;
-  --border-strong: #3f3f46;
+  --border: #2a2a2a;
+  --border-strong: #3a3a3a;
 
-  --accent-primary: #3b82f6;
-  --accent-primary-hover: #60a5fa;
-  --accent-primary-soft: rgba(59, 130, 246, 0.14);
-  --accent-primary-ink: #93c5fd;
+  --accent-primary: #f2f2f2;
+  --accent-primary-hover: #e5e5e5;
+  --accent-primary-fg: #111111;
+  --accent-primary-soft: rgba(255, 255, 255, 0.08);
+  --accent-primary-ink: #f2f2f2;
+  --accent-link: #93c5fd;
 
-  --accent-teal: #10b981;
-  --accent-teal-hover: #34d399;
-  --accent-teal-soft: rgba(16, 185, 129, 0.14);
-  --accent-teal-ink: #6ee7b7;
+  --accent-teal: #22c55e;
+  --accent-teal-hover: #4ade80;
+  --accent-teal-soft: rgba(34, 197, 94, 0.14);
+  --accent-teal-ink: #86efac;
 
   --accent-amber: #f59e0b;
   --accent-amber-hover: #fbbf24;
@@ -104,8 +110,8 @@
   --accent-danger-soft: rgba(239, 68, 68, 0.14);
   --accent-danger-ink: #fca5a5;
 
-  --accent-slate: #a1a1aa;
-  --accent-slate-soft: rgba(161, 161, 170, 0.14);
+  --accent-slate: #a3a3a3;
+  --accent-slate-soft: rgba(163, 163, 163, 0.14);
 
   --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
   --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.32);
@@ -128,7 +134,7 @@ body {
   margin: 0;
   font-family: var(--font-sans);
   font-size: 15px;
-  line-height: 1.6;
+  line-height: 1.62;
   color: var(--ink);
   background-color: var(--bg-canvas);
   -webkit-font-smoothing: antialiased;
@@ -146,7 +152,7 @@ h4 {
 
 h1 {
   font-family: var(--font-display);
-  font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+  font-size: clamp(1.42rem, 2.2vw, 1.8rem);
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: -0.025em;
@@ -154,7 +160,7 @@ h1 {
 
 h2 {
   font-family: var(--font-display);
-  font-size: clamp(1.1rem, 1.5vw, 1.25rem);
+  font-size: clamp(1.08rem, 1.5vw, 1.24rem);
   font-weight: 600;
   line-height: 1.28;
   letter-spacing: -0.018em;
@@ -172,7 +178,7 @@ p {
 }
 
 a {
-  color: var(--accent-primary);
+  color: var(--accent-link);
   text-decoration: none;
 }
 

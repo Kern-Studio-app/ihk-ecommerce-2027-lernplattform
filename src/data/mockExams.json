@@ -1,0 +1,975 @@
+{
+  "extraQuestions": [
+    {
+      "id": "mx-01",
+      "area": "gp",
+      "akaCode": "GP 01 / Recht",
+      "examRef": "Recht 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Was schreibt der neue § 356a BGB ab dem 19.06.2026 für deutsche Online-Shops verpflichtend vor?",
+      "options": [
+        "Eine freiwillige Telefon-Hotline für alle Retouren",
+        "Eine klar beschriftete, leicht auffindbare elektronische Widerrufsfunktion (Widerrufsbutton) für Verbraucherverträge im Fernabsatz",
+        "Die Abschaffung des 14-tägigen Widerrufsrechts bei Bekleidung",
+        "Eine verpflichtende Papier-Rechnung in jedem Versandpaket"
+      ],
+      "correctIndices": [1],
+      "explanation": "Ab dem 19.06.2026 gilt § 356a BGB: Verbraucher müssen Fernabsatzverträge über eine gut sichtbare, eindeutig beschriftete Online-Widerrufsfunktion genauso leicht widerrufen können, wie sie sie abgeschlossen haben (inkl. Eingangsbestätigung auf dauerhaftem Datenträger)."
+    },
+    {
+      "id": "mx-02",
+      "area": "gp",
+      "akaCode": "GP 01 / Recht",
+      "examRef": "Recht 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Welche zentrale Anforderung ergibt sich aus der seit Januar 2025 geltenden B2B-E-Rechnungspflicht für inländische Unternehmen?",
+      "options": [
+        "Jede Rechnung muss zwingend per Post verschickt werden",
+        "Eine schlichte PDF-Datei per E-Mail genügt dauerhaft ohne Übergangsregelung",
+        "Unternehmen müssen strukturierte elektronische Rechnungen nach EN 16931 (z. B. XRechnung oder ZUGFeRD) empfangen können",
+        "Nur ausländische Lieferanten sind zur Ausstellung verpflichtet"
+      ],
+      "correctIndices": [2],
+      "explanation": "Seit 01.01.2025 müssen inländische Unternehmen strukturierte E-Rechnungen (EN 16931, z. B. XRechnung oder ZUGFeRD ab 2.0.1) im B2B-Geschäft empfangen können; für den Versand gelten gestaffelte Übergangsfristen bis Ende 2027."
+    },
+    {
+      "id": "mx-03",
+      "area": "gp",
+      "akaCode": "GP 03",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Ein Online-Shop schaltet Suchmaschinenwerbung (SEA) mit einem Budget von 2.400,00 € und erzielt damit 9.600,00 € Netto-Umsatz. Welcher ROAS (Return on Ad Spend) wurde erreicht?",
+      "options": [
+        "250 % (Faktor 2,5)",
+        "400 % (Faktor 4,0)",
+        "40 % (Faktor 0,4)",
+        "25 % (Faktor 0,25)"
+      ],
+      "correctIndices": [1],
+      "explanation": "ROAS = Werbeumsatz / Werbekosten = 9.600 € / 2.400 € = 4,0 (bzw. 400 %). Die umgekehrte Kennzahl wäre die KUR = 2.400 / 9.600 = 25 %."
+    },
+    {
+      "id": "mx-04",
+      "area": "gp",
+      "akaCode": "GP 02",
+      "examRef": "Simulation 2027",
+      "type": "numeric",
+      "points": 3,
+      "question": "Vorwärtskalkulation: Bezugspreis = 50,00 €, Handlungskostenzuschlag = 20 %, Gewinnzuschlag = 10 %. Wie hoch ist der Netto-Barverkaufspreis in Euro?",
+      "correctNumber": 66,
+      "tolerance": 0.05,
+      "unit": "€",
+      "explanation": "Selbstkostenpreis = 50,00 € × 1,20 = 60,00 €. Barverkaufspreis = 60,00 € × 1,10 = 66,00 €."
+    },
+    {
+      "id": "mx-05",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "examRef": "Simulation 2027",
+      "type": "numeric",
+      "points": 3,
+      "question": "Break-Even-Point: Fixkosten Kf = 24.000,00 €, Netto-Verkaufspreis = 79,00 €, variable Stückkosten kv = 39,00 €. Ab wie vielen verkauften Stück erreicht die Globetrader GmbH die Gewinnschwelle?",
+      "correctNumber": 600,
+      "tolerance": 0.5,
+      "unit": "Stück",
+      "explanation": "Stückdeckungsbeitrag db = 79,00 € − 39,00 € = 40,00 €. BEP = Kf / db = 24.000 € / 40 € = 600 Stück."
+    },
+    {
+      "id": "mx-06",
+      "area": "gp",
+      "akaCode": "GP 03",
+      "examRef": "Simulation 2027",
+      "type": "numeric",
+      "points": 3,
+      "question": "Performance-Marketing: Durchschnittlicher Netto-Bestellwert (AOV) = 80,00 €, Conversion Rate (CR) = 2,5 %, maximale Kosten-Umsatz-Relation (KUR) = 15 %. Wie hoch darf der maximale CPC in Euro höchstens sein?",
+      "correctNumber": 0.3,
+      "tolerance": 0.01,
+      "unit": "€",
+      "explanation": "Max. CPC = KUR × AOV × CR = 0,15 × 80,00 € × 0,025 = 0,30 €."
+    },
+    {
+      "id": "mx-07",
+      "area": "gp",
+      "akaCode": "GP 02",
+      "examRef": "Simulation 2027",
+      "type": "numeric",
+      "points": 3,
+      "question": "Differenzkalkulation: Bezugspreis = 40,00 €, Handlungskosten = 25 % auf den Bezugspreis. Der am Markt erzielbare Netto-Barverkaufspreis liegt bei 60,00 €. Wie hoch ist der Gewinnzuschlag in Prozent (bezogen auf den Selbstkostenpreis)?",
+      "correctNumber": 20,
+      "tolerance": 0.1,
+      "unit": "%",
+      "explanation": "Selbstkostenpreis = 40,00 € × 1,25 = 50,00 €. Gewinn = 60,00 € − 50,00 € = 10,00 €. Gewinnzuschlag % = (10,00 € / 50,00 €) × 100 = 20 %."
+    },
+    {
+      "id": "mx-08",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Welche Aussage zur kurzfristigen und langfristigen Preisuntergrenze (PUG) in der Teilkostenrechnung ist korrekt?",
+      "options": [
+        "Die kurzfristige PUG deckt nur die Fixkosten, die langfristige nur die variablen Kosten",
+        "Die kurzfristige PUG entspricht den variablen Stückkosten (kv), die langfristige PUG den gesamten Stückkosten (Selbstkosten)",
+        "Kurzfristige und langfristige PUG sind bei hoher Auslastung identisch",
+        "Die langfristige PUG liegt stets unterhalb der variablen Stückkosten"
+      ],
+      "correctIndices": [1],
+      "explanation": "Kurzfristig muss mindestens kv gedeckt sein (db ≥ 0). Langfristig müssen alle variablen und anteiligen fixen Kosten (Vollkosten/Selbstkosten) erwirtschaftet werden."
+    },
+    {
+      "id": "mx-09",
+      "area": "gp",
+      "akaCode": "GP 02",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Im Sortimentsportfolio werden Artikel nach Marktattraktivität/Umsatz und Deckungsbeitrag eingeteilt. Welche Maßnahme passt zu einem sogenannten 'Schläfer' (hoher Deckungsbeitrag, geringer Umsatz)?",
+      "options": [
+        "Sofort aus dem Sortiment streichen",
+        "Sichtbarkeit gezielt erhöhen (z. B. Cross-Selling, bessere Platzierung im Shop, gezielte Kampagnen)",
+        "Preis radikal unter Einstandspreis senken",
+        "Als Hauptartikel für teure Neukunden-Displaywerbung ohne Zielgruppenfilter einsetzen"
+      ],
+      "correctIndices": [1],
+      "explanation": "Schläfer bringen pro Verkauf guten Deckungsbeitrag, werden aber zu selten gekauft. Cross-Selling, bessere Auffindbarkeit und gezielte Vermarktung wecken die Nachfrage."
+    },
+    {
+      "id": "mx-10",
+      "area": "gp",
+      "akaCode": "GP 01",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Welcher Vorteil entsteht beim Dropshipping (Streckengeschäft) gegenüber der eigenen Lagerhaltung?",
+      "options": [
+        "Höhere Kapitalbindung durch eigenen Sicherheitsbestand",
+        "Geringere Kapitalbindung und kein eigenes Lagerrisiko, da der Hersteller/Großhändler direkt an den Endkunden versendet",
+        "Vollständige Kontrolle über Lieferzeiten und Verpackungsqualität ohne Absprache",
+        "Entfall der gesetzlichen Gewährleistungspflicht des Online-Händlers"
+      ],
+      "correctIndices": [1],
+      "explanation": "Beim Dropshipping entfällt das eigene Warenlager (niedrige Kapitalbindung). Die Gewährleistung gegenüber dem Endkunden bleibt jedoch beim Händler, und Lieferzeiten/Qualität sind schwerer direkt steuerbar."
+    },
+    {
+      "id": "mx-11",
+      "area": "gp",
+      "akaCode": "GP 02",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Wozu dient eine Nutzwertanalyse bei der Auswahl eines neuen Payment- oder Marktplatz-Partners?",
+      "options": [
+        "Zur ausschließlichen Berechnung der Umsatzsteuerzahllast",
+        "Zur strukturierten Bewertung quantitativer und qualitativer Kriterien anhand vorab gewichteter Punktwerte",
+        "Zur automatischen Erstellung von SQL-Tabellen im ERP",
+        "Zur rechtssicheren Kündigung bestehender Lieferantenverträge"
+      ],
+      "correctIndices": [1],
+      "explanation": "Die Nutzwertanalyse macht weiche (z. B. Support, Usability) und harte Kriterien (z. B. Gebühren) durch Gewichte (%) × Punkte (z. B. 1–10) objektiv vergleichbar."
+    },
+    {
+      "id": "mx-12",
+      "area": "gp",
+      "akaCode": "GP 03",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Was unterscheidet OnPage-SEO von OffPage-SEO im E-Commerce?",
+      "options": [
+        "OnPage umfasst Maßnahmen direkt auf der eigenen Website (Ladezeit, Title-Tags, Struktur, Content); OffPage umfasst externe Signale wie Backlinks",
+        "OnPage ist bezahlte Google-Ads-Werbung, OffPage ist E-Mail-Marketing",
+        "OnPage betrifft nur Social Media, OffPage nur den Checkout",
+        "Beide Begriffe beschreiben ausschließlich Server-Hardware"
+      ],
+      "correctIndices": [0],
+      "explanation": "OnPage-SEO optimiert Technik, Struktur und Inhalte der eigenen Domain; OffPage-SEO stärkt Reputation und Backlinks von externen Domains."
+    },
+    {
+      "id": "mx-13",
+      "area": "gp",
+      "akaCode": "GP 01",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Warum führt der Einsatz von 'Buy Now, Pay Later' (z. B. Rechnungskauf über PSP) im Checkout oft zu einer höheren Conversion Rate, birgt aber auch ein Risiko?",
+      "options": [
+        "Kunden brechen häufiger ab, weil keine Zahlungsdaten eingegeben werden müssen",
+        "Niedrigere Hemmschwelle beim Bestellen steigert die CR, kann jedoch Retourenquoten und Zahlungsausfall-/Gebührenkosten erhöhen",
+        "Rechnungskauf verlängert die gesetzliche Widerrufsfrist automatisch auf 90 Tage",
+        "Es fallen keinerlei Transaktionsgebühren bei Payment-Service-Providern an"
+      ],
+      "correctIndices": [1],
+      "explanation": "Rechnungskauf/BNPL senkt Kaufhürden (höhere CR), führt aber häufiger zu Mehrfachbestellungen (Auswahlretouren) und verursacht PSP-Gebühren (inkl. Factoring-/Ausfallschutz)."
+    },
+    {
+      "id": "mx-14",
+      "area": "gp",
+      "akaCode": "GP 04",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Was drückt ein hoher Customer Lifetime Value (CLV) im Verhältnis zu den Customer Acquisition Costs (CAC) aus?",
+      "options": [
+        "Dass Neukunden viel zu teuer eingekauft werden und nur einmal bestellen",
+        "Dass ein Kunde über seine gesamte Geschäftsbeziehung deutlich mehr Deckungsbeitrag erwirtschaftet, als seine Gewinnung gekostet hat",
+        "Dass die Retourenquote über 80 % liegt",
+        "Dass alle Bestandskunden abgewandert sind"
+      ],
+      "correctIndices": [1],
+      "explanation": "Ist CLV deutlich größer als CAC (typischer Richtwert mindestens 3 : 1), lohnt sich das Neukundenmarketing nachhaltig über Wiederholungskäufe."
+    },
+    {
+      "id": "mx-15",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Die Globetrader GmbH bietet neben dem Verkauf auch Outdoor-Equipment zur Vermietung gegen Entgelt sowie kostenlose Test-Rucksäcke zum unentgeltlichen Ausprobieren an. Welche BGB-Paragrafen treffen jeweils zu?",
+      "options": [
+        "Kauf § 433, Miete § 535, Leihe § 598 BGB",
+        "Kauf § 535, Miete § 598, Leihe § 433 BGB",
+        "Kauf § 611, Miete § 631, Leihe § 488 BGB",
+        "Alle drei Verträge fallen ausschließlich unter § 433 BGB"
+      ],
+      "correctIndices": [0],
+      "explanation": "§ 433 BGB = Kaufvertrag (Eigentumsübertragung gegen Geld), § 535 BGB = Mietvertrag (Gebrauchsüberlassung gegen Entgelt), § 598 BGB = Leihvertrag (unentgeltliche Gebrauchsüberlassung)."
+    },
+    {
+      "id": "mx-16",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Welche Rechte hat ein Online-Käufer im ersten Schritt, wenn eine gelieferte Ware einen Sachmangel aufweist?",
+      "options": [
+        "Sofortiger Schadensersatz ohne vorherige Kontaktaufnahme",
+        "Vorrang der Nacherfüllung (§ 439 BGB): Wahlweise Nachbesserung (Reparatur) oder Nachlieferung einer mangelfreien Sache",
+        "Sofortige Kaufpreisminderung um pauschal 50 %",
+        "Automatische Verdoppelung der Liefermenge"
+      ],
+      "correctIndices": [1],
+      "explanation": "Im deutschen Kaufrecht hat der Verkäufer grundsätzlich das Recht zur zweiten Andienung: Erst wenn Nacherfüllung innerhalb angemessener Frist scheitert, verweigert wird oder unzumutbar ist, greifen Rücktritt/Minderung/Schadensersatz."
+    },
+    {
+      "id": "mx-17",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Welche zusätzliche pauschale Entschädigung darf ein Händler bei Zahlungsverzug eines B2B-Geschäftskunden gemäß § 288 Abs. 5 BGB verlangen?",
+      "options": [
+        "5,00 € Mahngebühr pauschal",
+        "40,00 € Verzugspauschale zusätzlich zu den Verzugszinsen",
+        "100,00 € Vertragsstrafe ohne Rechtsgrundlage",
+        "Gar keine Pauschale, da Pauschalen im B2B verboten sind"
+      ],
+      "correctIndices": [1],
+      "explanation": "Bei Entgeltforderungen gegen Nicht-Verbraucher (B2B) hat der Gläubiger bei Verzug Anspruch auf eine Pauschale von 40,00 € (§ 288 Abs. 5 BGB) – gegen Verbraucher (B2C) gilt diese Pauschale nicht."
+    },
+    {
+      "id": "mx-18",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "examRef": "Simulation 2027",
+      "type": "numeric",
+      "points": 3,
+      "question": "Verzugszinsen (B2B): Ein Geschäftskunde zahlt eine fällige Rechnung über 7.300,00 € genau 30 Tage zu spät. Der Verzugszinssatz liegt bei 10,27 % p. a. (365-Tage-Methode). Wie hoch sind die Verzugszinsen in Euro?",
+      "correctNumber": 61.62,
+      "tolerance": 0.05,
+      "unit": "€",
+      "explanation": "Verzugszinsen = (7.300,00 € × 10,27 × 30) / (100 × 365) = 61,62 €."
+    },
+    {
+      "id": "mx-19",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "examRef": "Recht 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Ein Kunde verlangt nach Art. 17 DSGVO die sofortige Löschung aller seiner Daten. Im Shop liegt jedoch noch eine bezahlte Rechnung aus dem letzten Jahr vor. Wie muss reagiert werden?",
+      "options": [
+        "Die Rechnung muss sofort inklusive Buchungssatz gelöscht werden",
+        "Personenbezogene Marketing-/Kontodaten ohne Aufbewahrungspflicht werden gelöscht; steuer-/handelsrechtliche Rechnungsdaten unterliegen jedoch der gesetzlichen Aufbewahrungspflicht (GoBD/HGB/AO) und werden gesperrt",
+        "Der Antrag darf pauschal ignoriert werden",
+        "Die Daten müssen 30 Jahre öffentlich gespeichert bleiben"
+      ],
+      "correctIndices": [1],
+      "explanation": "Das Recht auf Löschung (Art. 17 DSGVO) greift nicht, soweit gesetzliche Aufbewahrungspflichten (z. B. nach HGB/AO für Buchungsbelege) entgegenstehen; die Daten werden für andere Zwecke gesperrt."
+    },
+    {
+      "id": "mx-20",
+      "area": "kuko",
+      "akaCode": "KuKo 02",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Welche Service-Kennzahl misst den Anteil der Kundenanfragen, die bereits beim allerersten Kontakt vollständig gelöst werden können?",
+      "options": [
+        "Bounce Rate",
+        "First Contact Resolution (FCR / Erstlöser-Quote)",
+        "Average Order Value (AOV)",
+        "Cost per Mille (CPM)"
+      ],
+      "correctIndices": [1],
+      "explanation": "Die First Contact Resolution (FCR) zeigt, wie viel Prozent der Tickets ohne Rückfragen oder Weiterleitungen im ersten Kontakt gelöst werden — sie korreliert stark mit der Kundenzufriedenheit (CSAT)."
+    },
+    {
+      "id": "mx-21",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Wann darf eine einfache Text-E-Mail statt eines förmlichen Rücktritts zu einem verlängerten Widerrufsrecht führen, wenn der Online-Händler den Verbraucher gar nicht über sein Widerrufsrecht belehrt hat?",
+      "options": [
+        "Das Widerrufsrecht erlischt sofort bei Lieferung",
+        "Die Widerrufsfrist verlängert sich um 12 Monate (insgesamt also 12 Monate und 14 Tage ab Erhalt der Ware)",
+        "Es gelten dann genau 30 Tage",
+        "Der Vertrag wird automatisch zum Mietvertrag"
+      ],
+      "correctIndices": [1],
+      "explanation": "Unterbleibt die ordnungsgemäße Widerrufsbelehrung, endet die Widerrufsfrist gemäß § 356 Abs. 3 BGB erst 12 Monate und 14 Tage nach regulärem Fristbeginn."
+    },
+    {
+      "id": "mx-22",
+      "area": "kuko",
+      "akaCode": "KuKo 02",
+      "examRef": "Simulation 2027",
+      "type": "numeric",
+      "points": 3,
+      "question": "ABC-Kundenanalyse: Der Gesamtjahresumsatz eines Online-Shops beträgt 500.000,00 €. Die 15 A-Kunden erzielen zusammen 340.000,00 € Umsatz. Wie hoch ist ihr Umsatzanteil in Prozent?",
+      "correctNumber": 68,
+      "tolerance": 0.1,
+      "unit": "%",
+      "explanation": "Umsatzanteil = (340.000 € / 500.000 €) × 100 = 68 %."
+    },
+    {
+      "id": "mx-23",
+      "area": "kuko",
+      "akaCode": "KuKo 02",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Ein Stammkunde schreibt aufgebracht wegen einer Fehllieferung vor seinem Urlaub. Welche Kommunikationsstruktur entspricht im Beschwerdemanagement dem Best Practice?",
+      "options": [
+        "Auf die AGB verweisen und den Kunden um Geduld von 14 Tagen bitten",
+        "Verständnis zeigen (Empathie), klar Verantwortung übernehmen, sofort eine konkrete Lösung anbieten (z. B. Express-Ersatz) und für Feedback danken",
+        "Den Kunden für die falsche Artikelauswahl selbst verantwortlich machen",
+        "Standard-Newsletter mit Rabattcode ohne Bezug zum Fall senden"
+      ],
+      "correctIndices": [1],
+      "explanation": "Aktives Beschwerdemanagement nutzt Deeskalation: Wertschätzung, Empathie, verbindliche Sofortlösung und Wiedergutmachung schützen die Kundenbindung."
+    },
+    {
+      "id": "mx-24",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Was ist der Unterschied zwischen einer kaufmännischen Gutschrift im Marketing-/Kulanzsinn und einer Stornorechnung (Rechnungskorrektur) im Steuerrecht?",
+      "options": [
+        "Es gibt steuerrechtlich keinen Unterschied",
+        "Bei Rückgängigmachung einer Lieferung/Leistung muss umsatzsteuerlich eine Rechnungskorrektur (Stornorechnung) erstellt werden; der Begriff 'Gutschrift' steht im UStG streng für die Abrechnung durch den Leistungsempfänger",
+        "Eine Stornorechnung darf keine Umsatzsteuer ausweisen",
+        "Gutschriften sind nur im B2C-Bereich erlaubt"
+      ],
+      "correctIndices": [1],
+      "explanation": "Nach § 14 Abs. 4 UStG ist eine 'Gutschrift' eine Rechnung, die der Leistungsempfänger ausstellt. Für Rückerstattungen/Retouren verwendet man korrekt 'Rechnungskorrektur' oder 'Stornorechnung'."
+    },
+    {
+      "id": "mx-25",
+      "area": "kuko",
+      "akaCode": "KuKo 02",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Welcher Unterschied besteht in der Online-Kundenkommunikation zwischen einem Unternehmens-Blog und einem Community-Forum?",
+      "options": [
+        "Im Blog publiziert vor allem das Unternehmen redaktionelle Beiträge (1:n), während im Forum Kunden untereinander und mit dem Shop diskutieren (n:n)",
+        "Ein Forum kann nie moderiert werden",
+        "Ein Blog hat niemals Kommentarfunktionen",
+        "Foren dürfen rechtlich nur von B2B-Kunden genutzt werden"
+      ],
+      "correctIndices": [0],
+      "explanation": "Ein Blog dient redaktionellem Content-Marketing (Unternehmen sendet an Leser), ein Forum fördert den Austausch der Community untereinander (User-Generated Content, Peer-Support)."
+    },
+    {
+      "id": "mx-26",
+      "area": "kuko",
+      "akaCode": "KuKo 01",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 2.5,
+      "question": "Was bezweckt ein gerichtlicher Mahnbescheid im Vergleich zur 3. außergerichtlichen Mahnung?",
+      "options": [
+        "Er löscht automatisch die Forderung aus der Bilanz",
+        "Er leitet ein schnelles gerichtliches Verfahren ein, hemmt die Verjährung (§ 204 BGB) und schafft ohne Widerspruch die Grundlage für einen Vollstreckungsbescheid",
+        "Er darf nur nach drei Jahren Wartezeit beantragt werden",
+        "Er gilt nur bei Verbrauchern, nicht bei Unternehmen"
+      ],
+      "correctIndices": [1],
+      "explanation": "Der gerichtliche Mahnbescheid hemmt die Verjährung und führt (falls der Schuldner binnen 2 Wochen keinen Widerspruch einlegt) zum Vollstreckungsbescheid als Titel für die Zwangsvollstreckung."
+    },
+    {
+      "id": "mx-27",
+      "area": "wiso",
+      "akaCode": "WiSo 0103",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Wie lang darf die Probezeit in einem Berufsausbildungsverhältnis nach § 20 BBiG gesetzlich sein?",
+      "options": [
+        "Mindestens 1 Woche, höchstens 6 Wochen",
+        "Mindestens 1 Monat, höchstens 4 Monate",
+        "Genau 6 Monate wie bei regulären Arbeitsverträgen",
+        "12 Monate bei dreijähriger Ausbildung"
+      ],
+      "correctIndices": [1],
+      "explanation": "Nach § 20 BBiG muss die Probezeit mindestens 1 Monat und darf höchstens 4 Monate betragen. Während der Probezeit kann jederzeit ohne Einhaltung einer Kündigungsfrist schriftlich gekündigt werden."
+    },
+    {
+      "id": "mx-28",
+      "area": "wiso",
+      "akaCode": "WiSo 0103",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Welche Regelung gilt nach § 15 Abs. 1 Nr. 5 BBiG für den Tag unmittelbar vor der schriftlichen Abschlussprüfung?",
+      "options": [
+        "Auszubildende müssen einen Urlaubstag einreichen",
+        "Der Ausbildungsbetrieb muss Auszubildende am Arbeitstag unmittelbar vor der schriftlichen Abschlussprüfung bezahlt freistellen",
+        "Nur minderjährige Azubis haben Anspruch auf Freistellung",
+        "Die Freistellung gilt nur für die mündliche Prüfung"
+      ],
+      "correctIndices": [1],
+      "explanation": "Nach § 15 Abs. 1 Satz 2 Nr. 5 BBiG sind alle Auszubildenden (unabhängig vom Alter) an dem Arbeitstag, der der schriftlichen Abschlussprüfung unmittelbar vorangeht, unter Fortzahlung der Vergütung freizustellen."
+    },
+    {
+      "id": "mx-29",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Wann müssen Jugendliche unter 18 Jahren nach § 11 JArbSchG bei einer Arbeitszeit von mehr als 6 Stunden insgesamt mindestens Pause machen?",
+      "options": [
+        "30 Minuten",
+        "45 Minuten",
+        "60 Minuten",
+        "90 Minuten"
+      ],
+      "correctIndices": [2],
+      "explanation": "Laut § 11 JArbSchG stehen Jugendlichen bei mehr als 4,5 bis 6 Stunden Arbeitszeit mindestens 30 Minuten und bei mehr als 6 Stunden Arbeitszeit mindestens 60 Minuten Ruhepause zu."
+    },
+    {
+      "id": "mx-30",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Unter welchen beiden Hauptvoraussetzungen greift der allgemeine Kündigungsschutz nach dem KSchG?",
+      "options": [
+        "Betriebsrat existiert und Arbeitsverhältnis läuft mindestens 1 Monat",
+        "Arbeitsverhältnis besteht länger als 6 Monate und im Betrieb sind regelmäßig mehr als 10 Arbeitnehmer (Vollzeitäquivalente) beschäftigt",
+        "Arbeitnehmer ist über 30 Jahre alt und in Vollzeit tätig",
+        "Schriftliche Zustimmung der IHK liegt vor"
+      ],
+      "correctIndices": [1],
+      "explanation": "Das KSchG greift ab mehr als 6 Monaten Betriebszugehörigkeit (§ 1 KSchG) in Betrieben mit in der Regel mehr als 10 Arbeitnehmern (§ 23 KSchG)."
+    },
+    {
+      "id": "mx-31",
+      "area": "wiso",
+      "akaCode": "WiSo 0105",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Welche fünf Zweige bilden die gesetzliche Sozialversicherung in Deutschland?",
+      "options": [
+        "Kranken-, Renten-, Arbeitslosen-, Pflege- und Unfallversicherung",
+        "Kranken-, Haftpflicht-, Kfz-, Renten- und Lebensversicherung",
+        "Renten-, Rechtsschutz-, Unfall-, Pflege- und Gebäudeversicherung",
+        "Arbeitslosen-, Berufsunfähigkeits-, Pflege-, Zahn- und Reiseversicherung"
+      ],
+      "correctIndices": [0],
+      "explanation": "Die fünf Säulen der deutschen Sozialversicherung sind GKV, GRV, ALV, Pflegeversicherung und gesetzliche Unfallversicherung (Berufsgenossenschaft)."
+    },
+    {
+      "id": "mx-32",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Was bedeutet die 'Friedenspflicht' im deutschen Tarifrecht?",
+      "options": [
+        "Arbeitnehmer dürfen während laufender Tarifvertragsdauer nicht wegen der darin geregelten Forderungen streiken",
+        "Streiks sind in Deutschland generell verboten",
+        "Ein Unternehmen darf während eines Tarifvertrags keine neuen Mitarbeiter einstellen",
+        "Der Betriebsrat übernimmt die Lohnverhandlungen statt der Gewerkschaft"
+      ],
+      "correctIndices": [0],
+      "explanation": "Solange ein Tarifvertrag läuft, gilt Friedenspflicht: Arbeitskampfmaßnahmen zu den im Tarifvertrag geregelten Themen sind unzulässig. Erst nach Ablauf/Kündigung und gescheiterten Verhandlungen (Urabstimmung) darf gestreikt werden."
+    },
+    {
+      "id": "mx-33",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Wie lange hat ein Arbeitnehmer Zeit, nach Zugang einer schriftlichen Kündigung Kündigungsschutzklage beim Arbeitsgericht einzureichen (§ 4 KSchG)?",
+      "options": [
+        "1 Woche",
+        "2 Wochen",
+        "3 Wochen",
+        "3 Monate"
+      ],
+      "correctIndices": [2],
+      "explanation": "Nach § 4 KSchG muss die Kündigungsschutzklage innerhalb von 3 Wochen nach Zugang der schriftlichen Kündigung beim Arbeitsgericht erhoben werden."
+    },
+    {
+      "id": "mx-34",
+      "area": "wiso",
+      "akaCode": "WiSo 0101",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Wie hoch ist das gesetzliche Mindeststammkapital bei Gründung einer regulären GmbH (§ 5 GmbHG)?",
+      "options": [
+        "1,00 €",
+        "12.500,00 €",
+        "25.000,00 €",
+        "50.000,00 €"
+      ],
+      "correctIndices": [2],
+      "explanation": "Eine GmbH benötigt mindestens 25.000,00 € Stammkapital (davon müssen bei Anmeldung mind. 12.500,00 € eingezahlt sein). Bei 1,00 € handelt es sich um eine UG (haftungsbeschränkt)."
+    },
+    {
+      "id": "mx-35",
+      "area": "wiso",
+      "akaCode": "WiSo 0101",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Welche Handlung ist einem Prokuristen (§ 49 HGB) trotz umfassender Prokura gesetzlich NICHT ohne besondere Befugnis erlaubt?",
+      "options": [
+        "Einkauf von Handelsware im Wert von 100.000 €",
+        "Einstellung neuer Mitarbeiter",
+        "Veräußerung und Belastung von Grundstücken sowie Unterzeichnung des Jahresabschlusses",
+        "Abschluss von Mietverträgen für Lagerhallen"
+      ],
+      "correctIndices": [2],
+      "explanation": "Ein Prokurist darf alle Geschäfte vornehmen, die der Betrieb eines Handelsgewerbes mit sich bringt — ausgenommen Grundlagengeschäfte (Jahresabschluss unterschreiben, Insolvenz anmelden, Prokura erteilen) und Grundstücksveräußerung/-belastung ohne Sondervollmacht."
+    },
+    {
+      "id": "mx-36",
+      "area": "wiso",
+      "akaCode": "WiSo 0101",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Welcher wesentliche Unterschied besteht zwischen einem Einliniensystem und einem Stabliniensystem?",
+      "options": [
+        "Im Stabliniensystem erhalten die Linieninstanzen beratende und vorbereitende Stabsstellen (z. B. Rechtsabteilung, Datenschutz) ohne eigenes Weisungsrecht gegenüber Mitarbeitern der Linie",
+        "Im Einliniensystem hat jeder Mitarbeiter fünf verschiedene Vorgesetzte gleichzeitig",
+        "Stabsstellen dürfen Linienvorgaben jederzeit außer Kraft setzen",
+        "Ein Stabliniensystem ist nur in Behörden zulässig"
+      ],
+      "correctIndices": [0],
+      "explanation": "Das Stabliniensystem kombiniert klare Weisungswege (Einlinie) mit spezialisierter Fachberatung durch Stäbe, die selbst keine direkte Weisungsbefugnis in die Linie haben."
+    },
+    {
+      "id": "mx-37",
+      "area": "wiso",
+      "akaCode": "WiSo 0102",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Wie nennt man eine Marktform, bei der wenige große Anbieter vielen kleinen Nachfragern gegenüberstehen?",
+      "options": [
+        "Angebotsmonopol",
+        "Angebotsoligopol",
+        "Polypol",
+        "Nachfragemonopol"
+      ],
+      "correctIndices": [1],
+      "explanation": "Wenige Anbieter + viele Nachfrager = Angebotsoligopol (z. B. große Online-Marktplätze oder Mobilfunkanbieter)."
+    },
+    {
+      "id": "mx-38",
+      "area": "wiso",
+      "akaCode": "WiSo 0102",
+      "examRef": "Simulation 2027",
+      "type": "numeric",
+      "points": 3,
+      "question": "Markt & Preisbildung: Bei einem Preis von 120,00 € für eine Regenjacke bieten Hersteller 800 Stück an, während Kunden 650 Stück nachfragen. Wie hoch ist der erzielte Gesamtumsatz auf diesem Markt in Euro?",
+      "correctNumber": 78000,
+      "tolerance": 1,
+      "unit": "€",
+      "explanation": "Es wird maximal die geringere Menge umgesetzt: min(800, 650) = 650 Stück. Gesamtumsatz = 650 × 120,00 € = 78.000,00 €."
+    },
+    {
+      "id": "mx-39",
+      "area": "wiso",
+      "akaCode": "WiSo 0102",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Welches Merkmal kennzeichnet im Konjunkturzyklus eine Rezession (Abschwung)?",
+      "options": [
+        "Stark steigende Investitionen und Vollbeschäftigung",
+        "Rückläufiges reales Bruttoinlandsprodukt (BIP), sinkende Kapazitätsauslastung und steigende Arbeitslosigkeit",
+        "Überhitzte Nachfrage bei extrem knappen Ressourcen",
+        "Dauerhaft sinkende Preise bei gleichzeitig explodierendem Export"
+      ],
+      "correctIndices": [1],
+      "explanation": "In der Rezession sinkt die gesamtwirtschaftliche Nachfrage, das reale BIP stagniert oder fällt (technische Rezession: zwei Quartale mit negativem Wachstum in Folge) und die Arbeitslosigkeit nimmt zu."
+    },
+    {
+      "id": "mx-40",
+      "area": "wiso",
+      "akaCode": "WiSo 0101",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Welche Funktion hat der Grundsatz des ökonomischen Minimalprinzips im Betrieb?",
+      "options": [
+        "Mit gegebenen Mitteln einen maximal möglichen Ertrag erzielen",
+        "Ein vorgegebenes Ziel mit dem geringstmöglichen Einsatz von Mitteln erreichen",
+        "Auf alle Qualitätskontrollen verzichten",
+        "Die Mitarbeiterzahl unabhängig vom Auftragsvolumen verdoppeln"
+      ],
+      "correctIndices": [1],
+      "explanation": "Minimalprinzip = festes Ziel mit minimalem Input; Maximalprinzip = fester Input für maximalen Output."
+    },
+    {
+      "id": "mx-41",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Wer ist berechtigt, bei der Wahl einer Jugend- und Auszubildendenvertretung (JAV) gemäß § 61 BetrVG seine Stimme abzugeben?",
+      "options": [
+        "Alle Mitarbeiter der Geschäftsführung",
+        "Alle jugendlichen Arbeitnehmer unter 18 Jahren sowie alle zur Berufsausbildung Beschäftigten unter 25 Jahren",
+        "Nur Auszubildende im 3. Lehrjahr",
+        "Ausschließlich Gewerkschaftsmitglieder"
+      ],
+      "correctIndices": [1],
+      "explanation": "Aktiv wahlberechtigt zur JAV sind nach § 61 Abs. 1 BetrVG alle Beschäftigten unter 18 Jahren sowie alle zu ihrer Berufsausbildung Beschäftigten, die das 25. Lebensjahr noch nicht vollendet haben."
+    },
+    {
+      "id": "mx-42",
+      "area": "wiso",
+      "akaCode": "Integrativ",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Welche Pflicht gilt für Online-Händler gemäß Verpackungsgesetz (VerpackG) beim Versand von Ware an private Endverbraucher?",
+      "options": [
+        "Nur ein Hinweis im Footer genügt",
+        "Registrierung im Verpackungsregister LUCID (Zentrale Stelle) und Systembeteiligung an einem dualen System (Lizensierung)",
+        "Versandkartons müssen vom Kunden per Post an den Hersteller zurückgesandt werden",
+        "Verpackungen aus Pappe sind komplett vom Gesetz ausgenommen"
+      ],
+      "correctIndices": [1],
+      "explanation": "Wer B2C-Versandverpackungen erstmalig gewerblich befüllt und in Verkehr bringt, muss sich in LUCID registrieren und die Verpackungsmengen bei einem dualen System lizenzieren."
+    },
+    {
+      "id": "mx-43",
+      "area": "wiso",
+      "akaCode": "WiSo 0104",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Wann darf ein Arbeitgeber aus wichtigem Grund (§ 626 BGB) außerordentlich und fristlos kündigen?",
+      "options": [
+        "Bei einmaligem Zuspätkommen von 5 Minuten ohne Abmahnung",
+        "Nur wenn Tatsachen vorliegen, aufgrund derer die Fortsetzung bis zum Ablauf der Kündigungsfrist unzumutbar ist (z. B. Diebstahl, Arbeitszeitbetrug), innerhalb einer Ausschlussfrist von 2 Wochen ab Kenntnis",
+        "Erst nach Ablauf von 6 Monaten Bedenkzeit",
+        "Auch bei Krankheit ohne weitere Begründung"
+      ],
+      "correctIndices": [1],
+      "explanation": "§ 626 BGB erfordert einen wichtigen Grund, eine Interessenabwägung und die Einhaltung der 2-wöchigen Erklärungsfrist (§ 626 Abs. 2 BGB)."
+    },
+    {
+      "id": "mx-44",
+      "area": "wiso",
+      "akaCode": "WiSo 0105",
+      "examRef": "Simulation 2027",
+      "type": "single",
+      "points": 3,
+      "question": "Welche Aussage zum Brutto- und Nettolohn auf einer deutschen Entgeltabrechnung ist richtig?",
+      "options": [
+        "Die Lohnsteuer wird zu 50 % vom Arbeitgeber und zu 50 % vom Arbeitnehmer gezahlt",
+        "Lohnsteuer, Solidaritätszuschlag/Kirchensteuer (falls zutreffend) sowie die Arbeitnehmeranteile der Sozialversicherung werden vom Brutto abgezogen und ergeben das Netto",
+        "Die Beiträge zur gesetzlichen Unfallversicherung werden direkt vom Arbeitnehmerlohn abgezogen",
+        "Auszubildende zahlen grundsätzlich keine Sozialversicherungsbeiträge"
+      ],
+      "correctIndices": [1],
+      "explanation": "Lohnsteuer (und ggf. SolZ/KiSt) trägt der Arbeitnehmer allein; Kranken-, Renten-, Pflege- und Arbeitslosenversicherung werden grundsätzlich geteilt; die Unfallversicherung trägt der Arbeitgeber allein."
+    }
+  ],
+  "exams": [
+    {
+      "id": "exam-01",
+      "code": "AP2-01",
+      "title": "Geschäftsprozesse I: Re-Commerce, Funnel & Controlling",
+      "area": "gp",
+      "areaLabel": "Geschäftsprozesse (GP)",
+      "durationMinutes": 120,
+      "difficulty": "Prüfungsniveau",
+      "description": "Schwerpunkt Re-Commerce, Outlet-Conversion-Funnel, Logistikkosten, Teilkostenrechnung (Break-Even) und aktuelles E-Commerce-Recht 2027.",
+      "mcIds": [
+        "mc-gp-01",
+        "mc-gp-02",
+        "mc-gp-08",
+        "mc-gp-11",
+        "mc-gp-14",
+        "mc-gp-15",
+        "mx-01",
+        "mx-04",
+        "mx-05",
+        "mx-06"
+      ],
+      "openCaseIds": ["case-s26-gp1", "case-s26-gp2"]
+    },
+    {
+      "id": "exam-02",
+      "code": "AP2-02",
+      "title": "Geschäftsprozesse II: Sortiment, Kalkulation & Marktplätze",
+      "area": "gp",
+      "areaLabel": "Geschäftsprozesse (GP)",
+      "durationMinutes": 120,
+      "difficulty": "Prüfungsniveau",
+      "description": "Fokus auf Bezugs-, Vorwärts- und Differenzkalkulation, Multi-Channel-Vertrieb, Sortimentsportfolio (Renner/Schläfer) und Nutzwertanalyse.",
+      "mcIds": [
+        "mc-gp-03",
+        "mc-gp-04",
+        "mc-gp-05",
+        "mc-gp-12",
+        "mc-gp-17",
+        "mc-gp-19",
+        "mx-07",
+        "mx-09",
+        "mx-10",
+        "mx-11"
+      ],
+      "openCaseIds": ["case-w25-gp1", "case-s25-gp"]
+    },
+    {
+      "id": "exam-03",
+      "code": "AP2-03",
+      "title": "Geschäftsprozesse III: Performance-Marketing, SEO & Recht 2027",
+      "area": "gp",
+      "areaLabel": "Geschäftsprozesse (GP)",
+      "durationMinutes": 120,
+      "difficulty": "Anspruchsvoll",
+      "description": "Kampagnensteuerung mit KUR, ROAS, CPC und Attribution, Newsletter-KPIs, A/B-Testing, OnPage/OffPage-SEO sowie E-Rechnung & Impressum.",
+      "mcIds": [
+        "mc-gp-06",
+        "mc-gp-07",
+        "mc-gp-10",
+        "mc-gp-13",
+        "mc-gp-20",
+        "mc-gp-21",
+        "mc-gp-22",
+        "mx-02",
+        "mx-03",
+        "mx-12"
+      ],
+      "openCaseIds": ["case-s26-gp3", "case-w25-gp2"]
+    },
+    {
+      "id": "exam-04",
+      "code": "AP2-04",
+      "title": "Geschäftsprozesse IV: Logistik, Payment, RFM & Controlling",
+      "area": "gp",
+      "areaLabel": "Geschäftsprozesse (GP)",
+      "durationMinutes": 120,
+      "difficulty": "Prüfungsniveau",
+      "description": "GuV-Auswertung, Liquidität, Rentabilität, Preisuntergrenzen, EPK-Prozessmodellierung, Scrum-Rollen, BNPL-Payment und Customer Lifetime Value.",
+      "mcIds": [
+        "mc-gp-09",
+        "mc-gp-16",
+        "mc-gp-18",
+        "mc-gp-23",
+        "mc-gp-24",
+        "mc-gp-25",
+        "mc-gp-26",
+        "mx-08",
+        "mx-13",
+        "mx-14"
+      ],
+      "openCaseIds": ["case-w24-gp", "case-s24-gp"]
+    },
+    {
+      "id": "exam-05",
+      "code": "AP2-05",
+      "title": "Kundenkommunikation I: Vertragsarten, Retouren & DSGVO",
+      "area": "kuko",
+      "areaLabel": "Kundenkommunikation (KuKo)",
+      "durationMinutes": 60,
+      "difficulty": "Basis",
+      "description": "Kauf-, Miet- und Leihvertrag, Widerrufsrecht inkl. Belehrungsfristen, BFSG, ODR-Aufhebung 2025, nachhaltige Retouren und DSGVO-Löschpflichten.",
+      "mcIds": [
+        "mc-kk-01",
+        "mc-kk-02",
+        "mc-kk-03",
+        "mc-kk-05",
+        "mc-kk-12",
+        "mx-15",
+        "mx-21",
+        "mx-26"
+      ],
+      "openCaseIds": ["case-s26-kk1", "case-s26-kk2"]
+    },
+    {
+      "id": "exam-06",
+      "code": "AP2-06",
+      "title": "Kundenkommunikation II: Mängelrüge, Verzug & Mahnwesen",
+      "area": "kuko",
+      "areaLabel": "Kundenkommunikation (KuKo)",
+      "durationMinutes": 60,
+      "difficulty": "Prüfungsniveau",
+      "description": "Sachmangel & Nacherfüllung, B2B-Rügepflicht (§ 377 HGB), Anfechtung bei Preisfehler, Verzugszinsen, 40-€-Pauschale, Verjährungshemmung & Mahnbescheid.",
+      "mcIds": [
+        "mc-kk-06",
+        "mc-kk-07",
+        "mc-kk-08",
+        "mc-kk-09",
+        "mc-kk-10",
+        "mc-kk-11",
+        "mx-16",
+        "mx-18"
+      ],
+      "openCaseIds": ["case-w25-kk1", "case-w25-kk2"]
+    },
+    {
+      "id": "exam-07",
+      "code": "AP2-07",
+      "title": "Kundenkommunikation III: Kundenbindung, ABC & Beschwerde",
+      "area": "kuko",
+      "areaLabel": "Kundenkommunikation (KuKo)",
+      "durationMinutes": 60,
+      "difficulty": "Anspruchsvoll",
+      "description": "NPS, FCR, CSAT, aktive Deeskalation im Beschwerdemanagement, Watzlawick, Push-/Pull-Servicekommunikation, ABC-Kundenumsatz & Rabattrecht.",
+      "mcIds": [
+        "mc-kk-04",
+        "mc-kk-13",
+        "mc-kk-14",
+        "mc-kk-15",
+        "mc-kk-16",
+        "mc-kk-17",
+        "mc-kk-18",
+        "mx-23"
+      ],
+      "openCaseIds": ["case-s25-kk", "case-w24-kk"]
+    },
+    {
+      "id": "exam-08",
+      "code": "AP2-08",
+      "title": "WiSo I: Betrieb, Rechtsformen, Markt & Preisbildung",
+      "area": "wiso",
+      "areaLabel": "Wirtschafts- & Sozialkunde (WiSo)",
+      "durationMinutes": 60,
+      "difficulty": "Basis",
+      "description": "20 gebundene Aufgaben nach Original-WiSo-Schema: Stabliniensystem, GmbH & Prokura, Angebots-/Nachfragekurve, Oligopol, Konjunktur & Minimalprinzip.",
+      "mcIds": [
+        "mc-ws-01",
+        "mc-ws-02",
+        "mc-ws-03",
+        "mc-ws-04",
+        "mc-ws-06",
+        "mc-ws-07",
+        "mc-ws-08",
+        "mc-ws-09",
+        "mc-ws-25",
+        "mc-ws-26",
+        "mc-ws-27",
+        "mc-ws-28",
+        "mc-ws-29",
+        "mx-34",
+        "mx-35",
+        "mx-36",
+        "mx-37",
+        "mx-38",
+        "mx-39",
+        "mx-40"
+      ],
+      "openCaseIds": []
+    },
+    {
+      "id": "exam-09",
+      "code": "AP2-09",
+      "title": "WiSo II: Ausbildung, Arbeitsrecht, Sozialversicherung & Umwelt",
+      "area": "wiso",
+      "areaLabel": "Wirtschafts- & Sozialkunde (WiSo)",
+      "durationMinutes": 60,
+      "difficulty": "Prüfungsniveau",
+      "description": "20 gebundene Aufgaben zu BBiG, Probezeit, JArbSchG, JAV/BetrVG, Tarifrecht & Streik, KSchG, Sozialversicherung sowie Nachhaltigkeit/VerpackG.",
+      "mcIds": [
+        "mc-ws-05",
+        "mc-ws-10",
+        "mc-ws-11",
+        "mc-ws-12",
+        "mc-ws-13",
+        "mc-ws-14",
+        "mc-ws-15",
+        "mc-ws-16",
+        "mc-ws-17",
+        "mc-ws-18",
+        "mc-ws-19",
+        "mc-ws-20",
+        "mc-ws-21",
+        "mc-ws-22",
+        "mc-ws-30",
+        "mc-ws-31",
+        "mc-ws-32",
+        "mc-ws-33",
+        "mc-ws-34",
+        "mx-27"
+      ],
+      "openCaseIds": []
+    },
+    {
+      "id": "exam-10",
+      "code": "AP2-10",
+      "title": "IHK-Generalprobe 2027 (GP + KuKo + WiSo Gesamt)",
+      "area": "mix",
+      "areaLabel": "Kombi-Generalprobe",
+      "durationMinutes": 90,
+      "difficulty": "Anspruchsvoll",
+      "description": "Fächerübergreifende Abschluss-Generalprobe mit 15 gezielten 2027er MC-/Rechenaufgaben (GP, KuKo, WiSo) plus 2 großen offenen Handlungssituationen.",
+      "mcIds": [
+        "mx-01",
+        "mx-04",
+        "mx-06",
+        "mx-11",
+        "mx-14",
+        "mx-17",
+        "mx-19",
+        "mx-20",
+        "mx-22",
+        "mx-24",
+        "mx-28",
+        "mx-31",
+        "mx-33",
+        "mx-41",
+        "mx-44"
+      ],
+      "openCaseIds": ["case-s23-gp", "case-s23-kk"]
+    }
+  ]
+}

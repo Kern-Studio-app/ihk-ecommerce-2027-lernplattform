@@ -63,7 +63,7 @@ export default function AppShell({ activeView, navigateTo, dueCardCount, onOpenS
     { id: 'podcasts', label: 'Podcast-Studio', icon: Headphones, badge: '12' },
     { id: 'videos', label: 'Videothek', icon: Video, badge: '8' },
     { id: 'graphics', label: 'Grafiken & Formeln', icon: Calculator, badge: '8+5' },
-    { id: 'exams', label: 'Altklausuren', icon: FileCheck, badge: '13' },
+  { id: 'exams', label: 'Prüfungen', icon: FileCheck, badge: '10' },
     { id: 'flashcards', label: 'Karteikarten', icon: Layers, badge: String(dueCardCount) },
   ];
 
@@ -74,11 +74,11 @@ export default function AppShell({ activeView, navigateTo, dueCardCount, onOpenS
       {/* Desktop Sidebar */}
       <aside className="sidebar" aria-label="Hauptnavigation">
         <div className="sidebar-brand">
-          <div className="brand-mark">EC</div>
-          <div>
-            <div className="brand-title">EComPrep 2027</div>
-            <div className="brand-sub">IHK AP2 · 28.04.2027</div>
+          <div className="brand-wordmark">
+            <span className="brand-title">EComPrep</span>
+            <span className="brand-year">2027</span>
           </div>
+          <div className="brand-sub">IHK AP2 · 28.04.2027</div>
         </div>
 
         <nav className="sidebar-nav">
@@ -133,13 +133,9 @@ export default function AppShell({ activeView, navigateTo, dueCardCount, onOpenS
       <div className="main-column">
         <header className="topbar">
           <div className="topbar-mobile-brand">
-            <div className="brand-mark" style={{ width: 32, height: 32, fontSize: '0.8rem' }}>
-              EC
-            </div>
-            <div>
-              <div className="brand-title" style={{ fontSize: '0.95rem' }}>
-                EComPrep 2027
-              </div>
+            <div className="brand-wordmark">
+              <span className="brand-title" style={{ fontSize: '0.96rem' }}>EComPrep</span>
+              <span className="brand-year">2027</span>
             </div>
           </div>
 
@@ -306,7 +302,7 @@ export default function AppShell({ activeView, navigateTo, dueCardCount, onOpenS
           }}
         >
           <FileCheck size={19} />
-          <span>Klausuren</span>
+          <span>Prüfungen</span>
         </button>
 
         <button
