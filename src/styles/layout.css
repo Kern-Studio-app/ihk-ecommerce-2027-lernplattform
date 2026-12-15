@@ -18,38 +18,39 @@
   display: flex;
   flex-direction: column;
   z-index: 30;
-  padding: 18px 14px 16px;
+  padding: 16px 12px;
 }
 
 .sidebar-brand {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 6px 10px 16px;
+  gap: 10px;
+  padding: 4px 8px 14px;
   border-bottom: 1px solid var(--border);
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .brand-mark {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  background: var(--accent-primary);
-  color: #ffffff;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--ink-inverse);
   display: grid;
   place-items: center;
-  font-family: var(--font-mono);
-  font-weight: 600;
-  font-size: 0.92rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.8rem;
   flex-shrink: 0;
-  box-shadow: var(--shadow-xs);
+  box-shadow: none;
 }
 
 .brand-title {
-  font-family: var(--font-display);
-  font-size: 1.05rem;
-  font-weight: 700;
-  line-height: 1.15;
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
   color: var(--ink);
 }
 
@@ -69,19 +70,19 @@
 
 .nav-item {
   width: 100%;
-  min-height: 44px;
+  min-height: 40px;
   display: flex;
   align-items: center;
-  gap: 11px;
-  padding: 10px 12px;
+  gap: 10px;
+  padding: 8px 10px;
   border-radius: var(--radius-sm);
-  border: 1px solid transparent;
+  border: none;
   background: transparent;
   color: var(--ink-secondary);
   font-weight: 500;
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   text-align: left;
-  transition: background-color var(--ease-fast), color var(--ease-fast), border-color var(--ease-fast);
+  transition: background-color var(--ease-fast), color var(--ease-fast);
 }
 
 .nav-item:hover {
@@ -93,21 +94,20 @@
   background: var(--accent-primary-soft);
   color: var(--accent-primary-ink);
   font-weight: 600;
-  border-color: hsla(212, 55%, 50%, 0.22);
 }
 
 .nav-badge {
   margin-left: auto;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  padding: 2px 7px;
-  border-radius: var(--radius-pill);
-  background: var(--bg-subtle);
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.78rem;
+  padding: 0 2px;
+  background: transparent;
   color: var(--ink-muted);
 }
 
 .nav-item.active .nav-badge {
-  background: var(--bg-surface);
+  background: transparent;
   color: var(--accent-primary-ink);
 }
 
@@ -145,7 +145,7 @@
   top: 0;
   z-index: 25;
   height: var(--topbar-h);
-  background: hsla(40, 28%, 95%, 0.88);
+  background: rgba(250, 250, 250, 0.85);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
@@ -153,11 +153,11 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 0 28px;
+  padding: 0 32px;
 }
 
 [data-theme='dark'] .topbar {
-  background: hsla(214, 24%, 9%, 0.88);
+  background: rgba(9, 9, 11, 0.85);
 }
 
 .topbar-mobile-brand {
@@ -169,19 +169,19 @@
 .topbar-search-trigger {
   flex: 1;
   max-width: 520px;
-  height: 40px;
-  padding: 0 14px;
-  border-radius: var(--radius-pill);
+  height: 38px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
   border: 1px solid var(--border);
   background: var(--bg-surface);
   color: var(--ink-muted);
   display: flex;
   align-items: center;
   gap: 10px;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   white-space: nowrap;
-  box-shadow: var(--shadow-xs);
-  transition: border-color var(--ease-fast), box-shadow var(--ease-fast);
+  box-shadow: none;
+  transition: border-color var(--ease-fast);
 }
 
 .topbar-search-label {
@@ -199,8 +199,9 @@
   flex-shrink: 0;
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  padding: 2px 7px;
-  border-radius: 6px;
+  padding: 2px 6px;
+  border-radius: 5px;
+  border: 1px solid var(--border);
   background: var(--bg-subtle);
   color: var(--ink-muted);
 }
@@ -213,9 +214,9 @@
 
 .main-content {
   width: 100%;
-  max-width: 1180px;
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 26px 28px 64px;
+  padding: 28px 32px 64px;
   flex: 1;
 }
 

@@ -3,7 +3,7 @@
 .view-stack {
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 20px;
 }
 
 .view-header {
@@ -16,21 +16,23 @@
 
 .view-subtitle {
   margin-top: 6px;
+  font-size: 0.94rem;
+  line-height: 1.55;
   color: var(--ink-secondary);
   max-width: 72ch;
 }
 
-/* Surface Cards — Warm Paper & Tactile Hairline */
+/* Surface Cards */
 .card {
   background: var(--bg-surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 20px;
-  box-shadow: var(--shadow-sm);
+  padding: 22px;
+  box-shadow: none;
 }
 
 .card-subtle {
-  background: var(--bg-subtle);
+  background: var(--bg-elevated);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   padding: 14px 16px;
@@ -50,10 +52,10 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 3px 10px;
+  padding: 2px 9px;
   border-radius: var(--radius-pill);
   font-size: 0.75rem;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.4;
   background: var(--bg-subtle);
   color: var(--ink-secondary);
@@ -81,14 +83,14 @@
 
 /* Buttons */
 .btn {
-  min-height: 40px;
-  padding: 8px 15px;
+  min-height: 38px;
+  padding: 7px 14px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
   background: var(--bg-surface);
   color: var(--ink);
-  font-weight: 600;
-  font-size: 0.88rem;
+  font-weight: 500;
+  font-size: 0.86rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -167,22 +169,22 @@
 .tab-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
-  padding: 5px;
+  gap: 4px;
+  padding: 4px;
   background: var(--bg-subtle);
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
 }
 
 .tab-btn {
-  min-height: 38px;
-  padding: 7px 14px;
-  border-radius: var(--radius-sm);
+  min-height: 34px;
+  padding: 6px 12px;
+  border-radius: 6px;
   border: none;
   background: transparent;
   color: var(--ink-secondary);
-  font-weight: 600;
-  font-size: 0.86rem;
+  font-weight: 500;
+  font-size: 0.84rem;
   display: inline-flex;
   align-items: center;
   gap: 7px;
@@ -275,7 +277,7 @@
 /* Progress Bars */
 .progress-track {
   width: 100%;
-  height: 9px;
+  height: 6px;
   border-radius: var(--radius-pill);
   background: var(--bg-subtle);
   overflow: hidden;
@@ -300,9 +302,9 @@
 .countdown-banner {
   background: var(--bg-surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 22px 24px;
-  box-shadow: var(--shadow-sm);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  box-shadow: none;
   display: grid;
   grid-template-columns: minmax(0, 1.3fr) minmax(240px, 1fr);
   gap: 22px;
@@ -316,7 +318,7 @@
 }
 
 .clock-unit {
-  background: var(--bg-subtle);
+  background: var(--bg-elevated);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   padding: 12px 8px;
@@ -324,18 +326,19 @@
 }
 
 .clock-val {
-  font-family: var(--font-mono);
-  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
   font-weight: 600;
-  color: var(--accent-primary);
+  color: var(--ink);
   line-height: 1.1;
 }
 
 .clock-lbl {
   font-size: 0.72rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
   color: var(--ink-muted);
   margin-top: 4px;
 }
@@ -352,16 +355,17 @@
   background: var(--bg-surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 15px 16px;
-  box-shadow: var(--shadow-xs);
+  padding: 16px 18px;
+  box-shadow: none;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
 }
 
 .stat-value {
-  font-family: var(--font-mono);
-  font-size: 1.45rem;
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.35rem;
   font-weight: 600;
   color: var(--ink);
   line-height: 1.15;
@@ -369,7 +373,7 @@
 
 .stat-label {
   font-size: 0.8rem;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--ink-muted);
 }
 
@@ -583,10 +587,10 @@
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
   background: var(--bg-surface);
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   padding: 26px 28px;
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
   justify-content: space-between;

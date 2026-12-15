@@ -71,30 +71,6 @@ export default function AppShell({ activeView, navigateTo, dueCardCount, onOpenS
             <span>Rechtsstand 2027</span>
             <span className="mono">AP1 25% · AP2 75%</span>
           </div>
-          <div style={{ display: 'flex', gap: 8 }}>
-            <button
-              id="desktop-theme-toggle"
-              type="button"
-              className="btn btn-sm"
-              style={{ flex: 1 }}
-              onClick={toggleTheme}
-              aria-label="Farbschema wechseln"
-            >
-              {state.theme === 'dark' ? <Sun size={15} /> : <Moon size={15} />}
-              {state.theme === 'dark' ? 'Hell' : 'Dunkel'}
-            </button>
-            <button
-              id="desktop-backup-btn"
-              type="button"
-              className="btn btn-sm"
-              onClick={onOpenBackup}
-              title="Lernstand sichern/übertragen"
-              aria-label="Lernstand sichern"
-            >
-              <HardDriveDownload size={15} />
-              Sync
-            </button>
-          </div>
         </div>
       </aside>
 

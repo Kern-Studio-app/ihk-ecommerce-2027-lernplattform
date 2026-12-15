@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { RotateCw, Download, CheckCircle2, Sparkles, Keyboard } from 'lucide-react';
+import { RotateCw, Download, CheckCircle2, Info, Keyboard } from 'lucide-react';
 import flashcardsData from '../data/flashcards.json';
 import { useLearning } from '../context/LearningContext';
 import { isDue, isMastered, previewIntervals } from '../utils/sm2';
@@ -270,7 +270,7 @@ export default function FlashcardsView({ initialPayload }) {
                   {activeCard.examHint && (
                     <div className="callout amber" style={{ fontSize: '0.84rem' }}>
                       <div style={{ display: 'flex', alignItems: 'center', gap: 5, fontWeight: 700, marginBottom: 2 }}>
-                        <Sparkles size={14} />
+                        <Info size={14} />
                         Prüfungshinweis
                       </div>
                       {activeCard.examHint}

@@ -11,7 +11,6 @@ import {
   ChevronDown,
   ChevronUp,
   AlertTriangle,
-  Sparkles,
 } from 'lucide-react';
 import studyPlan from '../data/studyPlan.json';
 import akaData from '../data/akaKatalog.json';
@@ -114,17 +113,13 @@ export default function DashboardView({ navigateTo, initialTab }) {
             13 Originalprüfungen (2020–2026) mit {studyPlan.meta.modelCompany} &amp; Rechtsstand April 2027.
           </p>
         </div>
-        <span className="badge badge-primary">
-          <Calendar size={14} />
-          19-Wochen-Plan aktiv
-        </span>
       </div>
 
       {/* Countdown & Quick Actions Hero */}
       <section className="countdown-banner" aria-label="Prüfungscountdown und Schnellstart">
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-          <div style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--accent-primary)', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
-            Zieltermin Teil 2 Schriftlich · 28.04.2027, 08:00 Uhr
+          <div style={{ fontSize: '0.82rem', fontWeight: 500, color: 'var(--ink-muted)' }}>
+            Prüfungstermin Teil 2 · 28.04.2027, 08:00 Uhr
           </div>
           <p style={{ fontSize: '0.94rem', color: 'var(--ink-secondary)' }}>
             Denk an deinen gesetzlich bezahlten freien Lerntag am Vortag (<strong>27.04.2027</strong> nach § 15 BBiG).
@@ -142,7 +137,7 @@ export default function DashboardView({ navigateTo, initialTab }) {
             <button
               id="dash-quick-podcast"
               type="button"
-              className="btn btn-teal btn-sm"
+              className="btn btn-sm"
               onClick={() => navigateTo('podcasts', { podcastId: 'ep01', autoplay: false })}
             >
               <Headphones size={15} />
@@ -198,7 +193,7 @@ export default function DashboardView({ navigateTo, initialTab }) {
           </span>
           <div className="progress-track">
             <div
-              className="progress-fill teal"
+              className="progress-fill"
               style={{ width: `${Math.round((stats.masteredCards / Math.max(1, stats.totalCards)) * 100)}%` }}
             />
           </div>
@@ -211,7 +206,7 @@ export default function DashboardView({ navigateTo, initialTab }) {
           </span>
           <div className="progress-track">
             <div
-              className="progress-fill amber"
+              className="progress-fill"
               style={{ width: `${Math.round((stats.doneTasks / Math.max(1, stats.totalTasks)) * 100)}%` }}
             />
           </div>
@@ -244,7 +239,6 @@ export default function DashboardView({ navigateTo, initialTab }) {
               className="btn btn-sm"
               onClick={() => applyPreset({ ap1: 82, gp: 83, kuko: 85, wiso: 84, fg: 88 })}
             >
-              <Sparkles size={14} />
               Ziel „Gut (2)“
             </button>
             <button
@@ -490,7 +484,7 @@ export default function DashboardView({ navigateTo, initialTab }) {
               <button
                 id="dash-legal-cards-btn"
                 type="button"
-                className="btn btn-amber btn-sm"
+                className="btn btn-primary btn-sm"
                 onClick={() => navigateTo('flashcards', { category: 'recht-2027' })}
               >
                 20 Recht-2027-Karten üben
